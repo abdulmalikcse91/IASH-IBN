@@ -1,0 +1,22 @@
+Phase 14 Best ML Model Report
+===================================
+
+Best model: Decision Tree
+
+Selection criteria:
+1. Highest F1-score
+2. Highest recall
+3. Lowest false negative rate
+4. Lowest inference time
+
+accuracy: 1.0
+precision: 1.0
+recall: 1.0
+f1_score: 1.0
+false_positive_rate: 0.0
+false_negative_rate: 0.0
+inference_time_ms: 0.0037823189523762614
+cv_accuracy_mean: 1.0
+cv_accuracy_std: 0.0
+cv_f1_mean: 1.0
+cv_f1_std: 0.0

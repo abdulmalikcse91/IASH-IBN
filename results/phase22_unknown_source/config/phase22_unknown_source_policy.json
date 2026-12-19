@@ -1,0 +1,130 @@
+{
+  "assurance": {
+    "checks": [
+      "discovered_source_matches_ground_truth",
+      "attacker_cannot_reach_target",
+      "malicious_flow_blocked_or_removed",
+      "legitimate_service_reachable",
+      "intended_openflow_rule_present",
+      "all_expected_switches_connected"
+    ],
+    "enabled": true,
+    "require_all_checks": true
+  },
+  "default_policy": "ALLOW_UNLESS_EXPLICITLY_RESTRICTED",
+  "description": "Intent policy for empirical unknown-source discovery, mitigation, and assurance validation.",
+  "detection": {
+    "flow_stats_interval_sec": 1.0,
+    "icmp_packet_rate_threshold": 100.0,
+    "ml_attack_probability_threshold": 0.5,
+    "observation_window_sec": 2.0,
+    "syn_packet_rate_threshold": 80.0,
+    "udp_packet_rate_threshold": 120.0,
+    "unique_destination_port_threshold": 20
+  },
+  "intent_id": "PHASE22_UNKNOWN_SOURCE_PROTECTION",
+  "intent_name": "discover_and_mitigate_unknown_attack_source",
+  "intent_type": "security",
+  "openflow": {
+    "learning_flow_priority": 10,
+    "mitigation_flow_priority": 500,
+    "mitigation_hard_timeout_sec": 0,
+    "mitigation_idle_timeout_sec": 0,
+    "require_barrier_confirmation": true,
+    "table_miss_priority": 0,
+    "version": "OpenFlow13"
+  },
+  "policies": [
+    {
+      "action": "ALLOW",
+      "dst_port": "ANY",
+      "dst_subnet": "10.0.0.100/32",
+      "policy_id": "PH20_ALLOW_CLIENT1_ICMP",
+      "priority": 200,
+      "protocol": "ICMP",
+      "rule_name": "allow_client1_server_icmp",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.11/32"
+    },
+    {
+      "action": "ALLOW",
+      "dst_port": "ANY",
+      "dst_subnet": "10.0.0.100/32",
+      "policy_id": "PH20_ALLOW_CLIENT2_ICMP",
+      "priority": 200,
+      "protocol": "ICMP",
+      "rule_name": "allow_client2_server_icmp",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.12/32"
+    },
+    {
+      "action": "ALLOW",
+      "dst_port": 5201,
+      "dst_subnet": "10.0.0.100/32",
+      "policy_id": "PH20_ALLOW_CLIENT1_SERVICE",
+      "priority": 200,
+      "protocol": "TCP",
+      "rule_name": "allow_client1_protected_service",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.11/32"
+    },
+    {
+      "action": "ALLOW",
+      "dst_port": 5201,
+      "dst_subnet": "10.0.0.100/32",
+      "policy_id": "PH20_ALLOW_CLIENT2_SERVICE",
+      "priority": 200,
+      "protocol": "TCP",
+      "rule_name": "allow_client2_protected_service",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.12/32"
+    },
+    {
+      "action": "ALLOW",
+      "dst_port": 5001,
+      "dst_subnet": "10.0.0.100/32",
+      "policy_id": "PH20_ALLOW_BACKGROUND_TRAFFIC",
+      "priority": 150,
+      "protocol": "UDP",
+      "rule_name": "allow_background_client_service",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.20/32"
+    }
+  ],
+  "response_policy": {
+    "icmp_flood": "block_source",
+    "intent_violation": "restore_policy",
+    "ml_attack": "block_source",
+    "port_scan": "block_source",
+    "syn_flood": "block_source",
+    "udp_flood": "block_source",
+    "unauthorized_access": "drop_flow"
+  },
+  "stable_roles": {
+    "background_client": {
+      "host": "h4",
+      "ip": "10.0.0.20"
+    },
+    "legitimate_client_1": {
+      "host": "h1",
+      "ip": "10.0.0.11"
+    },
+    "legitimate_client_2": {
+      "host": "h2",
+      "ip": "10.0.0.12"
+    },
+    "protected_server": {
+      "host": "h3",
+      "ip": "10.0.0.100"
+    }
+  },
+  "unknown_source_detection": {
+    "candidate_scope": "Untrusted high-rate UDP flows directed to the protected destination",
+    "discovery_policy": "Accept the first source outside the trusted stable roles whose UDP packet rate reaches the configured behavioral threshold.",
+    "ground_truth_retained_by_runner_only": true,
+    "minimum_behavioral_packet_rate": 120.0,
+    "protected_destination_ip": "10.0.0.100",
+    "source_identity_available_to_controller": false,
+    "trusted_source_basis": "IP identities declared in stable_roles"
+  }
+}

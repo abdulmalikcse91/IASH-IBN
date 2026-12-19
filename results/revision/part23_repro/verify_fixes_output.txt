@@ -1,0 +1,2 @@
+values checked: 300; groups: confirm_by_size 4, confirm_by_attack 7, peers 4; peers part identical to pre-confirm copy: True
+PASS

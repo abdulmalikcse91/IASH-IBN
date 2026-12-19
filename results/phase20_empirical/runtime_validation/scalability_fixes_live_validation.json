@@ -1,0 +1,62 @@
+{
+  "generated_at_utc": "2026-06-12T16:53:18.171505+00:00",
+  "validation_status": "PASS",
+  "validation_scope": "Post-fix live validation of previously failing medium and large empirical topologies",
+  "validated_fixes": [
+    "candidate-only hybrid inference",
+    "attack-start-based detection latency",
+    "run-boundary MAC-learning reset",
+    "updated detection-latency metadata definition"
+  ],
+  "validated_runs": [
+    {
+      "run_id": "PH20-20260612T164730291764Z-MEDIUM-8SW-20H-R01",
+      "topology": "Medium-8SW-20H",
+      "switches": 8,
+      "hosts": 20,
+      "detection_latency_ms": 630.092937,
+      "flow_rule_installation_time_ms": 166.665119,
+      "mitigation_response_time_ms": 187.348056,
+      "recovery_time_ms": 3196.098248,
+      "throughput_mbps": 92.943998,
+      "packet_loss_percent": 0.0,
+      "assurance_checks_passed": 5,
+      "assurance_success": true,
+      "residual_risk": 0.0
+    },
+    {
+      "run_id": "PH20-20260612T164853945225Z-LARGE-R01",
+      "topology": "Large",
+      "switches": 10,
+      "hosts": 30,
+      "detection_latency_ms": 582.05428,
+      "flow_rule_installation_time_ms": 301.96224,
+      "mitigation_response_time_ms": 332.62076,
+      "recovery_time_ms": 3386.583627,
+      "throughput_mbps": 92.087774,
+      "packet_loss_percent": 0.0,
+      "assurance_checks_passed": 5,
+      "assurance_success": true,
+      "residual_risk": 0.0
+    },
+    {
+      "run_id": "PH20-20260612T165029101449Z-LARGE-12SW-40H-R01",
+      "topology": "Large-12SW-40H",
+      "switches": 12,
+      "hosts": 40,
+      "detection_latency_ms": 362.545835,
+      "flow_rule_installation_time_ms": 366.425499,
+      "mitigation_response_time_ms": 380.815113,
+      "recovery_time_ms": 3320.936562,
+      "throughput_mbps": 91.27563,
+      "packet_loss_percent": 0.0,
+      "assurance_checks_passed": 5,
+      "assurance_success": true,
+      "residual_risk": 0.0
+    }
+  ],
+  "source_sha256": {
+    "controller": "69da2616915087b53886efcbb8ffc9cf855ce0a0f3667742b3bd9564966eafd8",
+    "runner": "aeb81a8d698ff3a78efd611ccf19492213a94f0511046b9035a7fc36a98be358"
+  }
+}

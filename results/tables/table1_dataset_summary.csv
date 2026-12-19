@@ -1,0 +1,5 @@
+dataset_component,records,features,benign_records,attack_records,source_file
+Flow statistics,889,17,889,0,results/logs/flow_stats.csv
+Packet-in events,109,12,109,0,results/logs/packet_in_log.csv
+Port statistics,1362,11,1362,0,results/logs/port_stats.csv
+Hybrid detector decisions,889,11,190,699,results/logs/hybrid_alerts.csv

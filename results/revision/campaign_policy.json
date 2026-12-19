@@ -1,0 +1,164 @@
+{
+ "intent_id": "SI_REV_001",
+ "policies": [
+  {
+   "pid": "P00001",
+   "intent": "clients_to_service",
+   "src": "10.0.1.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "tcp",
+   "port": 80,
+   "act": "allow",
+   "priority": 191,
+   "depends_on": []
+  },
+  {
+   "pid": "P00002",
+   "intent": "clients_to_service",
+   "src": "10.0.1.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "tcp",
+   "port": 443,
+   "act": "allow",
+   "priority": 191,
+   "depends_on": []
+  },
+  {
+   "pid": "P00003",
+   "intent": "clients_to_service",
+   "src": "10.0.1.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "tcp",
+   "port": 5201,
+   "act": "allow",
+   "priority": 191,
+   "depends_on": []
+  },
+  {
+   "pid": "P00004",
+   "intent": "clients_to_service",
+   "src": "10.0.1.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "tcp",
+   "port": 8080,
+   "act": "allow",
+   "priority": 191,
+   "depends_on": []
+  },
+  {
+   "pid": "P00005",
+   "intent": "clients_dns",
+   "src": "10.0.1.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "udp",
+   "port": 53,
+   "act": "allow",
+   "priority": 191,
+   "depends_on": []
+  },
+  {
+   "pid": "P00006",
+   "intent": "clients_ping",
+   "src": "10.0.1.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "icmp",
+   "port": null,
+   "act": "allow",
+   "priority": 171,
+   "depends_on": []
+  },
+  {
+   "pid": "P00007",
+   "intent": "guest_web",
+   "src": "10.0.3.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "tcp",
+   "port": 80,
+   "act": "allow",
+   "priority": 191,
+   "depends_on": []
+  },
+  {
+   "pid": "P00008",
+   "intent": "guest_dns",
+   "src": "10.0.3.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "udp",
+   "port": 53,
+   "act": "allow",
+   "priority": 191,
+   "depends_on": []
+  },
+  {
+   "pid": "P00009",
+   "intent": "guest_ping",
+   "src": "10.0.3.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "icmp",
+   "port": null,
+   "act": "allow",
+   "priority": 171,
+   "depends_on": []
+  },
+  {
+   "pid": "P00010",
+   "intent": "background_udp",
+   "src": "10.0.2.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "udp",
+   "port": 5001,
+   "act": "allow",
+   "priority": 191,
+   "depends_on": []
+  },
+  {
+   "pid": "P00011",
+   "intent": "guest_mgmt_block",
+   "src": "10.0.3.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "tcp",
+   "port": 22,
+   "act": "deny",
+   "priority": 391,
+   "depends_on": []
+  },
+  {
+   "pid": "P00012",
+   "intent": "guest_mgmt_block",
+   "src": "10.0.3.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "tcp",
+   "port": 23,
+   "act": "deny",
+   "priority": 391,
+   "depends_on": []
+  },
+  {
+   "pid": "P00013",
+   "intent": "guest_mgmt_block",
+   "src": "10.0.3.0/24",
+   "dst": "10.0.9.100/32",
+   "proto": "tcp",
+   "port": 3389,
+   "act": "deny",
+   "priority": 391,
+   "depends_on": []
+  }
+ ],
+ "conflicts": [],
+ "thresholds": {
+  "icmp_pps": 100,
+  "syn_pps": 80,
+  "udp_pps": 120,
+  "unique_ports": 20,
+  "window_sec": 2
+ },
+ "protected": [
+  "10.0.9.100"
+ ],
+ "timing_ms": {
+  "parse": 5.223448999913671,
+  "compile": 0.10524499998609826,
+  "conflicts": 0.19896499998139916
+ }
+}

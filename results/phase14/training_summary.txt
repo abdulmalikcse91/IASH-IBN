@@ -1,0 +1,31 @@
+Phase 14 ML Training Summary
+================================
+
+Dataset path: datasets/processed/ibn_sdn_security_dataset.csv
+Dataset shape: (70000, 26)
+Feature count after dropping non-feature columns: 21
+
+Original label distribution:
+label
+normal                 20000
+udp_flood              10000
+syn_flood              10000
+icmp_flood             10000
+port_scan              10000
+intent_violation        5000
+unauthorized_access     5000
+
+Binary label distribution:
+label
+attack    50000
+normal    20000
+
+Models trained:
+- Decision Tree
+- Random Forest
+- XGBoost
+- LightGBM
+- SVM
+- MLP
+
+Best model: Decision Tree

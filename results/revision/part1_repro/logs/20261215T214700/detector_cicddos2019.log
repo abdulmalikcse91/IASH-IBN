@@ -1,0 +1,158 @@
+cicddos2019 audit submitted all rows 0 RF 0.99969 0.00012 3.4
+cicddos2019 audit submitted all rows 1 RF 0.99969 0.00012 3.7
+cicddos2019 audit submitted all rows 2 RF 0.99962 0.00012 3.7
+cicddos2019 audit submitted all rows 3 RF 0.99962 0.00012 3.8
+cicddos2019 audit submitted all rows 4 RF 0.99987 0.0 3.9
+cicddos2019 audit clean all rows 0 RF 0.99956 0.0005 3.5
+cicddos2019 audit clean all rows 1 RF 0.99969 0.00012 3.3
+cicddos2019 audit clean all rows 2 RF 0.99962 0.00012 3.1
+cicddos2019 audit clean all rows 3 RF 0.99969 0.00012 3.0
+cicddos2019 audit clean all rows 4 RF 0.99987 0.0 3.1
+cicddos2019 audit strict all rows 0 RF 0.99831 0.00125 2.9
+cicddos2019 audit strict all rows 1 RF 0.9985 0.00112 3.0
+cicddos2019 audit strict all rows 2 RF 0.99844 0.00075 3.2
+cicddos2019 audit strict all rows 3 RF 0.99894 0.0005 3.1
+cicddos2019 audit strict all rows 4 RF 0.99894 0.00038 3.3
+cicddos2019 audit index_only all rows 0 RF 0.63916 0.32775 7.8
+cicddos2019 audit index_only all rows 1 RF 0.63885 0.32738 8.0
+cicddos2019 audit index_only all rows 2 RF 0.63754 0.32712 7.8
+cicddos2019 audit index_only all rows 3 RF 0.64181 0.32975 7.7
+cicddos2019 audit index_only all rows 4 RF 0.64097 0.33312 7.2
+cicddos2019 audit submitted unique rows 0 RF 0.99975 0.0 3.8
+cicddos2019 audit submitted unique rows 1 RF 0.99975 0.0 3.7
+cicddos2019 audit submitted unique rows 2 RF 0.99969 0.00013 4.0
+cicddos2019 audit submitted unique rows 3 RF 0.99969 0.00026 3.9
+cicddos2019 audit submitted unique rows 4 RF 0.99981 0.0 3.5
+cicddos2019 audit clean unique rows 0 RF 0.99981 0.0 3.3
+cicddos2019 audit clean unique rows 1 RF 0.99981 0.0 3.2
+cicddos2019 audit clean unique rows 2 RF 0.99975 0.00013 3.3
+cicddos2019 audit clean unique rows 3 RF 0.99969 0.00026 3.2
+cicddos2019 audit clean unique rows 4 RF 0.99981 0.0 3.3
+cicddos2019 audit strict unique rows 0 RF 0.99919 0.00064 2.9
+cicddos2019 audit strict unique rows 1 RF 0.998 0.00128 2.9
+cicddos2019 audit strict unique rows 2 RF 0.99837 0.00115 3.0
+cicddos2019 audit strict unique rows 3 RF 0.99856 0.00051 2.8
+cicddos2019 audit strict unique rows 4 RF 0.99894 0.00077 3.1
+cicddos2019 audit index_only unique rows 0 RF 0.65324 0.32754 7.6
+cicddos2019 audit index_only unique rows 1 RF 0.63856 0.34139 8.1
+cicddos2019 audit index_only unique rows 2 RF 0.63893 0.34484 7.8
+cicddos2019 audit index_only unique rows 3 RF 0.64753 0.33525 7.4
+cicddos2019 audit index_only unique rows 4 RF 0.64432 0.32656 8.0
+cicddos2019 day 0 RF 0.99591 0.00661 2.0
+cicddos2019 day 0 XGBoost 0.99925 5e-05 2.5
+cicddos2019 day 0 LightGBM 0.99075 0.00171 0.7
+cicddos2019 day 0 MLP 0.99208 0.0015 5.7
+cicddos2019 day strict 0 RF 0.98321 0.02078 2.1
+cicddos2019 day strict 0 XGBoost 0.99157 0.01168 0.7
+cicddos2019 day strict 0 LightGBM 0.98949 0.01638 0.8
+cicddos2019 day strict 0 MLP 0.98496 0.02646 3.6
+cicddos2019 day back 0 RF 0.89303 0.00015 1.8
+cicddos2019 day back 0 XGBoost 0.91319 0.00015 0.7
+cicddos2019 day back 0 LightGBM 0.90765 0.00046 0.8
+cicddos2019 day back 0 MLP 0.97655 0.00207 5.1
+cicddos2019 0 DT 0.99987 0.0 0.3
+cicddos2019 0 RF 0.99981 0.0 3.6
+cicddos2019 0 XGBoost 0.99994 0.0 1.0
+cicddos2019 0 LightGBM 0.99994 0.0 1.3
+cicddos2019 0 SVM 0.99775 0.0023 6.7
+cicddos2019 0 MLP 0.99944 0.00077 4.5
+cicddos2019 0 1D-CNN 0.99524 0.00358 17.4
+cicddos2019 0 CNN-LSTM 0.99568 0.00294 34.5
+cicddos2019 0 Transformer 0.99423 0.00307 107.2
+cicddos2019 1 DT 0.99981 0.00038 0.3
+cicddos2019 1 RF 0.99981 0.0 3.5
+cicddos2019 1 XGBoost 0.99987 0.00013 1.1
+cicddos2019 1 LightGBM 0.99988 0.00026 1.3
+cicddos2019 1 SVM 0.99656 0.00332 6.3
+cicddos2019 1 MLP 0.99856 0.00217 4.4
+cicddos2019 1 1D-CNN 0.99386 0.00371 14.7
+cicddos2019 1 CNN-LSTM 0.99881 0.0023 109.6
+cicddos2019 1 Transformer 0.99756 0.00256 240.9
+cicddos2019 2 DT 0.99975 0.00013 0.4
+cicddos2019 2 RF 0.99975 0.00013 3.4
+cicddos2019 2 XGBoost 0.99994 0.00013 0.9
+cicddos2019 2 LightGBM 0.99975 0.00013 1.2
+cicddos2019 2 SVM 0.99781 0.00217 6.3
+cicddos2019 2 MLP 0.99944 0.00089 5.1
+cicddos2019 2 1D-CNN 0.99725 0.00268 34.2
+cicddos2019 2 CNN-LSTM 0.99913 0.00102 84.2
+cicddos2019 2 Transformer 0.99127 0.00383 161.6
+cicddos2019 3 DT 0.99987 0.00013 0.3
+cicddos2019 3 RF 0.99969 0.00026 3.2
+cicddos2019 3 XGBoost 0.99994 0.00013 1.0
+cicddos2019 3 LightGBM 0.99987 0.00013 1.2
+cicddos2019 3 SVM 0.99838 0.00166 6.1
+cicddos2019 3 MLP 0.99956 0.00038 6.2
+cicddos2019 3 1D-CNN 0.99919 0.00102 34.3
+cicddos2019 3 CNN-LSTM 0.99925 0.00115 101.8
+cicddos2019 3 Transformer 0.99587 0.00294 298.4
+cicddos2019 4 DT 0.99975 0.00013 0.3
+cicddos2019 4 RF 0.99981 0.0 3.4
+cicddos2019 4 XGBoost 0.99975 0.00013 0.9
+cicddos2019 4 LightGBM 0.99981 0.00013 1.2
+cicddos2019 4 SVM 0.99756 0.00217 6.0
+cicddos2019 4 MLP 0.99913 0.00141 4.8
+cicddos2019 4 1D-CNN 0.99894 0.00141 34.4
+cicddos2019 4 CNN-LSTM 0.99606 0.0046 41.1
+cicddos2019 4 Transformer 0.99881 0.00166 341.5
+{
+ "DT": [
+  0.9998124820244618,
+  6.251563693808606e-05
+ ],
+ "RF": [
+  0.9997749593653292,
+  5.588728179150737e-05
+ ],
+ "XGBoost": [
+  0.9998874867150871,
+  8.151580229932201e-05
+ ],
+ "LightGBM": [
+  0.9998499874970699,
+  7.127432881861206e-05
+ ],
+ "SVM": [
+  0.9976120740924829,
+  0.0006608028558208546
+ ],
+ "MLP": [
+  0.9992252998278405,
+  0.00040367767429326366
+ ],
+ "1D-CNN": [
+  0.9968956233167188,
+  0.002318167044671087
+ ],
+ "CNN-LSTM": [
+  0.9977868247924245,
+  0.001759986760219805
+ ],
+ "Transformer": [
+  0.9955496348640764,
+  0.0029519642271465117
+ ]
+}
+	Command being timed: "/home/lamim/Research/IBN-SDN-Project-main/.venv-revision-detector/bin/python revision/detector_study.py sample results/revision datasets/public/public_sample_cicddos2019.csv.xz cicddos2019"
+	User time (seconds): 14615.36
+	System time (seconds): 203.58
+	Percent of CPU this job got: 740%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 33:22.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2731248
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3707
+	Minor (reclaiming a frame) page faults: 2866557
+	Voluntary context switches: 48248546
+	Involuntary context switches: 861645
+	Swaps: 0
+	File system inputs: 924584
+	File system outputs: 320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

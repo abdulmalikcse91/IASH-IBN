@@ -1,0 +1,20 @@
+intent_id: SI_REV_001
+intent_name: protect_server_zone
+zones:
+  clients:    {subnet: 10.0.1.0/24}
+  background: {subnet: 10.0.2.0/24}
+  guest:      {subnet: 10.0.3.0/24}
+  server:     {subnet: 10.0.9.100/32}
+  any:        {subnet: 0.0.0.0/0}
+allowed_traffic:
+  - {name: clients_to_service, source_zone: clients, destination_zone: server, protocol: tcp, ports: [80, 443, 5201, 8080]}
+  - {name: clients_dns,        source_zone: clients, destination_zone: server, protocol: udp, ports: [53]}
+  - {name: clients_ping,       source_zone: clients, destination_zone: server, protocol: icmp}
+  - {name: guest_web,          source_zone: guest,   destination_zone: server, protocol: tcp, ports: [80]}
+  - {name: guest_dns,          source_zone: guest,   destination_zone: server, protocol: udp, ports: [53]}
+  - {name: guest_ping,         source_zone: guest,   destination_zone: server, protocol: icmp}
+  - {name: background_udp,     source_zone: background, destination_zone: server, protocol: udp, ports: [5001]}
+restricted_traffic:
+  - {name: guest_mgmt_block,   source_zone: guest,   destination_zone: server, protocol: tcp, ports: [22, 23, 3389]}
+protected: [10.0.9.100]
+thresholds: {icmp_pps: 100, syn_pps: 80, udp_pps: 120, unique_ports: 20, window_sec: 2}

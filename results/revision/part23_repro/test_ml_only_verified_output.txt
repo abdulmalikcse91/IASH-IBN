@@ -1,0 +1,51 @@
+PASS  same number of mode comparisons before and after the change  [9 -> 9]
+PASS  iash_controller.py:279 `self.mode == 'collect'`: existing modes unchanged
+PASS  iash_controller.py:279: new mode equals full  [only the traffic-rule detector switch may differ]
+PASS  iash_controller.py:338 `self.mode == 'detect_only'`: existing modes unchanged
+PASS  iash_controller.py:338: new mode equals full  [only the traffic-rule detector switch may differ]
+PASS  iash_controller.py:262 `self.mode not in ('none', 'collect')`: existing modes unchanged
+PASS  iash_controller.py:262: new mode equals full  [only the traffic-rule detector switch may differ]
+PASS  iash_controller.py:263 `self.mode != 'none'`: existing modes unchanged
+PASS  iash_controller.py:263: new mode equals full  [only the traffic-rule detector switch may differ]
+PASS  iash_controller.py:284 `self.mode != 'rule_only'`: existing modes unchanged
+PASS  iash_controller.py:284: new mode equals full  [only the traffic-rule detector switch may differ]
+PASS  iash_controller.py:289 `self.mode not in ('ml_only', 'ml_only_verified')`: existing modes unchanged
+PASS  iash_controller.py:289: new mode differs from full  [only the traffic-rule detector switch may differ]
+PASS  iash_controller.py:598 `a.mode == 'collect'`: existing modes unchanged
+PASS  iash_controller.py:598: new mode equals full  [only the traffic-rule detector switch may differ]
+PASS  iash_controller.py:448 `self.mode in ('full', 'ml_only_verified')`: existing modes unchanged
+PASS  iash_controller.py:448: new mode equals full  [only the traffic-rule detector switch may differ]
+PASS  iash_controller.py:276 `self.mode == 'collect'`: existing modes unchanged
+PASS  iash_controller.py:276: new mode equals full  [only the traffic-rule detector switch may differ]
+PASS  testbed.py:203 `mode != 'normal'`: new mode equals full
+PASS  testbed.py:210 `mode != 'normal'`: new mode equals full
+PASS  testbed.py:257 `mode == 'normal'`: new mode equals full
+PASS  testbed.py:259 `mode == 'normal'`: new mode equals full
+PASS  testbed.py:264 `mode == 'detect_only'`: new mode equals full
+PASS  testbed.py:233 `mode in ('none', 'normal')`: new mode equals full
+PASS  testbed.py:171 `mode != 'normal'`: new mode equals full
+PASS  testbed.py:174 `mode != 'normal'`: new mode equals full
+PASS  policy: attacker -> server tcp/22 is not allowed (unauthorized_access scenario valid)
+PASS  udp_flood: full raises the rule detector  [full ['udp_flood']]
+PASS  udp_flood: ml_only_verified with classifier negative raises nothing  [[]]
+PASS  udp_flood: ml_only_verified with classifier positive raises ml_anomaly only  [['ml_anomaly']]
+PASS  icmp_flood: full raises the rule detector  [full ['icmp_flood']]
+PASS  icmp_flood: ml_only_verified with classifier negative raises nothing  [[]]
+PASS  icmp_flood: ml_only_verified with classifier positive raises ml_anomaly only  [['ml_anomaly']]
+PASS  syn_flood: full raises the rule detector  [full ['syn_flood']]
+PASS  syn_flood: ml_only_verified with classifier negative raises nothing  [[]]
+PASS  syn_flood: ml_only_verified with classifier positive raises ml_anomaly only  [['ml_anomaly']]
+PASS  port_scan: full raises the rule detector  [full ['port_scan']]
+PASS  port_scan: ml_only_verified with classifier negative raises nothing  [[]]
+PASS  port_scan: ml_only_verified with classifier positive raises ml_anomaly only  [['ml_anomaly']]
+PASS  unauthorized_access: full raises the rule detector  [full ['unauthorized_access']]
+PASS  unauthorized_access: ml_only_verified with classifier negative raises nothing  [[]]
+PASS  unauthorized_access: ml_only_verified with classifier positive raises ml_anomaly only  [['ml_anomaly']]
+PASS  ml_only_verified, K=3: classifier verdict on the third positive poll of a UDP flood  [poll 3]
+PASS  full: foreign rule -> policy_drift incident  [['policy_drift']]
+PASS  ml_only_verified: foreign rule -> policy_drift incident  [['policy_drift']]
+PASS  ml_only_verified: after mitigation the incident goes to verification (VERIFYING)
+PASS  full: VERIFYING (reference)
+PASS  ml_only (earlier ablation, unchanged): CLOSED_UNVERIFIED
+
+49/49 checks passed

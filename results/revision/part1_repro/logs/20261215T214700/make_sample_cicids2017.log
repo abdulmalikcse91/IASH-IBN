@@ -1,0 +1,53 @@
+8 CSV files found.
+[1/8] MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv: 225,745 rows, 2 s so far
+[2/8] MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv: 286,467 rows, 3 s so far
+[3/8] MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv: 191,033 rows, 4 s so far
+[4/8] MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv: 529,918 rows, 8 s so far
+[5/8] MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv: 288,602 rows, 9 s so far
+[6/8] MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv: 170,366 rows, 10 s so far
+[7/8] MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv: 445,909 rows, 13 s so far
+[8/8] MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv: 692,703 rows, 17 s so far
+Compressing ...
+  BENIGN                40,000
+  DoS Hulk               4,476
+  FTP-Patator            4,476
+  DoS slowloris          4,476
+  DDoS                   4,476
+  DoS GoldenEye          4,476
+  PortScan               4,476
+  SSH-Patator            4,476
+  DoS Slowhttptest       4,475
+  Bot                    1,966
+  Web Attack ï¿½ Brute Force   1,507
+  Web Attack ï¿½ XSS       652
+  Infiltration              36
+  Web Attack ï¿½ Sql Injection      21
+  Heartbleed                11
+
+Done: 80,000 rows, 5.9 MB, 27 s
+Upload these two files:
+  /home/lamim/Research/IBN-SDN-Project-main/revision/public_sample_cicids2017.csv.xz
+  /home/lamim/Research/IBN-SDN-Project-main/revision/public_sample_cicids2017_counts.csv
+	Command being timed: "/home/lamim/Research/IBN-SDN-Project-main/.venv-revision-detector/bin/python revision/make_public_sample.py /home/lamim/Research/JNSM_RAW_DATASETS/CICIDS2017/MachineLearningCVE --name cicids2017 --max-mb 200"
+	User time (seconds): 14.04
+	System time (seconds): 0.34
+	Percent of CPU this job got: 52%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 324368
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 82244
+	Voluntary context switches: 4799
+	Involuntary context switches: 695
+	Swaps: 0
+	File system inputs: 1723864
+	File system outputs: 11560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

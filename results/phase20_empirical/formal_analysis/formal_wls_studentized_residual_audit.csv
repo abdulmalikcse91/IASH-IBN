@@ -1,0 +1,9 @@
+metric,max_absolute_studentized_residual,largest_studentized_topology,max_cooks_distance,largest_cooks_topology,cooks_threshold,residual_flag
+detection_latency_ms,1.6699584921,Medium-8SW-20H,4.4077483527,Medium-8SW-20H,0.8000000000,REVIEW
+flow_rule_installation_time_ms,1.3336928581,Medium-6SW-12H,5.1834235569,Small,0.8000000000,REVIEW
+mitigation_response_time_ms,1.1493745387,Medium-8SW-20H,0.4697870353,Small,0.8000000000,PASS
+recovery_time_ms,1.4114839489,Large,0.8335218219,Medium-8SW-20H,0.8000000000,REVIEW
+throughput_mbps,1.7010020535,Medium-6SW-12H,79.3609209777,Small,0.8000000000,REVIEW
+controller_packet_in_rate,1.5915349283,Small,2.3739125053,Medium-8SW-20H,0.8000000000,REVIEW
+cpu_usage_percent_normalized,1.4858711673,Large-12SW-40H,3.3841694812,Medium-8SW-20H,0.8000000000,REVIEW
+memory_usage_mb_mean,1.6265646976,Medium-8SW-20H,1.1140576186,Large-12SW-40H,0.8000000000,REVIEW

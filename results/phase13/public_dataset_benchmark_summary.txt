@@ -1,0 +1,17 @@
+Public Dataset Benchmark Comparison Summary
+============================================
+
+Purpose:
+Compare the proposed self-generated IBN-SDN dataset results against public IDS/DDoS benchmark datasets.
+
+Important interpretation:
+The self-generated IBN-SDN dataset is the main contribution dataset. CICIDS2017 and CICDDoS2019 are used only as external public benchmarks.
+
+Comparison table:
+               dataset                  dataset_role         model  samples features  accuracy  precision   recall  f1_score  false_positive_rate  false_negative_rate  inference_time_ms
+Self-generated IBN-SDN         Main proposed dataset Decision Tree    70000           1.000000   1.000000 1.000000  1.000000             0.000000             0.000000           0.003782
+            CICIDS2017  General IDS public benchmark Random Forest   400000       78  0.998050   0.995581 0.994288  0.994934             0.001053             0.005712           0.004828
+           CICDDoS2019 DDoS-focused public benchmark Random Forest   180000       82  0.999806   0.999859 0.999944  0.999901             0.009259             0.000056           0.002715
+
+Paper usage note:
+Do not claim that all datasets are directly equivalent. They differ in topology, traffic generation, attack distribution, and feature semantics.

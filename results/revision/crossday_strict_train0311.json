@@ -1,0 +1,153 @@
+{
+ "source": "datasets/public/public_sample_cicddos2019.csv.xz",
+ "sha256": "3ade8f8a4ce029b18c2c2f1c90a20ec514303b3baf258dfcbcaf9ccfd52e18cb",
+ "script": "results/revision/part1_repro/crossday_strict_back.py",
+ "train_day": "03-11",
+ "test_day": "01-12",
+ "features": "strict: clean features of the unique rows without row index, ports and direction flag; constant columns dropped as in detector_study",
+ "n_features": 66,
+ "columns_removed_from_clean": [
+  "Source Port",
+  "Destination Port",
+  "Inbound"
+ ],
+ "model": "RF of detector_study.CLASSIC, random_state=42, threshold 0.5",
+ "reproduction_check": {
+  "train 01-12, strict": {
+   "f1_refit": 0.9832072873124411,
+   "f1_stored": 0.9832072873124411,
+   "equal": true
+  }
+ },
+ "RF": {
+  "acc": [
+   0.9033478149757219,
+   NaN
+  ],
+  "precision": [
+   0.9994869492721092,
+   NaN
+  ],
+  "recall": [
+   0.8050519138385247,
+   NaN
+  ],
+  "f1": [
+   0.8917944609750516,
+   NaN
+  ],
+  "f1_macro": [
+   0.9022332423098218,
+   NaN
+  ],
+  "fpr": [
+   0.00040463304840422843,
+   NaN
+  ],
+  "fnr": [
+   0.19494808616147527,
+   NaN
+  ],
+  "mcc": [
+   0.8217144663430929,
+   NaN
+  ],
+  "auc": [
+   0.9885258815326077,
+   NaN
+  ],
+  "ap": [
+   0.9899422016723619,
+   NaN
+  ],
+  "train_s": [
+   1.714911699295044,
+   NaN
+  ],
+  "infer_ms": [
+   0.0021326368250506873,
+   NaN
+  ],
+  "folds": [
+   0.8917944609750516
+  ],
+  "cm": [
+   19763,
+   8,
+   3774,
+   15585
+  ]
+ },
+ "recall_shared_types": {
+  "k": 7098,
+  "n": 10320,
+  "recall": 0.6877906976744186
+ },
+ "recall_test_day_only_types": {
+  "k": 8487,
+  "n": 9039,
+  "recall": 0.9389312977099237
+ },
+ "recall_by_type": {
+  "DNS": {
+   "k": 1691,
+   "n": 1720,
+   "recall": 0.983139534883721
+  },
+  "LDAP": {
+   "k": 1719,
+   "n": 1720,
+   "recall": 0.9994186046511628
+  },
+  "MSSQL": {
+   "k": 1720,
+   "n": 1720,
+   "recall": 1.0
+  },
+  "NETBIOS": {
+   "k": 1719,
+   "n": 1720,
+   "recall": 0.9994186046511628
+  },
+  "NTP": {
+   "k": 1652,
+   "n": 1720,
+   "recall": 0.9604651162790697
+  },
+  "SNMP": {
+   "k": 1720,
+   "n": 1720,
+   "recall": 1.0
+  },
+  "SSDP": {
+   "k": 1719,
+   "n": 1720,
+   "recall": 0.9994186046511628
+  },
+  "SYN": {
+   "k": 0,
+   "n": 1720,
+   "recall": 0.0
+  },
+  "TFTP": {
+   "k": 1705,
+   "n": 1720,
+   "recall": 0.9912790697674418
+  },
+  "UDP": {
+   "k": 1720,
+   "n": 1720,
+   "recall": 1.0
+  },
+  "UDPLAG": {
+   "k": 220,
+   "n": 1720,
+   "recall": 0.12790697674418605
+  },
+  "WEBDDOS": {
+   "k": 0,
+   "n": 439,
+   "recall": 0.0
+  }
+ }
+}

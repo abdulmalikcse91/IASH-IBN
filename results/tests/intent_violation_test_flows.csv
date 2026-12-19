@@ -1,0 +1,2 @@
+timestamp,src_ip,dst_ip,protocol,dst_port,tcp_flags,action
+2026-05-20T18:11:00,10.0.0.9,10.0.0.10,TCP,3306,SYN,ALLOW

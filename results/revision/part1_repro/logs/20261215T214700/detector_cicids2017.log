@@ -1,0 +1,136 @@
+cicids2017 audit submitted all rows 0 RF 0.9975 0.0015 5.8
+cicids2017 audit submitted all rows 1 RF 0.99725 0.00213 5.7
+cicids2017 audit submitted all rows 2 RF 0.9975 0.00188 5.7
+cicids2017 audit submitted all rows 3 RF 0.99813 0.00213 5.7
+cicids2017 audit submitted all rows 4 RF 0.99838 0.00162 6.0
+cicids2017 audit clean all rows 0 RF 0.9975 0.0015 5.9
+cicids2017 audit clean all rows 1 RF 0.99725 0.00213 5.7
+cicids2017 audit clean all rows 2 RF 0.9975 0.00188 5.6
+cicids2017 audit clean all rows 3 RF 0.99813 0.00213 5.5
+cicids2017 audit clean all rows 4 RF 0.99838 0.00162 5.8
+cicids2017 audit strict all rows 0 RF 0.99631 0.00288 6.3
+cicids2017 audit strict all rows 1 RF 0.99543 0.00375 5.5
+cicids2017 audit strict all rows 2 RF 0.99556 0.00388 5.5
+cicids2017 audit strict all rows 3 RF 0.99675 0.004 5.4
+cicids2017 audit strict all rows 4 RF 0.997 0.00288 5.6
+cicids2017 audit submitted unique rows 0 RF 0.99639 0.00241 5.3
+cicids2017 audit submitted unique rows 1 RF 0.99632 0.00228 5.3
+cicids2017 audit submitted unique rows 2 RF 0.9976 0.00266 5.3
+cicids2017 audit submitted unique rows 3 RF 0.99703 0.00216 5.2
+cicids2017 audit submitted unique rows 4 RF 0.99781 0.0019 5.5
+cicids2017 audit clean unique rows 0 RF 0.99639 0.00241 5.3
+cicids2017 audit clean unique rows 1 RF 0.99632 0.00228 5.4
+cicids2017 audit clean unique rows 2 RF 0.9976 0.00266 5.3
+cicids2017 audit clean unique rows 3 RF 0.99703 0.00216 5.3
+cicids2017 audit clean unique rows 4 RF 0.99781 0.0019 5.5
+cicids2017 audit strict unique rows 0 RF 0.99456 0.00431 5.4
+cicids2017 audit strict unique rows 1 RF 0.99412 0.0033 5.4
+cicids2017 audit strict unique rows 2 RF 0.99633 0.00381 5.6
+cicids2017 audit strict unique rows 3 RF 0.9947 0.00393 5.5
+cicids2017 audit strict unique rows 4 RF 0.99626 0.00368 5.7
+cicids2017 0 DT 0.99562 0.00355 1.2
+cicids2017 0 RF 0.99675 0.00216 5.8
+cicids2017 0 XGBoost 0.99795 0.00279 2.6
+cicids2017 0 LightGBM 0.99838 0.00178 1.6
+cicids2017 0 SVM 0.93721 0.05874 57.2
+cicids2017 0 MLP 0.98027 0.02322 7.8
+cicids2017 0 1D-CNN 0.96038 0.02575 32.3
+cicids2017 0 CNN-LSTM 0.95937 0.04593 108.1
+cicids2017 0 Transformer 0.97045 0.02791 333.7
+cicids2017 1 DT 0.99661 0.00304 1.2
+cicids2017 1 RF 0.99675 0.00203 6.0
+cicids2017 1 XGBoost 0.99753 0.00279 1.2
+cicids2017 1 LightGBM 0.9988 0.00178 1.6
+cicids2017 1 SVM 0.93614 0.05735 54.9
+cicids2017 1 MLP 0.97854 0.01396 6.6
+cicids2017 1 1D-CNN 0.95801 0.04174 29.4
+cicids2017 1 CNN-LSTM 0.96618 0.0444 106.4
+cicids2017 1 Transformer 0.96232 0.02449 245.9
+cicids2017 2 DT 0.99584 0.0052 1.2
+cicids2017 2 RF 0.99732 0.00254 6.3
+cicids2017 2 XGBoost 0.99753 0.00368 1.2
+cicids2017 2 LightGBM 0.99852 0.00216 1.6
+cicids2017 2 SVM 0.93717 0.0732 55.3
+cicids2017 2 MLP 0.98125 0.02246 6.6
+cicids2017 2 1D-CNN 0.95858 0.06052 32.6
+cicids2017 2 CNN-LSTM 0.96402 0.02981 106.2
+cicids2017 2 Transformer 0.97178 0.03121 333.0
+cicids2017 3 DT 0.99647 0.00381 1.1
+cicids2017 3 RF 0.99696 0.00216 6.1
+cicids2017 3 XGBoost 0.99788 0.00254 1.2
+cicids2017 3 LightGBM 0.99845 0.00178 1.6
+cicids2017 3 SVM 0.93721 0.07054 56.1
+cicids2017 3 MLP 0.97986 0.02081 6.7
+cicids2017 3 1D-CNN 0.95359 0.07612 32.7
+cicids2017 3 CNN-LSTM 0.95509 0.04073 83.9
+cicids2017 3 Transformer 0.96295 0.03768 290.0
+cicids2017 4 DT 0.99703 0.00304 1.1
+cicids2017 4 RF 0.99788 0.0019 6.3
+cicids2017 4 XGBoost 0.99788 0.0033 1.2
+cicids2017 4 LightGBM 0.99859 0.00216 1.6
+cicids2017 4 SVM 0.94463 0.06572 50.4
+cicids2017 4 MLP 0.98325 0.0184 6.8
+cicids2017 4 1D-CNN 0.9565 0.01066 32.6
+cicids2017 4 CNN-LSTM 0.96455 0.03793 106.4
+cicids2017 4 Transformer 0.97098 0.02677 332.7
+{
+ "DT": [
+  0.996314164670083,
+  0.0005786773976580607
+ ],
+ "RF": [
+  0.9971303928796218,
+  0.0004793537184631027
+ ],
+ "XGBoost": [
+  0.9977560498873881,
+  0.00020804988426550462
+ ],
+ "LightGBM": [
+  0.9985457311147101,
+  0.00016276282543545938
+ ],
+ "SVM": [
+  0.9384734390499965,
+  0.003469849946349184
+ ],
+ "MLP": [
+  0.9806334029145338,
+  0.0017553232821449663
+ ],
+ "1D-CNN": [
+  0.9574119376874748,
+  0.0025448052006708227
+ ],
+ "CNN-LSTM": [
+  0.9618419849808768,
+  0.0045441858361374285
+ ],
+ "Transformer": [
+  0.9676964382570888,
+  0.0046497387044874775
+ ]
+}
+	Command being timed: "/home/lamim/Research/IBN-SDN-Project-main/.venv-revision-detector/bin/python revision/detector_study.py sample results/revision datasets/public/public_sample_cicids2017.csv.xz cicids2017"
+	User time (seconds): 19864.34
+	System time (seconds): 264.83
+	Percent of CPU this job got: 716%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 46:48.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3200692
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 2624934
+	Voluntary context switches: 64835069
+	Involuntary context switches: 1059963
+	Swaps: 0
+	File system inputs: 312
+	File system outputs: 280
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

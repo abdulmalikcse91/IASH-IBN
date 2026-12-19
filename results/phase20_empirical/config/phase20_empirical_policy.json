@@ -1,0 +1,135 @@
+{
+  "intent_id": "PHASE20_EMPIRICAL_PROTECT_SERVER",
+  "intent_name": "protect_empirical_server_with_self_healing",
+  "intent_type": "security",
+  "description": "Intent policy for the five-scale live Mininet-Ryu empirical evaluation.",
+  "stable_roles": {
+    "legitimate_client_1": {
+      "host": "h1",
+      "ip": "10.0.0.11"
+    },
+    "legitimate_client_2": {
+      "host": "h2",
+      "ip": "10.0.0.12"
+    },
+    "protected_server": {
+      "host": "h3",
+      "ip": "10.0.0.100"
+    },
+    "background_client": {
+      "host": "h4",
+      "ip": "10.0.0.20"
+    },
+    "attacker": {
+      "host": "h5",
+      "ip": "10.0.0.250"
+    }
+  },
+  "default_policy": "ALLOW_UNLESS_EXPLICITLY_RESTRICTED",
+  "policies": [
+    {
+      "policy_id": "PH20_ALLOW_CLIENT1_ICMP",
+      "rule_name": "allow_client1_server_icmp",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.11/32",
+      "dst_subnet": "10.0.0.100/32",
+      "protocol": "ICMP",
+      "dst_port": "ANY",
+      "action": "ALLOW",
+      "priority": 200
+    },
+    {
+      "policy_id": "PH20_ALLOW_CLIENT2_ICMP",
+      "rule_name": "allow_client2_server_icmp",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.12/32",
+      "dst_subnet": "10.0.0.100/32",
+      "protocol": "ICMP",
+      "dst_port": "ANY",
+      "action": "ALLOW",
+      "priority": 200
+    },
+    {
+      "policy_id": "PH20_ALLOW_CLIENT1_SERVICE",
+      "rule_name": "allow_client1_protected_service",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.11/32",
+      "dst_subnet": "10.0.0.100/32",
+      "protocol": "TCP",
+      "dst_port": 5201,
+      "action": "ALLOW",
+      "priority": 200
+    },
+    {
+      "policy_id": "PH20_ALLOW_CLIENT2_SERVICE",
+      "rule_name": "allow_client2_protected_service",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.12/32",
+      "dst_subnet": "10.0.0.100/32",
+      "protocol": "TCP",
+      "dst_port": 5201,
+      "action": "ALLOW",
+      "priority": 200
+    },
+    {
+      "policy_id": "PH20_ALLOW_BACKGROUND_TRAFFIC",
+      "rule_name": "allow_background_client_service",
+      "rule_type": "allow",
+      "src_subnet": "10.0.0.20/32",
+      "dst_subnet": "10.0.0.100/32",
+      "protocol": "UDP",
+      "dst_port": 5001,
+      "action": "ALLOW",
+      "priority": 150
+    },
+    {
+      "policy_id": "PH20_RESTRICT_ATTACKER",
+      "rule_name": "block_attacker_to_protected_server",
+      "rule_type": "restrict",
+      "src_subnet": "10.0.0.250/32",
+      "dst_subnet": "10.0.0.100/32",
+      "protocol": "ANY",
+      "dst_port": "ANY",
+      "action": "DROP",
+      "priority": 400
+    }
+  ],
+  "detection": {
+    "observation_window_sec": 2.0,
+    "flow_stats_interval_sec": 1.0,
+    "icmp_packet_rate_threshold": 100.0,
+    "syn_packet_rate_threshold": 80.0,
+    "udp_packet_rate_threshold": 120.0,
+    "unique_destination_port_threshold": 20,
+    "ml_attack_probability_threshold": 0.5
+  },
+  "response_policy": {
+    "icmp_flood": "block_source",
+    "syn_flood": "block_source",
+    "udp_flood": "block_source",
+    "port_scan": "block_source",
+    "unauthorized_access": "drop_flow",
+    "intent_violation": "restore_policy",
+    "ml_attack": "block_source"
+  },
+  "openflow": {
+    "version": "OpenFlow13",
+    "table_miss_priority": 0,
+    "learning_flow_priority": 10,
+    "mitigation_flow_priority": 500,
+    "mitigation_idle_timeout_sec": 0,
+    "mitigation_hard_timeout_sec": 0,
+    "require_barrier_confirmation": true
+  },
+  "assurance": {
+    "enabled": true,
+    "checks": [
+      "attacker_cannot_reach_target",
+      "malicious_flow_blocked_or_removed",
+      "legitimate_service_reachable",
+      "intended_openflow_rule_present",
+      "all_expected_switches_connected"
+    ],
+    "require_all_checks": true
+  }
+}

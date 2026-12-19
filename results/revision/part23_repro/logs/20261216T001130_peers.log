@@ -1,0 +1,103 @@
+1 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'fault': 'false_positive_block'} escalated False 0
+2 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2, 'fault': 'false_positive_block'} escalated False 0
+3 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3, 'fault': 'false_positive_block'} open False 0
+4 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4, 'fault': 'false_positive_block'} escalated False 0
+5 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5, 'fault': 'false_positive_block'} escalated False 0
+6 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'storm': 200, 'tmax': 40} recovered True 1578
+7 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2, 'storm': 200, 'tmax': 40} recovered True 2116
+8 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3, 'storm': 200, 'tmax': 40} recovered True 1781
+9 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4, 'storm': 200, 'tmax': 40} recovered True 1429
+10 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5, 'storm': 200, 'tmax': 40} recovered True 3688
+11 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'fault': 'false_positive_block'} recovered True 3769
+12 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2, 'fault': 'false_positive_block'} recovered True 3749
+13 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3, 'fault': 'false_positive_block'} recovered True 3624
+14 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4, 'fault': 'false_positive_block'} recovered True 5392
+15 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5, 'fault': 'false_positive_block'} recovered True 3759
+16 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'storm': 200, 'tmax': 40} recovered True 2130
+17 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2, 'storm': 200, 'tmax': 40} recovered True 1835
+18 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3, 'storm': 200, 'tmax': 40} recovered True 2104
+19 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4, 'storm': 200, 'tmax': 40} recovered True 1780
+20 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5, 'storm': 200, 'tmax': 40} recovered True 2105
+21 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'fault': 'false_positive_block'} escalated False 0
+22 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2, 'fault': 'false_positive_block'} escalated False 0
+23 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3, 'fault': 'false_positive_block'} escalated False 0
+24 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4, 'fault': 'false_positive_block'} escalated False 0
+25 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5, 'fault': 'false_positive_block'} escalated False 0
+26 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'storm': 200, 'tmax': 40} recovered True 1439
+27 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2, 'storm': 200, 'tmax': 40} recovered True 1739
+28 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3, 'storm': 200, 'tmax': 40} recovered True 1625
+29 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4, 'storm': 200, 'tmax': 40} recovered True 1848
+30 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5, 'storm': 200, 'tmax': 40} recovered True 1825
+31 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'fault': 'false_positive_block'} recovered True 527
+32 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2, 'fault': 'false_positive_block'} recovered True 3749
+33 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3, 'fault': 'false_positive_block'} recovered True 3749
+34 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4, 'fault': 'false_positive_block'} recovered True 4269
+35 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5, 'fault': 'false_positive_block'} recovered True 3736
+36 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'storm': 200, 'tmax': 40} recovered True 3148
+37 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2, 'storm': 200, 'tmax': 40} recovered True 1344
+38 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3, 'storm': 200, 'tmax': 40} recovered True 945
+39 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4, 'storm': 200, 'tmax': 40} recovered True 1677
+40 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5, 'storm': 200, 'tmax': 40} recovered True 2105
+41 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6, 'fault': 'false_positive_block'} escalated False 0
+42 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7, 'fault': 'false_positive_block'} open False 0
+43 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8, 'fault': 'false_positive_block'} escalated False 0
+44 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9, 'fault': 'false_positive_block'} escalated False 0
+45 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10, 'fault': 'false_positive_block'} escalated False 0
+46 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6, 'storm': 200, 'tmax': 40} recovered True 1610
+47 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7, 'storm': 200, 'tmax': 40} recovered True 1370
+48 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8, 'storm': 200, 'tmax': 40} recovered True 2146
+49 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9, 'storm': 200, 'tmax': 40} recovered True 1651
+50 80 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10, 'storm': 200, 'tmax': 40} recovered True 1448
+51 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6, 'fault': 'false_positive_block'} recovered True 3753
+52 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7, 'fault': 'false_positive_block'} recovered True 3752
+53 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8, 'fault': 'false_positive_block'} recovered True 3794
+54 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9, 'fault': 'false_positive_block'} recovered True 3768
+55 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10, 'fault': 'false_positive_block'} recovered True 3796
+56 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6, 'storm': 200, 'tmax': 40} recovered True 1326
+57 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7, 'storm': 200, 'tmax': 40} recovered True 2123
+58 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8, 'storm': 200, 'tmax': 40} recovered True 1665
+59 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9, 'storm': 200, 'tmax': 40} recovered True 1406
+60 80 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10, 'storm': 200, 'tmax': 40} recovered True 3666
+61 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6, 'fault': 'false_positive_block'} escalated False 0
+62 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7, 'fault': 'false_positive_block'} escalated False 0
+63 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8, 'fault': 'false_positive_block'} escalated False 0
+64 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9, 'fault': 'false_positive_block'} escalated False 0
+65 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10, 'fault': 'false_positive_block'} escalated False 0
+66 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6, 'storm': 200, 'tmax': 40} recovered True 1767
+67 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7, 'storm': 200, 'tmax': 40} recovered True 975
+68 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8, 'storm': 200, 'tmax': 40} recovered True 1760
+69 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9, 'storm': 200, 'tmax': 40} recovered False 3144
+70 80 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10, 'storm': 200, 'tmax': 40} recovered True 1320
+71 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6, 'fault': 'false_positive_block'} recovered True 3741
+72 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7, 'fault': 'false_positive_block'} recovered True 3745
+73 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8, 'fault': 'false_positive_block'} recovered True 3755
+74 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9, 'fault': 'false_positive_block'} recovered True 3753
+75 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10, 'fault': 'false_positive_block'} recovered True 3749
+76 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6, 'storm': 200, 'tmax': 40} recovered True 1899
+77 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7, 'storm': 200, 'tmax': 40} recovered True 1967
+78 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8, 'storm': 200, 'tmax': 40} recovered True 2006
+79 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9, 'storm': 200, 'tmax': 40} recovered True 1988
+80 80 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10, 'storm': 200, 'tmax': 40} recovered True 1409
+	Command being timed: "python3 revision/campaign.py peers /home/lamim/Research/IBN-SDN-Project-main/results/revision/campaign_peers.jsonl /home/lamim/Research/IBN-SDN-Project-main/results/revision/live_xgboost.joblib"
+	User time (seconds): 327.63
+	System time (seconds): 67.73
+	Percent of CPU this job got: 30%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 21:20.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 485296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 47
+	Minor (reclaiming a frame) page faults: 9911913
+	Voluntary context switches: 916027
+	Involuntary context switches: 10481
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 11376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

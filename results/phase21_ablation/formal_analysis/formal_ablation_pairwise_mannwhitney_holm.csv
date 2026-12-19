@@ -1,0 +1,73 @@
+metric,metric_label,mode_1,mode_1_label,mode_2,mode_2_label,n_1,n_2,median_1,median_2,mann_whitney_u,raw_p_value,cliffs_delta,effect_magnitude,holm_adjusted_p_value,significant_after_holm
+flow_rule_installation_time_ms,Flow-rule installation time (ms),rule_only,Rule only,ml_only,ML only,5,5,62.0093760000,185.8618710000,0.0000000000,0.0079365079,-1.0000000000,large,0.0476190476,True
+flow_rule_installation_time_ms,Flow-rule installation time (ms),rule_only,Rule only,hybrid_no_assurance,Hybrid without assurance,5,5,62.0093760000,181.9269870000,0.0000000000,0.0079365079,-1.0000000000,large,0.0476190476,True
+flow_rule_installation_time_ms,Flow-rule installation time (ms),rule_only,Rule only,full_iash_ibn,Full IASH-IBN,5,5,62.0093760000,209.4462940000,0.0000000000,0.0079365079,-1.0000000000,large,0.0476190476,True
+flow_rule_installation_time_ms,Flow-rule installation time (ms),ml_only,ML only,hybrid_no_assurance,Hybrid without assurance,5,5,185.8618710000,181.9269870000,11.0000000000,0.8412698413,-0.1200000000,negligible,0.9285714286,False
+flow_rule_installation_time_ms,Flow-rule installation time (ms),ml_only,ML only,full_iash_ibn,Full IASH-IBN,5,5,185.8618710000,209.4462940000,7.0000000000,0.3095238095,-0.4400000000,medium,0.9285714286,False
+flow_rule_installation_time_ms,Flow-rule installation time (ms),hybrid_no_assurance,Hybrid without assurance,full_iash_ibn,Full IASH-IBN,5,5,181.9269870000,209.4462940000,8.0000000000,0.4206349206,-0.3600000000,medium,0.9285714286,False
+mitigation_response_time_ms,Mitigation response time (ms),rule_only,Rule only,ml_only,ML only,5,5,63.7939580000,193.4173000000,0.0000000000,0.0079365079,-1.0000000000,large,0.0476190476,True
+mitigation_response_time_ms,Mitigation response time (ms),rule_only,Rule only,hybrid_no_assurance,Hybrid without assurance,5,5,63.7939580000,191.9799930000,0.0000000000,0.0079365079,-1.0000000000,large,0.0476190476,True
+mitigation_response_time_ms,Mitigation response time (ms),rule_only,Rule only,full_iash_ibn,Full IASH-IBN,5,5,63.7939580000,235.7859160000,0.0000000000,0.0079365079,-1.0000000000,large,0.0476190476,True
+mitigation_response_time_ms,Mitigation response time (ms),ml_only,ML only,hybrid_no_assurance,Hybrid without assurance,5,5,193.4173000000,191.9799930000,12.0000000000,1.0000000000,-0.0400000000,negligible,1.0000000000,False
+mitigation_response_time_ms,Mitigation response time (ms),ml_only,ML only,full_iash_ibn,Full IASH-IBN,5,5,193.4173000000,235.7859160000,9.0000000000,0.5476190476,-0.2800000000,small,1.0000000000,False
+mitigation_response_time_ms,Mitigation response time (ms),hybrid_no_assurance,Hybrid without assurance,full_iash_ibn,Full IASH-IBN,5,5,191.9799930000,235.7859160000,8.0000000000,0.4206349206,-0.3600000000,medium,1.0000000000,False
+residual_risk,Residual risk,no_defense,No defense,detection_only,Detection only,5,5,0.6000000000,0.6000000000,12.5000000000,1.0000000000,0.0000000000,negligible,1.0000000000,False
+residual_risk,Residual risk,no_defense,No defense,rule_only,Rule only,5,5,0.6000000000,0.0000000000,25.0000000000,0.0039767517,1.0000000000,large,0.0596512756,False
+residual_risk,Residual risk,no_defense,No defense,ml_only,ML only,5,5,0.6000000000,0.0000000000,25.0000000000,0.0039767517,1.0000000000,large,0.0596512756,False
+residual_risk,Residual risk,no_defense,No defense,hybrid_no_assurance,Hybrid without assurance,5,5,0.6000000000,0.0000000000,25.0000000000,0.0039767517,1.0000000000,large,0.0596512756,False
+residual_risk,Residual risk,no_defense,No defense,full_iash_ibn,Full IASH-IBN,5,5,0.6000000000,0.0000000000,25.0000000000,0.0039767517,1.0000000000,large,0.0596512756,False
+residual_risk,Residual risk,detection_only,Detection only,rule_only,Rule only,5,5,0.6000000000,0.0000000000,25.0000000000,0.0039767517,1.0000000000,large,0.0596512756,False
+residual_risk,Residual risk,detection_only,Detection only,ml_only,ML only,5,5,0.6000000000,0.0000000000,25.0000000000,0.0039767517,1.0000000000,large,0.0596512756,False
+residual_risk,Residual risk,detection_only,Detection only,hybrid_no_assurance,Hybrid without assurance,5,5,0.6000000000,0.0000000000,25.0000000000,0.0039767517,1.0000000000,large,0.0596512756,False
+residual_risk,Residual risk,detection_only,Detection only,full_iash_ibn,Full IASH-IBN,5,5,0.6000000000,0.0000000000,25.0000000000,0.0039767517,1.0000000000,large,0.0596512756,False
+residual_risk,Residual risk,rule_only,Rule only,ml_only,ML only,5,5,0.0000000000,0.0000000000,12.5000000000,1.0000000000,0.0000000000,negligible,1.0000000000,False
+residual_risk,Residual risk,rule_only,Rule only,hybrid_no_assurance,Hybrid without assurance,5,5,0.0000000000,0.0000000000,12.5000000000,1.0000000000,0.0000000000,negligible,1.0000000000,False
+residual_risk,Residual risk,rule_only,Rule only,full_iash_ibn,Full IASH-IBN,5,5,0.0000000000,0.0000000000,12.5000000000,1.0000000000,0.0000000000,negligible,1.0000000000,False
+residual_risk,Residual risk,ml_only,ML only,hybrid_no_assurance,Hybrid without assurance,5,5,0.0000000000,0.0000000000,12.5000000000,1.0000000000,0.0000000000,negligible,1.0000000000,False
+residual_risk,Residual risk,ml_only,ML only,full_iash_ibn,Full IASH-IBN,5,5,0.0000000000,0.0000000000,12.5000000000,1.0000000000,0.0000000000,negligible,1.0000000000,False
+residual_risk,Residual risk,hybrid_no_assurance,Hybrid without assurance,full_iash_ibn,Full IASH-IBN,5,5,0.0000000000,0.0000000000,12.5000000000,1.0000000000,0.0000000000,negligible,1.0000000000,False
+throughput_mbps,Throughput (Mbps),no_defense,No defense,detection_only,Detection only,5,5,92.2026640000,91.6277730000,23.0000000000,0.0317460317,0.8400000000,large,0.4761904762,False
+throughput_mbps,Throughput (Mbps),no_defense,No defense,rule_only,Rule only,5,5,92.2026640000,92.9301820000,5.0000000000,0.1507936508,-0.6000000000,large,1.0000000000,False
+throughput_mbps,Throughput (Mbps),no_defense,No defense,ml_only,ML only,5,5,92.2026640000,91.3751350000,15.0000000000,0.6904761905,0.2000000000,small,1.0000000000,False
+throughput_mbps,Throughput (Mbps),no_defense,No defense,hybrid_no_assurance,Hybrid without assurance,5,5,92.2026640000,92.8701640000,5.0000000000,0.1507936508,-0.6000000000,large,1.0000000000,False
+throughput_mbps,Throughput (Mbps),no_defense,No defense,full_iash_ibn,Full IASH-IBN,5,5,92.2026640000,92.5893790000,7.0000000000,0.3095238095,-0.4400000000,medium,1.0000000000,False
+throughput_mbps,Throughput (Mbps),detection_only,Detection only,rule_only,Rule only,5,5,91.6277730000,92.9301820000,5.0000000000,0.1507936508,-0.6000000000,large,1.0000000000,False
+throughput_mbps,Throughput (Mbps),detection_only,Detection only,ml_only,ML only,5,5,91.6277730000,91.3751350000,15.0000000000,0.6904761905,0.2000000000,small,1.0000000000,False
+throughput_mbps,Throughput (Mbps),detection_only,Detection only,hybrid_no_assurance,Hybrid without assurance,5,5,91.6277730000,92.8701640000,5.0000000000,0.1507936508,-0.6000000000,large,1.0000000000,False
+throughput_mbps,Throughput (Mbps),detection_only,Detection only,full_iash_ibn,Full IASH-IBN,5,5,91.6277730000,92.5893790000,4.0000000000,0.0952380952,-0.6800000000,large,1.0000000000,False
+throughput_mbps,Throughput (Mbps),rule_only,Rule only,ml_only,ML only,5,5,92.9301820000,91.3751350000,21.0000000000,0.0952380952,0.6800000000,large,1.0000000000,False
+throughput_mbps,Throughput (Mbps),rule_only,Rule only,hybrid_no_assurance,Hybrid without assurance,5,5,92.9301820000,92.8701640000,20.0000000000,0.1507936508,0.6000000000,large,1.0000000000,False
+throughput_mbps,Throughput (Mbps),rule_only,Rule only,full_iash_ibn,Full IASH-IBN,5,5,92.9301820000,92.5893790000,20.0000000000,0.1507936508,0.6000000000,large,1.0000000000,False
+throughput_mbps,Throughput (Mbps),ml_only,ML only,hybrid_no_assurance,Hybrid without assurance,5,5,91.3751350000,92.8701640000,2.0000000000,0.0317460317,-0.8400000000,large,0.4761904762,False
+throughput_mbps,Throughput (Mbps),ml_only,ML only,full_iash_ibn,Full IASH-IBN,5,5,91.3751350000,92.5893790000,4.0000000000,0.0952380952,-0.6800000000,large,1.0000000000,False
+throughput_mbps,Throughput (Mbps),hybrid_no_assurance,Hybrid without assurance,full_iash_ibn,Full IASH-IBN,5,5,92.8701640000,92.5893790000,20.0000000000,0.1507936508,0.6000000000,large,1.0000000000,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),no_defense,No defense,detection_only,Detection only,5,5,2.8750000000,15.4113637500,0.0000000000,0.0079365079,-1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),no_defense,No defense,rule_only,Rule only,5,5,2.8750000000,2.8750000000,12.5000000000,1.0000000000,0.0000000000,negligible,1.0000000000,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),no_defense,No defense,ml_only,ML only,5,5,2.8750000000,16.9312500000,0.0000000000,0.0079365079,-1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),no_defense,No defense,hybrid_no_assurance,Hybrid without assurance,5,5,2.8750000000,4.2409090000,0.0000000000,0.0079365079,-1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),no_defense,No defense,full_iash_ibn,Full IASH-IBN,5,5,2.8750000000,4.8431817500,0.0000000000,0.0079365079,-1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),detection_only,Detection only,rule_only,Rule only,5,5,15.4113637500,2.8750000000,25.0000000000,0.0079365079,1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),detection_only,Detection only,ml_only,ML only,5,5,15.4113637500,16.9312500000,2.0000000000,0.0317460317,-0.8400000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),detection_only,Detection only,hybrid_no_assurance,Hybrid without assurance,5,5,15.4113637500,4.2409090000,25.0000000000,0.0079365079,1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),detection_only,Detection only,full_iash_ibn,Full IASH-IBN,5,5,15.4113637500,4.8431817500,25.0000000000,0.0079365079,1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),rule_only,Rule only,ml_only,ML only,5,5,2.8750000000,16.9312500000,0.0000000000,0.0079365079,-1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),rule_only,Rule only,hybrid_no_assurance,Hybrid without assurance,5,5,2.8750000000,4.2409090000,0.0000000000,0.0079365079,-1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),rule_only,Rule only,full_iash_ibn,Full IASH-IBN,5,5,2.8750000000,4.8431817500,0.0000000000,0.0079365079,-1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),ml_only,ML only,hybrid_no_assurance,Hybrid without assurance,5,5,16.9312500000,4.2409090000,25.0000000000,0.0079365079,1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),ml_only,ML only,full_iash_ibn,Full IASH-IBN,5,5,16.9312500000,4.8431817500,25.0000000000,0.0079365079,1.0000000000,large,0.1190476190,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),hybrid_no_assurance,Hybrid without assurance,full_iash_ibn,Full IASH-IBN,5,5,4.2409090000,4.8431817500,3.0000000000,0.0555555556,-0.7600000000,large,0.1190476190,False
+memory_usage_mb_mean,Controller memory usage (MB),no_defense,No defense,detection_only,Detection only,5,5,236.7200520000,238.9335940000,0.0000000000,0.0114120364,-1.0000000000,large,0.1041408983,False
+memory_usage_mb_mean,Controller memory usage (MB),no_defense,No defense,rule_only,Rule only,5,5,236.7200520000,236.7382810000,10.0000000000,0.6547208460,-0.2000000000,small,0.6547208460,False
+memory_usage_mb_mean,Controller memory usage (MB),no_defense,No defense,ml_only,ML only,5,5,236.7200520000,239.8007810000,0.0000000000,0.0109094984,-1.0000000000,large,0.1041408983,False
+memory_usage_mb_mean,Controller memory usage (MB),no_defense,No defense,hybrid_no_assurance,Hybrid without assurance,5,5,236.7200520000,239.4453120000,0.0000000000,0.0094673544,-1.0000000000,large,0.1041408983,False
+memory_usage_mb_mean,Controller memory usage (MB),no_defense,No defense,full_iash_ibn,Full IASH-IBN,5,5,236.7200520000,239.1640620000,0.0000000000,0.0094673544,-1.0000000000,large,0.1041408983,False
+memory_usage_mb_mean,Controller memory usage (MB),detection_only,Detection only,rule_only,Rule only,5,5,238.9335940000,236.7382810000,25.0000000000,0.0070887208,1.0000000000,large,0.0870269587,False
+memory_usage_mb_mean,Controller memory usage (MB),detection_only,Detection only,ml_only,ML only,5,5,238.9335940000,239.8007810000,0.0000000000,0.0106622747,-1.0000000000,large,0.1041408983,False
+memory_usage_mb_mean,Controller memory usage (MB),detection_only,Detection only,hybrid_no_assurance,Hybrid without assurance,5,5,238.9335940000,239.4453120000,2.0000000000,0.0300595679,-0.8400000000,large,0.1803574074,False
+memory_usage_mb_mean,Controller memory usage (MB),detection_only,Detection only,full_iash_ibn,Full IASH-IBN,5,5,238.9335940000,239.1640620000,4.0000000000,0.0826622521,-0.6800000000,large,0.3731959153,False
+memory_usage_mb_mean,Controller memory usage (MB),rule_only,Rule only,ml_only,ML only,5,5,236.7382810000,239.8007810000,0.0000000000,0.0066943814,-1.0000000000,large,0.0870269587,False
+memory_usage_mb_mean,Controller memory usage (MB),rule_only,Rule only,hybrid_no_assurance,Hybrid without assurance,5,5,236.7382810000,239.4453120000,0.0000000000,0.0055836168,-1.0000000000,large,0.0837542521,False
+memory_usage_mb_mean,Controller memory usage (MB),rule_only,Rule only,full_iash_ibn,Full IASH-IBN,5,5,236.7382810000,239.1640620000,0.0000000000,0.0055836168,-1.0000000000,large,0.0837542521,False
+memory_usage_mb_mean,Controller memory usage (MB),ml_only,ML only,hybrid_no_assurance,Hybrid without assurance,5,5,239.8007810000,239.4453120000,21.0000000000,0.0806548835,0.6800000000,large,0.3731959153,False
+memory_usage_mb_mean,Controller memory usage (MB),ml_only,ML only,full_iash_ibn,Full IASH-IBN,5,5,239.8007810000,239.1640620000,21.0000000000,0.0806548835,0.6800000000,large,0.3731959153,False
+memory_usage_mb_mean,Controller memory usage (MB),hybrid_no_assurance,Hybrid without assurance,full_iash_ibn,Full IASH-IBN,5,5,239.4453120000,239.1640620000,21.0000000000,0.0746391831,0.6800000000,large,0.3731959153,False

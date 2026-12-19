@@ -1,0 +1,49 @@
+defense_mode,mode_label,outcome,successes,total,rate,rate_percent,ci95_lower_percent,ci95_upper_percent
+no_defense,No defense,detection_success,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+no_defense,No defense,mitigation_success,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+no_defense,No defense,assurance_executed,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+no_defense,No defense,attacker_blocked,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+no_defense,No defense,malicious_flow_blocked_or_removed,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+no_defense,No defense,legitimate_service_preserved,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+no_defense,No defense,intended_rule_present,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+no_defense,No defense,verified_recovery,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+detection_only,Detection only,detection_success,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+detection_only,Detection only,mitigation_success,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+detection_only,Detection only,assurance_executed,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+detection_only,Detection only,attacker_blocked,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+detection_only,Detection only,malicious_flow_blocked_or_removed,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+detection_only,Detection only,legitimate_service_preserved,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+detection_only,Detection only,intended_rule_present,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+detection_only,Detection only,verified_recovery,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+rule_only,Rule only,detection_success,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+rule_only,Rule only,mitigation_success,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+rule_only,Rule only,assurance_executed,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+rule_only,Rule only,attacker_blocked,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+rule_only,Rule only,malicious_flow_blocked_or_removed,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+rule_only,Rule only,legitimate_service_preserved,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+rule_only,Rule only,intended_rule_present,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+rule_only,Rule only,verified_recovery,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+ml_only,ML only,detection_success,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+ml_only,ML only,mitigation_success,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+ml_only,ML only,assurance_executed,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+ml_only,ML only,attacker_blocked,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+ml_only,ML only,malicious_flow_blocked_or_removed,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+ml_only,ML only,legitimate_service_preserved,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+ml_only,ML only,intended_rule_present,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+ml_only,ML only,verified_recovery,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+hybrid_no_assurance,Hybrid without assurance,detection_success,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+hybrid_no_assurance,Hybrid without assurance,mitigation_success,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+hybrid_no_assurance,Hybrid without assurance,assurance_executed,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+hybrid_no_assurance,Hybrid without assurance,attacker_blocked,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+hybrid_no_assurance,Hybrid without assurance,malicious_flow_blocked_or_removed,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+hybrid_no_assurance,Hybrid without assurance,legitimate_service_preserved,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+hybrid_no_assurance,Hybrid without assurance,intended_rule_present,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+hybrid_no_assurance,Hybrid without assurance,verified_recovery,0,5,0.0000000000,0.0000000000,0.0000000000,43.4482464783
+full_iash_ibn,Full IASH-IBN,detection_success,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+full_iash_ibn,Full IASH-IBN,mitigation_success,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+full_iash_ibn,Full IASH-IBN,assurance_executed,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+full_iash_ibn,Full IASH-IBN,attacker_blocked,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+full_iash_ibn,Full IASH-IBN,malicious_flow_blocked_or_removed,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+full_iash_ibn,Full IASH-IBN,legitimate_service_preserved,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+full_iash_ibn,Full IASH-IBN,intended_rule_present,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000
+full_iash_ibn,Full IASH-IBN,verified_recovery,5,5,1.0000000000,100.0000000000,56.5517535217,100.0000000000

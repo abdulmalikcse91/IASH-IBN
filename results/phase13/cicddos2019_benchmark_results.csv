@@ -1,0 +1,2 @@
+dataset,model,samples,features,accuracy,precision,recall,f1_score,false_positive_rate,false_negative_rate,inference_time_ms
+CICDDoS2019,Random Forest,180000,82,0.9998055555555555,0.9998590079801484,0.9999435984207558,0.9999013014113898,0.009259259259259259,5.640157924421884e-05,0.002714572833332972

@@ -1,0 +1,4 @@
+dataset,dataset_role,model,samples,features,accuracy,precision,recall,f1_score,false_positive_rate,false_negative_rate,inference_time_ms
+Self-generated IBN-SDN,Main proposed dataset,Decision Tree,70000,21,1.0,1.0,1.0,1.0,0.0,0.0,0.0037823189523762
+CICIDS2017,General IDS public benchmark,Random Forest,400000,78,0.99805,0.995580684993826,0.9942883105082104,0.994934078067156,0.0010527456535537,0.0057116894917894,0.0048282570375022
+CICDDoS2019,DDoS-focused public benchmark,Random Forest,180000,82,0.9998055555555556,0.9998590079801484,0.9999435984207558,0.9999013014113898,0.0092592592592592,5.640157924421884e-05,0.0027145728333329

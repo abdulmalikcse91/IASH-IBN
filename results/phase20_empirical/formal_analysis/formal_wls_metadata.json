@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-06-12T18:06:35.785620+00:00",
+  "analysis_status": "PASS",
+  "method": "Weighted Least Squares",
+  "analysis_level": "Five topology-level means, each calculated from five empirical repetitions.",
+  "weight_definition": "Inverse variance of topology mean: weight = repetitions / sample_variance.",
+  "confidence_level": 0.95,
+  "primary_predictor": "hosts",
+  "sensitivity_predictor": "switches",
+  "joint_hosts_switches_model_omitted": true,
+  "joint_model_omission_reason": "Hosts and switches are strongly correlated, and only five topology-level observations are available.",
+  "hosts_switches_correlation": 0.9949013487729071,
+  "invariant_metrics": [
+    "packet_loss_percent"
+  ],
+  "interpretation_note": "A non-significant slope must not be described as a consistent scalability trend.",
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "statsmodels": "0.14.6"
+  },
+  "sha256": {
+    "summary_csv": "b5aef5f3b3483d5368fb7d42961b3ccfeeb51ef12a963572eff026065727b055",
+    "wls_results_csv": "44fbe9caeead54947fd19fb922de19744ba947648680afd94861190bbd7adcb2",
+    "wls_residuals_csv": "755cdcd73c2a3bdf93479e4c5859ac6883517df2e429d7536ae09b8020df491c"
+  }
+}

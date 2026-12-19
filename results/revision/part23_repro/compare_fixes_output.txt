@@ -1,0 +1,60 @@
+confirm_by_size 100
+  before: restored 22/22  legit restricted 8, blocked 6  false closures 0  recovery 3.31 s  loss 11.7%
+  after:  restored 22/22  legit restricted 0, blocked 0  false closures 0  recovery 1.72 s  loss 0.0%
+  Fisher p (legit_restricted) = 0.0036
+confirm_by_size 50
+  before: restored 22/22  legit restricted 10, blocked 3  false closures 0  recovery 2.63 s  loss 4.0%
+  after:  restored 22/22  legit restricted 0, blocked 0  false closures 0  recovery 1.73 s  loss 0.0%
+  Fisher p (legit_restricted) = 0.00052
+confirm_by_size 75
+  before: restored 22/22  legit restricted 13, blocked 6  false closures 0  recovery 2.84 s  loss 8.3%
+  after:  restored 22/22  legit restricted 0, blocked 0  false closures 0  recovery 1.92 s  loss 0.0%
+  Fisher p (legit_restricted) = 1.9e-05
+confirm_by_size 8
+  before: restored 34/34  legit restricted 1, blocked 0  false closures 0  recovery 1.61 s  loss 0.0%
+  after:  restored 34/34  legit restricted 0, blocked 0  false closures 0  recovery 1.72 s  loss 0.0%
+  Fisher p (legit_restricted) = 1
+confirm_by_attack icmp_flood
+  before: restored 10/10  legit restricted 5, blocked 3  false closures 0  recovery 2.87 s  loss 13.8%
+  after:  restored 10/10  legit restricted 0, blocked 0  false closures 0  recovery 1.69 s  loss 0.0%
+  Fisher p (restored) = 1
+confirm_by_attack intent_policy_violation
+  before: restored 10/10  legit restricted 3, blocked 2  false closures 0  recovery 2.88 s  loss 5.6%
+  after:  restored 10/10  legit restricted 0, blocked 0  false closures 0  recovery 1.25 s  loss 0.0%
+  Fisher p (restored) = 1
+confirm_by_attack port_scan
+  before: restored 10/10  legit restricted 3, blocked 2  false closures 0  recovery 1.63 s  loss 5.1%
+  after:  restored 10/10  legit restricted 0, blocked 0  false closures 0  recovery 1.40 s  loss 0.0%
+  Fisher p (restored) = 1
+confirm_by_attack repetition
+  before: restored 10/10  legit restricted 4, blocked 0  false closures 0  recovery 4.50 s  loss 0.0%
+  after:  restored 10/10  legit restricted 0, blocked 0  false closures 0  recovery 3.55 s  loss 0.0%
+  Fisher p (restored) = 1
+confirm_by_attack syn_flood
+  before: restored 10/10  legit restricted 3, blocked 2  false closures 0  recovery 1.91 s  loss 9.1%
+  after:  restored 10/10  legit restricted 0, blocked 0  false closures 0  recovery 1.80 s  loss 0.0%
+  Fisher p (restored) = 1
+confirm_by_attack udp_flood
+  before: restored 40/40  legit restricted 11, blocked 5  false closures 0  recovery 2.30 s  loss 3.3%
+  after:  restored 40/40  legit restricted 0, blocked 0  false closures 0  recovery 1.69 s  loss 0.0%
+  Fisher p (restored) = 1
+confirm_by_attack unauthorized_access
+  before: restored 10/10  legit restricted 3, blocked 1  false closures 0  recovery 1.94 s  loss 6.0%
+  after:  restored 10/10  legit restricted 0, blocked 0  false closures 0  recovery 1.23 s  loss 0.0%
+  Fisher p (restored) = 1
+peers 2 controllers, 200 new flows/s
+  before: restored 10/10  legit restricted 0, blocked 0  false closures 0  recovery 1.88 s  loss 0.0%
+  after:  restored 10/10  legit restricted 0, blocked 0  false closures 0  recovery 2.01 s  loss 0.0%
+  Fisher p (restored) = 1
+peers 2 controllers, wrong block injected
+  before: restored 0/10  legit restricted 10, blocked 2  false closures 0  recovery 0.00 s  loss 23.6%
+  after:  restored 10/10  legit restricted 10, blocked 0  false closures 0  recovery 3.92 s  loss 0.4%
+  Fisher p (restored) = 1.1e-05
+peers 4 controllers, 200 new flows/s
+  before: restored 9/10  legit restricted 1, blocked 0  false closures 1  recovery 1.74 s  loss 0.0%
+  after:  restored 10/10  legit restricted 1, blocked 0  false closures 0  recovery 1.85 s  loss 0.0%
+  Fisher p (restored) = 1
+peers 4 controllers, wrong block injected
+  before: restored 0/10  legit restricted 10, blocked 0  false closures 0  recovery 0.00 s  loss 3.6%
+  after:  restored 10/10  legit restricted 10, blocked 0  false closures 0  recovery 3.48 s  loss 1.3%
+  Fisher p (restored) = 1.1e-05

@@ -1,0 +1,60 @@
+{
+  "generated_at_utc": "2026-06-12T13:11:11.866925+00:00",
+  "model_path": "models/ml_revision/xgboost_pipeline.joblib",
+  "model_sha256": "8d2786e2b33af742ed5de845d6001d3edb20aabb0fb79e6c83e8b74fffeab425",
+  "model_size_bytes": 284575,
+  "model_type": "XGBoost leakage-safe Scikit-learn pipeline",
+  "training_seed": 42,
+  "dataset_rows": 70000,
+  "training_rows": 49000,
+  "validation_rows": 10500,
+  "test_rows": 10500,
+  "feature_count": 18,
+  "features": [
+    "switch_id",
+    "src_zone",
+    "dst_zone",
+    "src_port",
+    "dst_port",
+    "protocol",
+    "packet_count",
+    "byte_count",
+    "duration_sec",
+    "packet_rate",
+    "byte_rate",
+    "flow_count_per_src",
+    "unique_dst_ip_count",
+    "unique_dst_port_count",
+    "icmp_count",
+    "syn_count",
+    "udp_count",
+    "packet_in_rate"
+  ],
+  "test_metrics": {
+    "accuracy": 0.999429,
+    "precision": 0.999867,
+    "recall": 0.999333,
+    "f1_score": 0.9996,
+    "false_positive_rate": 0.000333,
+    "false_negative_rate": 0.000667,
+    "roc_auc": 0.999999,
+    "pr_auc": 1.0,
+    "confusion_matrix": [
+      [
+        2999,
+        1
+      ],
+      [
+        5,
+        7495
+      ]
+    ]
+  },
+  "software_versions": {
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.2.0",
+    "joblib": "1.5.3",
+    "pandas": "2.2.2",
+    "numpy": "2.0.2"
+  }
+}

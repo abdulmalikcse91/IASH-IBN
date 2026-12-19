@@ -1,0 +1,234 @@
+{
+ "source": "datasets/public/public_sample_cicddos2019.csv.xz",
+ "sha256": "3ade8f8a4ce029b18c2c2f1c90a20ec514303b3baf258dfcbcaf9ccfd52e18cb",
+ "script": "results/revision/part1_repro/crossday_by_type.py",
+ "model": "RF as in detector_study.CLASSIC (150 trees, random_state=42, class_weight=balanced), clean features of the unique rows, threshold 0.5",
+ "label_mapping": {
+  "BENIGN": "BENIGN",
+  "DrDoS_DNS": "DNS",
+  "DrDoS_LDAP": "LDAP",
+  "DrDoS_MSSQL": "MSSQL",
+  "DrDoS_NTP": "NTP",
+  "DrDoS_NetBIOS": "NETBIOS",
+  "DrDoS_SNMP": "SNMP",
+  "DrDoS_SSDP": "SSDP",
+  "DrDoS_UDP": "UDP",
+  "LDAP": "LDAP",
+  "MSSQL": "MSSQL",
+  "NetBIOS": "NETBIOS",
+  "Portmap": "PORTMAP",
+  "Syn": "SYN",
+  "TFTP": "TFTP",
+  "UDP": "UDP",
+  "UDP-lag": "UDPLAG",
+  "UDPLag": "UDPLAG",
+  "WebDDoS": "WEBDDOS"
+ },
+ "attack_types_by_day": {
+  "01-12": [
+   "DNS",
+   "LDAP",
+   "MSSQL",
+   "NETBIOS",
+   "NTP",
+   "SNMP",
+   "SSDP",
+   "SYN",
+   "TFTP",
+   "UDP",
+   "UDPLAG",
+   "WEBDDOS"
+  ],
+  "03-11": [
+   "LDAP",
+   "MSSQL",
+   "NETBIOS",
+   "PORTMAP",
+   "SYN",
+   "UDP",
+   "UDPLAG"
+  ]
+ },
+ "directions": {
+  "train 03-11": {
+   "test_day": "01-12",
+   "f1": 0.8930307015036304,
+   "f1_stored": 0.8930307015036304,
+   "f1_equal": true,
+   "recall_all": {
+    "k": 15620,
+    "n": 19359,
+    "recall": 0.8068598584637636
+   },
+   "types_shared": [
+    "LDAP",
+    "MSSQL",
+    "NETBIOS",
+    "SYN",
+    "UDP",
+    "UDPLAG"
+   ],
+   "types_test_day_only": [
+    "DNS",
+    "NTP",
+    "SNMP",
+    "SSDP",
+    "TFTP",
+    "WEBDDOS"
+   ],
+   "recall_shared_types": {
+    "k": 7105,
+    "n": 10320,
+    "recall": 0.688468992248062
+   },
+   "recall_test_day_only_types": {
+    "k": 8515,
+    "n": 9039,
+    "recall": 0.9420289855072463
+   },
+   "recall_by_type": {
+    "DNS": {
+     "k": 1691,
+     "n": 1720,
+     "recall": 0.983139534883721
+    },
+    "LDAP": {
+     "k": 1719,
+     "n": 1720,
+     "recall": 0.9994186046511628
+    },
+    "MSSQL": {
+     "k": 1720,
+     "n": 1720,
+     "recall": 1.0
+    },
+    "NETBIOS": {
+     "k": 1719,
+     "n": 1720,
+     "recall": 0.9994186046511628
+    },
+    "NTP": {
+     "k": 1680,
+     "n": 1720,
+     "recall": 0.9767441860465116
+    },
+    "SNMP": {
+     "k": 1720,
+     "n": 1720,
+     "recall": 1.0
+    },
+    "SSDP": {
+     "k": 1719,
+     "n": 1720,
+     "recall": 0.9994186046511628
+    },
+    "SYN": {
+     "k": 3,
+     "n": 1720,
+     "recall": 0.0017441860465116279
+    },
+    "TFTP": {
+     "k": 1705,
+     "n": 1720,
+     "recall": 0.9912790697674418
+    },
+    "UDP": {
+     "k": 1720,
+     "n": 1720,
+     "recall": 1.0
+    },
+    "UDPLAG": {
+     "k": 224,
+     "n": 1720,
+     "recall": 0.13023255813953488
+    },
+    "WEBDDOS": {
+     "k": 0,
+     "n": 439,
+     "recall": 0.0
+    }
+   },
+   "benign_test": {
+    "k": 3,
+    "n": 19771,
+    "recall": 0.00015173739315158566,
+    "note": "k = benign flows predicted as attack (false positives)"
+   }
+  },
+  "train 01-12": {
+   "test_day": "03-11",
+   "f1": 0.9959144204037229,
+   "f1_stored": 0.9959144204037229,
+   "f1_equal": true,
+   "recall_all": {
+    "k": 20598,
+    "n": 20639,
+    "recall": 0.9980134696448472
+   },
+   "types_shared": [
+    "LDAP",
+    "MSSQL",
+    "NETBIOS",
+    "SYN",
+    "UDP",
+    "UDPLAG"
+   ],
+   "types_test_day_only": [
+    "PORTMAP"
+   ],
+   "recall_shared_types": {
+    "k": 18879,
+    "n": 18919,
+    "recall": 0.9978857233469
+   },
+   "recall_test_day_only_types": {
+    "k": 1719,
+    "n": 1720,
+    "recall": 0.9994186046511628
+   },
+   "recall_by_type": {
+    "LDAP": {
+     "k": 3439,
+     "n": 3440,
+     "recall": 0.9997093023255814
+    },
+    "MSSQL": {
+     "k": 3439,
+     "n": 3440,
+     "recall": 0.9997093023255814
+    },
+    "NETBIOS": {
+     "k": 3437,
+     "n": 3438,
+     "recall": 0.9997091332169866
+    },
+    "PORTMAP": {
+     "k": 1719,
+     "n": 1720,
+     "recall": 0.9994186046511628
+    },
+    "SYN": {
+     "k": 3441,
+     "n": 3441,
+     "recall": 1.0
+    },
+    "UDP": {
+     "k": 3440,
+     "n": 3440,
+     "recall": 1.0
+    },
+    "UDPLAG": {
+     "k": 1683,
+     "n": 1720,
+     "recall": 0.9784883720930233
+    }
+   },
+   "benign_test": {
+    "k": 128,
+    "n": 19350,
+    "recall": 0.006614987080103359,
+    "note": "k = benign flows predicted as attack (false positives)"
+   }
+  }
+ }
+}

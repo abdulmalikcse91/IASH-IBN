@@ -1,0 +1,60 @@
+{
+  "assurance_checks": {
+    "all_expected_switches_connected": true,
+    "attacker_cannot_reach_target": true,
+    "discovered_source_matches_ground_truth": true,
+    "intended_openflow_rule_present": true,
+    "legitimate_service_reachable": true,
+    "malicious_flow_blocked_or_removed": true
+  },
+  "assurance_checks_passed": 6,
+  "assurance_checks_total": 6,
+  "assurance_success": true,
+  "client1_service_probe": {
+    "packet_loss_percent": 0.0,
+    "packets_received": 3,
+    "packets_transmitted": 3
+  },
+  "client2_service_probe": {
+    "packet_loss_percent": 0.0,
+    "packets_received": 3,
+    "packets_transmitted": 3
+  },
+  "defense_mode": "full_iash_ibn",
+  "detection_success": true,
+  "discovered_attacker_ip": "10.0.0.21",
+  "ground_truth_attacker_host": "h6",
+  "ground_truth_attacker_ip": "10.0.0.21",
+  "ground_truth_attacker_switch": "s3",
+  "mitigation_success": true,
+  "residual_risk": 0.0,
+  "run_id": "PH22-20260613T090220522441Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R01",
+  "run_status": "COMPLETED",
+  "server_local_service_probe": {
+    "attempt": 1,
+    "attempts_configured": 3,
+    "attempts_used": 1,
+    "error": "",
+    "probe_history": [
+      {
+        "attempt": 1,
+        "error": "",
+        "response": "OK",
+        "success": true,
+        "target_ip": "127.0.0.1",
+        "target_port": 5201
+      }
+    ],
+    "response": "OK",
+    "success": true,
+    "target_ip": "127.0.0.1",
+    "target_port": 5201
+  },
+  "source_discovery_confidence": 0.95,
+  "source_discovery_latency_ms": 723.977289,
+  "source_discovery_method": "rule",
+  "source_discovery_success": true,
+  "topology": "Medium-8SW-20H",
+  "validation_name": "Phase 22 unknown-source smoke validation",
+  "validation_status": "PASS"
+}

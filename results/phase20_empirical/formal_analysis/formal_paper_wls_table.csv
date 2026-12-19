@@ -1,0 +1,10 @@
+Metric,Slope per host,95% CI lower,95% CI upper,p-value,Weighted R-squared,Significant at 0.05,Influence diagnostic
+Detection latency,-7.894014,-18.200788,2.412759,0.092711,0.664474,No,REVIEW
+Flow-rule installation time,9.248468,7.710316,10.786621,0.000312,0.991873,Yes,REVIEW
+Mitigation response time,9.332573,7.861819,10.803327,0.000265,0.992697,Yes,PASS
+Recovery time,24.294504,13.543813,35.045195,0.005540,0.945176,Yes,REVIEW
+Throughput,-0.114290,-0.125031,-0.103550,0.000057,0.997391,Yes,REVIEW
+Packet loss,0.000000,0.000000,0.000000,1.000000,,No,
+Controller packet-in rate,2.057646,1.744342,2.370950,0.000240,0.993179,Yes,REVIEW
+Normalized CPU usage,0.162589,0.126149,0.199029,0.000757,0.985339,Yes,REVIEW
+Memory usage,0.039768,-0.002818,0.082354,0.058980,0.746449,No,REVIEW

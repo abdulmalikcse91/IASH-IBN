@@ -1,0 +1,44 @@
+{
+  "generated_at_utc": "2026-06-12T14:23:03.628482+00:00",
+  "step": 14,
+  "validation_passed": true,
+  "controller": {
+    "path": "controller/ryu_phase20_empirical.py",
+    "size_bytes": 80778,
+    "sha256": "05f3eb11aa716ddddc7306a9b2e5153f1c3283e5dd5ab29a0cc7e712c1c02244",
+    "syntax_validation": "PASS",
+    "structural_validation": "PASS",
+    "classes": [
+      "CSVEventWriter",
+      "Phase20EmpiricalRyu",
+      "Phase20RestController"
+    ],
+    "missing_required_methods": [],
+    "missing_rest_endpoints": []
+  },
+  "policy": {
+    "path": "results/phase20_empirical/config/phase20_empirical_policy.json",
+    "sha256": "4f06904a95e76adb9b3e89e11b153a5ed3cffb46dcac04406d270864da0fe365",
+    "policy_rule_count": 6,
+    "assurance_check_count": 5
+  },
+  "model": {
+    "path": "models/ml_revision/xgboost_pipeline.joblib",
+    "sha256": "8d2786e2b33af742ed5de845d6001d3edb20aabb0fb79e6c83e8b74fffeab425",
+    "feature_count": 18
+  },
+  "validated_capabilities": [
+    "OpenFlow 1.3 controller",
+    "L2 learning-switch forwarding",
+    "flow and port telemetry",
+    "LLDP exclusion",
+    "exact 18-feature XGBoost inference",
+    "hybrid ML, rule, and intent detection",
+    "live OpenFlow mitigation",
+    "barrier-confirmed installation timing",
+    "resource sampling",
+    "REST experiment control",
+    "named assurance-check interface"
+  ],
+  "live_runtime_validation": "Deferred to WSL2 Mininet-Ryu execution"
+}

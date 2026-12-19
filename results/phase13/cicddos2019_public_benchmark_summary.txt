@@ -1,0 +1,34 @@
+CICDDoS2019 Public Dataset Benchmark Summary
+===============================================
+
+Data directories:
+- /mnt/c/Users/lumiy/Downloads/CSV-01-12/01-12
+- /mnt/c/Users/lumiy/Downloads/CSV-03-11/03-11
+
+Samples used: 180000
+Features used: 82
+Binary mapping: BENIGN=0, attack=1
+
+Label distribution:
+Label
+Syn              19995
+NetBIOS          19986
+UDP              17367
+MSSQL            11432
+DrDoS_LDAP        9999
+DrDoS_SNMP        9998
+TFTP              9997
+DrDoS_SSDP        9994
+DrDoS_MSSQL       9950
+DrDoS_NetBIOS     9946
+DrDoS_UDP         9913
+DrDoS_DNS         9811
+UDP-lag           9616
+Portmap           9517
+DrDoS_NTP         8727
+BENIGN            2701
+LDAP              1013
+WebDDoS             38
+
+    dataset         model  samples  features  accuracy  precision   recall  f1_score  false_positive_rate  false_negative_rate  inference_time_ms
+CICDDoS2019 Random Forest   180000        82  0.999806   0.999859 0.999944  0.999901             0.009259             0.000056           0.002715

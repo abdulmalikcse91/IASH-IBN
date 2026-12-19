@@ -1,0 +1,81 @@
+{
+  "all_definitions_valid": true,
+  "timestamp": "2026-06-12T12:39:38.907930+00:00",
+  "validation": [
+    {
+      "display_name": "Small",
+      "hosts": 6,
+      "links": 9,
+      "scale_key": "small",
+      "stable_roles": [
+        "attacker",
+        "background_client",
+        "legitimate_client_1",
+        "legitimate_client_2",
+        "protected_server"
+      ],
+      "status": "PASS",
+      "switches": 4
+    },
+    {
+      "display_name": "Medium-6SW-12H",
+      "hosts": 12,
+      "links": 17,
+      "scale_key": "medium-6sw-12h",
+      "stable_roles": [
+        "attacker",
+        "background_client",
+        "legitimate_client_1",
+        "legitimate_client_2",
+        "protected_server"
+      ],
+      "status": "PASS",
+      "switches": 6
+    },
+    {
+      "display_name": "Medium-8SW-20H",
+      "hosts": 20,
+      "links": 27,
+      "scale_key": "medium-8sw-20h",
+      "stable_roles": [
+        "attacker",
+        "background_client",
+        "legitimate_client_1",
+        "legitimate_client_2",
+        "protected_server"
+      ],
+      "status": "PASS",
+      "switches": 8
+    },
+    {
+      "display_name": "Large",
+      "hosts": 30,
+      "links": 39,
+      "scale_key": "large",
+      "stable_roles": [
+        "attacker",
+        "background_client",
+        "legitimate_client_1",
+        "legitimate_client_2",
+        "protected_server"
+      ],
+      "status": "PASS",
+      "switches": 10
+    },
+    {
+      "display_name": "Large-12SW-40H",
+      "hosts": 40,
+      "links": 51,
+      "scale_key": "large-12sw-40h",
+      "stable_roles": [
+        "attacker",
+        "background_client",
+        "legitimate_client_1",
+        "legitimate_client_2",
+        "protected_server"
+      ],
+      "status": "PASS",
+      "switches": 12
+    }
+  ]
+}

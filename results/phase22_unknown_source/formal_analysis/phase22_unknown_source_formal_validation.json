@@ -1,0 +1,95 @@
+{
+  "all_assurance_checks_passed": true,
+  "all_discovered_sources_matched_ground_truth": true,
+  "assurance_checks_total": 6,
+  "assurance_success_rate": 1.0,
+  "completed_runs": 5,
+  "defense_mode": "full_iash_ibn",
+  "detection_success_rate": 1.0,
+  "discovered_attacker_ips": [
+    "10.0.0.21",
+    "10.0.0.22",
+    "10.0.0.23",
+    "10.0.0.24",
+    "10.0.0.25"
+  ],
+  "failed_runs": 0,
+  "ground_truth_attacker_ips": [
+    "10.0.0.21",
+    "10.0.0.22",
+    "10.0.0.23",
+    "10.0.0.24",
+    "10.0.0.25"
+  ],
+  "metric_summary": [
+    {
+      "count": 5,
+      "max": 6949.807228,
+      "mean": 2494.4010362,
+      "metric": "source_discovery_latency_ms",
+      "min": 1082.868018,
+      "std": 2497.8120409147546
+    },
+    {
+      "count": 5,
+      "max": 6045.712791,
+      "mean": 1761.4231940000002,
+      "metric": "flow_rule_installation_time_ms",
+      "min": 218.313115,
+      "std": 2413.126811673854
+    },
+    {
+      "count": 5,
+      "max": 6307.469725,
+      "mean": 1922.6154448000002,
+      "metric": "mitigation_response_time_ms",
+      "min": 286.604202,
+      "std": 2471.8998695938667
+    },
+    {
+      "count": 5,
+      "max": 20160.491853,
+      "mean": 9483.060669999999,
+      "metric": "recovery_time_ms",
+      "min": 5602.75524,
+      "std": 6113.180070499385
+    },
+    {
+      "count": 5,
+      "max": 0.0,
+      "mean": 0.0,
+      "metric": "residual_risk",
+      "min": 0.0,
+      "std": 0.0
+    },
+    {
+      "count": 5,
+      "max": 90.880997,
+      "mean": 88.41702419999999,
+      "metric": "throughput_mbps",
+      "min": 80.083513,
+      "std": 4.680424300090238
+    },
+    {
+      "count": 5,
+      "max": 0.0,
+      "mean": 0.0,
+      "metric": "packet_loss_percent",
+      "min": 0.0,
+      "std": 0.0
+    }
+  ],
+  "mitigation_success_rate": 1.0,
+  "repetitions": 5,
+  "run_ids": [
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R01",
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R02",
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R03",
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R04",
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R05"
+  ],
+  "source_discovery_success_rate": 1.0,
+  "topology": "medium-8sw-20h",
+  "validation_name": "Phase 22 unknown-source formal validation",
+  "validation_status": "PASS"
+}

@@ -1,0 +1,29 @@
+scenario_id,scenario_name,attack_type,runs,attack_runs,detection_rate,mean_detection_count,mean_mitigation_count,intent_restoration_rate,normal_service_preservation_rate,mean_detection_time_ms,mean_mitigation_time_ms,mean_assurance_time_ms,mean_attack_impact_score,mean_residual_risk_score
+S1,Normal SDN,icmp_flood,10,0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+S1,Normal SDN,intent_policy_violation,10,0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+S1,Normal SDN,port_scan,10,0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+S1,Normal SDN,repetition,10,0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+S1,Normal SDN,syn_flood,10,0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+S1,Normal SDN,udp_flood,10,0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+S1,Normal SDN,unauthorized_access,10,0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0
+S2,Attack without defense,icmp_flood,10,10,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+S2,Attack without defense,intent_policy_violation,10,10,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+S2,Attack without defense,port_scan,10,10,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+S2,Attack without defense,repetition,10,10,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+S2,Attack without defense,syn_flood,10,10,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+S2,Attack without defense,udp_flood,10,10,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+S2,Attack without defense,unauthorized_access,10,10,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,1.0
+S3,Detection only,icmp_flood,10,10,1.0,8.0,0.0,0.0,1.0,0.904814,0.0,0.0,0.65,0.75
+S3,Detection only,intent_policy_violation,10,10,1.0,5.0,0.0,0.0,1.0,0.129307,0.0,0.0,0.65,0.75
+S3,Detection only,port_scan,10,10,1.0,7.0,0.0,0.0,1.0,0.127865,0.0,0.0,0.65,0.75
+S3,Detection only,repetition,10,10,1.0,24.0,0.0,0.0,1.0,0.14336,0.0,0.0,0.65,0.75
+S3,Detection only,syn_flood,10,10,1.0,8.0,0.0,0.0,1.0,0.116563,0.0,0.0,0.65,0.75
+S3,Detection only,udp_flood,10,10,1.0,8.0,0.0,0.0,1.0,0.116075,0.0,0.0,0.65,0.75
+S3,Detection only,unauthorized_access,10,10,1.0,5.0,0.0,0.0,1.0,0.162371,0.0,0.0,0.65,0.75
+S4,Full defense,icmp_flood,10,10,1.0,8.0,8.0,1.0,1.0,0.904775,0.035074,0.080533,0.1,0.05
+S4,Full defense,intent_policy_violation,10,10,1.0,5.0,5.0,1.0,1.0,0.131365,0.036285,0.077552,0.1,0.05
+S4,Full defense,port_scan,10,10,1.0,7.0,7.0,1.0,1.0,0.113525,0.031104,0.071959,0.1,0.05
+S4,Full defense,repetition,10,10,1.0,24.0,24.0,1.0,1.0,0.155159,0.047153,0.094749,0.1,0.05
+S4,Full defense,syn_flood,10,10,1.0,8.0,8.0,1.0,1.0,0.113811,0.031712,0.075187,0.1,0.05
+S4,Full defense,udp_flood,10,10,1.0,8.0,8.0,1.0,1.0,0.111998,0.036809,0.075722,0.1,0.05
+S4,Full defense,unauthorized_access,10,10,1.0,5.0,5.0,1.0,1.0,0.131617,0.03276,0.074871,0.1,0.05

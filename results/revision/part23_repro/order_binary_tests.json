@@ -1,0 +1,753 @@
+{
+ "method": "usage: order_binary_tests.py <mlonly_analysis.json> <out.json> > table.md\nSUPPLEMENTARY_MLONLY_RESULTS.md section 4 compared the order groups for binary outcomes by counts only and called them\n\"the same\". This script tests it: for every outcome and size, the pairs are classified by the paired change K3 - K1\n(-1, 0 or +1), and the pairs with K1 first are compared with the pairs with K3 first by Fisher's exact test on the\n2 x 2 table (pair discordant or not x order group), two-sided. Few discordant pairs give little power: a p-value above\n0.05 means only that no statistically significant difference was detected. Pooled sizes are reported as well.",
+ "groups": {
+  "8": {
+   "detected_any": {
+    "K1_first": {
+     "n": 18,
+     "K1": 18,
+     "K3": 18,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 16,
+     "K3": 17,
+     "minus": 0,
+     "plus": 1,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.4857142857142857
+   },
+   "detected_classifier": {
+    "K1_first": {
+     "n": 18,
+     "K1": 16,
+     "K3": 16,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 14,
+     "K3": 14,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "detected_drift": {
+    "K1_first": {
+     "n": 18,
+     "K1": 2,
+     "K3": 2,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 2,
+     "K3": 3,
+     "minus": 0,
+     "plus": 1,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.4857142857142857
+   },
+   "missed": {
+    "K1_first": {
+     "n": 18,
+     "K1": 0,
+     "K3": 0,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 1,
+     "K3": 0,
+     "minus": 1,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.4857142857142857
+   },
+   "contained": {
+    "K1_first": {
+     "n": 18,
+     "K1": 18,
+     "K3": 18,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 17,
+     "K3": 15,
+     "minus": 2,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|repetition|4",
+      "8|repetition|5"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.22857142857142856
+   },
+   "restored": {
+    "K1_first": {
+     "n": 18,
+     "K1": 18,
+     "K3": 18,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 17,
+     "K3": 15,
+     "minus": 2,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|repetition|4",
+      "8|repetition|5"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.22857142857142856
+   },
+   "legit_restricted": {
+    "K1_first": {
+     "n": 18,
+     "K1": 1,
+     "K3": 0,
+     "minus": 1,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|syn_flood|5"
+     ]
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 1,
+     "K3": 0,
+     "minus": 1,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "legit_blocked": {
+    "K1_first": {
+     "n": 18,
+     "K1": 1,
+     "K3": 0,
+     "minus": 1,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|syn_flood|5"
+     ]
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 0,
+     "K3": 0,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "premature": {
+    "K1_first": {
+     "n": 18,
+     "K1": 1,
+     "K3": 0,
+     "minus": 1,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|syn_flood|5"
+     ]
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 1,
+     "K3": 0,
+     "minus": 1,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "legit_rule_left": {
+    "K1_first": {
+     "n": 18,
+     "K1": 0,
+     "K3": 0,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 1,
+     "K3": 0,
+     "minus": 1,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.4857142857142857
+   },
+   "all_legit": {
+    "K1_first": {
+     "n": 18,
+     "K1": 18,
+     "K3": 18,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 17,
+     "K1": 16,
+     "K3": 17,
+     "minus": 0,
+     "plus": 1,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.4857142857142857
+   }
+  },
+  "100": {
+   "detected_any": {
+    "K1_first": {
+     "n": 7,
+     "K1": 7,
+     "K3": 7,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 7,
+     "K3": 7,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "detected_classifier": {
+    "K1_first": {
+     "n": 7,
+     "K1": 6,
+     "K3": 6,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 6,
+     "K3": 6,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "detected_drift": {
+    "K1_first": {
+     "n": 7,
+     "K1": 1,
+     "K3": 1,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 1,
+     "K3": 1,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "missed": {
+    "K1_first": {
+     "n": 7,
+     "K1": 0,
+     "K3": 0,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 0,
+     "K3": 0,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "contained": {
+    "K1_first": {
+     "n": 7,
+     "K1": 7,
+     "K3": 7,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 7,
+     "K3": 7,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "restored": {
+    "K1_first": {
+     "n": 7,
+     "K1": 7,
+     "K3": 7,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 7,
+     "K3": 7,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "legit_restricted": {
+    "K1_first": {
+     "n": 7,
+     "K1": 4,
+     "K3": 0,
+     "minus": 4,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|intent_policy_violation|1",
+      "100|port_scan|1",
+      "100|syn_flood|1",
+      "100|unauthorized_access|1"
+     ]
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 3,
+     "K3": 0,
+     "minus": 3,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|intent_policy_violation|2",
+      "100|port_scan|2",
+      "100|repetition|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "legit_blocked": {
+    "K1_first": {
+     "n": 7,
+     "K1": 3,
+     "K3": 0,
+     "minus": 3,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|intent_policy_violation|1",
+      "100|syn_flood|1",
+      "100|unauthorized_access|1"
+     ]
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 2,
+     "K3": 0,
+     "minus": 2,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|port_scan|2",
+      "100|repetition|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "premature": {
+    "K1_first": {
+     "n": 7,
+     "K1": 4,
+     "K3": 0,
+     "minus": 4,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|intent_policy_violation|1",
+      "100|port_scan|1",
+      "100|syn_flood|1",
+      "100|unauthorized_access|1"
+     ]
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 3,
+     "K3": 0,
+     "minus": 3,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|intent_policy_violation|2",
+      "100|port_scan|2",
+      "100|repetition|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "legit_rule_left": {
+    "K1_first": {
+     "n": 7,
+     "K1": 2,
+     "K3": 0,
+     "minus": 2,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|port_scan|1",
+      "100|syn_flood|1"
+     ]
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 1,
+     "K3": 0,
+     "minus": 1,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "all_legit": {
+    "K1_first": {
+     "n": 7,
+     "K1": 5,
+     "K3": 7,
+     "minus": 0,
+     "plus": 2,
+     "discordant_pairs": [
+      "100|port_scan|1",
+      "100|syn_flood|1"
+     ]
+    },
+    "K3_first": {
+     "n": 7,
+     "K1": 6,
+     "K3": 7,
+     "minus": 0,
+     "plus": 1,
+     "discordant_pairs": [
+      "100|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   }
+  },
+  "all": {
+   "detected_any": {
+    "K1_first": {
+     "n": 25,
+     "K1": 25,
+     "K3": 25,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 23,
+     "K3": 24,
+     "minus": 0,
+     "plus": 1,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.4897959183673469
+   },
+   "detected_classifier": {
+    "K1_first": {
+     "n": 25,
+     "K1": 22,
+     "K3": 22,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 20,
+     "K3": 20,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "detected_drift": {
+    "K1_first": {
+     "n": 25,
+     "K1": 3,
+     "K3": 3,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 3,
+     "K3": 4,
+     "minus": 0,
+     "plus": 1,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.4897959183673469
+   },
+   "missed": {
+    "K1_first": {
+     "n": 25,
+     "K1": 0,
+     "K3": 0,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 1,
+     "K3": 0,
+     "minus": 1,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.4897959183673469
+   },
+   "contained": {
+    "K1_first": {
+     "n": 25,
+     "K1": 25,
+     "K3": 25,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 24,
+     "K3": 22,
+     "minus": 2,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|repetition|4",
+      "8|repetition|5"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.2346938775510204
+   },
+   "restored": {
+    "K1_first": {
+     "n": 25,
+     "K1": 25,
+     "K3": 25,
+     "minus": 0,
+     "plus": 0,
+     "discordant_pairs": []
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 24,
+     "K3": 22,
+     "minus": 2,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|repetition|4",
+      "8|repetition|5"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.2346938775510204
+   },
+   "legit_restricted": {
+    "K1_first": {
+     "n": 25,
+     "K1": 5,
+     "K3": 0,
+     "minus": 5,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|syn_flood|5",
+      "100|intent_policy_violation|1",
+      "100|port_scan|1",
+      "100|syn_flood|1",
+      "100|unauthorized_access|1"
+     ]
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 4,
+     "K3": 0,
+     "minus": 4,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2",
+      "100|intent_policy_violation|2",
+      "100|port_scan|2",
+      "100|repetition|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "legit_blocked": {
+    "K1_first": {
+     "n": 25,
+     "K1": 4,
+     "K3": 0,
+     "minus": 4,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|syn_flood|5",
+      "100|intent_policy_violation|1",
+      "100|syn_flood|1",
+      "100|unauthorized_access|1"
+     ]
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 2,
+     "K3": 0,
+     "minus": 2,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|port_scan|2",
+      "100|repetition|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 0.667100882906354
+   },
+   "premature": {
+    "K1_first": {
+     "n": 25,
+     "K1": 5,
+     "K3": 0,
+     "minus": 5,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|syn_flood|5",
+      "100|intent_policy_violation|1",
+      "100|port_scan|1",
+      "100|syn_flood|1",
+      "100|unauthorized_access|1"
+     ]
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 4,
+     "K3": 0,
+     "minus": 4,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2",
+      "100|intent_policy_violation|2",
+      "100|port_scan|2",
+      "100|repetition|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "legit_rule_left": {
+    "K1_first": {
+     "n": 25,
+     "K1": 2,
+     "K3": 0,
+     "minus": 2,
+     "plus": 0,
+     "discordant_pairs": [
+      "100|port_scan|1",
+      "100|syn_flood|1"
+     ]
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 2,
+     "K3": 0,
+     "minus": 2,
+     "plus": 0,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2",
+      "100|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   },
+   "all_legit": {
+    "K1_first": {
+     "n": 25,
+     "K1": 23,
+     "K3": 25,
+     "minus": 0,
+     "plus": 2,
+     "discordant_pairs": [
+      "100|port_scan|1",
+      "100|syn_flood|1"
+     ]
+    },
+    "K3_first": {
+     "n": 24,
+     "K1": 22,
+     "K3": 24,
+     "minus": 0,
+     "plus": 2,
+     "discordant_pairs": [
+      "8|intent_policy_violation|2",
+      "100|intent_policy_violation|2"
+     ]
+    },
+    "fisher_p_discordance_by_order": 1.0
+   }
+  }
+ }
+}

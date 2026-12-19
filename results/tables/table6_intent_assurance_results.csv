@@ -1,0 +1,4 @@
+intent_id,threat_type,assurance_status,checks,attacker_block_rate,malicious_flow_removal_rate,normal_service_preservation_rate,intent_restoration_rate,mean_recovery_time_sec
+INTENT_PROTECT_SERVER_001,DDoS,NOT_RESTORED,6,0.5,0.5,1.0,0.0,2.1170000000000004
+INTENT_PROTECT_SERVER_001,DDoS,RESTORED,4,1.0,1.0,1.0,1.0,0.734
+INTENT_PROTECT_SERVER_001,PortScan,NOT_RESTORED,3,1.0,1.0,0.0,0.0,0.691

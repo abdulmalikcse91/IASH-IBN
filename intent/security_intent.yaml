@@ -1,0 +1,73 @@
+intent_id: SI_001
+intent_name: protect_enterprise_server_zone
+intent_type: security
+description: Protect server zone from flooding, scanning, unauthorized access, and intent-policy violations.
+
+zones:
+  user_zone:
+    subnet: 10.0.1.0/24
+    hosts: [h1, h2]
+  server_zone:
+    subnet: 10.0.2.0/24
+    hosts: [h3, h4]
+  guest_zone:
+    subnet: 10.0.3.0/24
+    hosts: [h5]
+  attacker_zone:
+    subnet: 10.0.3.66/32
+    hosts: [h6]
+
+allowed_traffic:
+  - name: user_to_web
+    source_zone: user_zone
+    destination_zone: server_zone
+    protocol: tcp
+    ports: [80, 443]
+
+  - name: user_icmp_test
+    source_zone: user_zone
+    destination_zone: server_zone
+    protocol: icmp
+    ports: []
+
+restricted_traffic:
+  - name: guest_to_server_ssh_block
+    source_zone: guest_zone
+    destination_zone: server_zone
+    protocol: tcp
+    ports: [22, 23, 3389]
+
+  - name: attacker_to_server_block
+    source_zone: attacker_zone
+    destination_zone: server_zone
+    protocol: any
+    ports: []
+
+threats_to_detect:
+  - icmp_flood
+  - tcp_syn_flood
+  - udp_flood
+  - port_scan
+  - unauthorized_access
+  - intent_policy_violation
+
+thresholds:
+  icmp_packet_rate_per_sec: 100
+  syn_packet_rate_per_sec: 80
+  udp_packet_rate_per_sec: 120
+  unique_dst_ports_per_window: 20
+  detection_window_sec: 5
+
+response_policy:
+  icmp_flood: rate_limit
+  tcp_syn_flood: block_source
+  udp_flood: block_source
+  port_scan: block_source_temporarily
+  unauthorized_access: drop_flow
+  intent_policy_violation: restore_policy
+
+assurance:
+  verify_after_action: true
+  max_detection_time_sec: 2
+  max_response_time_sec: 3
+  preserve_allowed_services: true

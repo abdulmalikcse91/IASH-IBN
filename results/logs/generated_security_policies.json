@@ -1,0 +1,121 @@
+{
+  "intent_id": "SI_001",
+  "intent_name": "protect_enterprise_server_zone",
+  "intent_type": "security",
+  "description": "Protect server zone from flooding, scanning, unauthorized access, and intent-policy violations.",
+  "policy_count": 7,
+  "policies": [
+    {
+      "policy_id": "POLICY_001",
+      "rule_name": "guest_to_server_ssh_block",
+      "rule_type": "restrict",
+      "src_zone": "guest_zone",
+      "dst_zone": "server_zone",
+      "src_subnet": "10.0.3.0/24",
+      "dst_subnet": "10.0.2.0/24",
+      "protocol": "TCP",
+      "dst_port": 22,
+      "action": "DROP",
+      "priority": 200
+    },
+    {
+      "policy_id": "POLICY_002",
+      "rule_name": "guest_to_server_ssh_block",
+      "rule_type": "restrict",
+      "src_zone": "guest_zone",
+      "dst_zone": "server_zone",
+      "src_subnet": "10.0.3.0/24",
+      "dst_subnet": "10.0.2.0/24",
+      "protocol": "TCP",
+      "dst_port": 23,
+      "action": "DROP",
+      "priority": 200
+    },
+    {
+      "policy_id": "POLICY_003",
+      "rule_name": "guest_to_server_ssh_block",
+      "rule_type": "restrict",
+      "src_zone": "guest_zone",
+      "dst_zone": "server_zone",
+      "src_subnet": "10.0.3.0/24",
+      "dst_subnet": "10.0.2.0/24",
+      "protocol": "TCP",
+      "dst_port": 3389,
+      "action": "DROP",
+      "priority": 200
+    },
+    {
+      "policy_id": "POLICY_004",
+      "rule_name": "attacker_to_server_block",
+      "rule_type": "restrict",
+      "src_zone": "attacker_zone",
+      "dst_zone": "server_zone",
+      "src_subnet": "10.0.3.66/32",
+      "dst_subnet": "10.0.2.0/24",
+      "protocol": "ANY",
+      "dst_port": "ANY",
+      "action": "DROP",
+      "priority": 200
+    },
+    {
+      "policy_id": "POLICY_005",
+      "rule_name": "user_to_web",
+      "rule_type": "allow",
+      "src_zone": "user_zone",
+      "dst_zone": "server_zone",
+      "src_subnet": "10.0.1.0/24",
+      "dst_subnet": "10.0.2.0/24",
+      "protocol": "TCP",
+      "dst_port": 80,
+      "action": "ALLOW",
+      "priority": 100
+    },
+    {
+      "policy_id": "POLICY_006",
+      "rule_name": "user_to_web",
+      "rule_type": "allow",
+      "src_zone": "user_zone",
+      "dst_zone": "server_zone",
+      "src_subnet": "10.0.1.0/24",
+      "dst_subnet": "10.0.2.0/24",
+      "protocol": "TCP",
+      "dst_port": 443,
+      "action": "ALLOW",
+      "priority": 100
+    },
+    {
+      "policy_id": "POLICY_007",
+      "rule_name": "user_icmp_test",
+      "rule_type": "allow",
+      "src_zone": "user_zone",
+      "dst_zone": "server_zone",
+      "src_subnet": "10.0.1.0/24",
+      "dst_subnet": "10.0.2.0/24",
+      "protocol": "ICMP",
+      "dst_port": "ANY",
+      "action": "ALLOW",
+      "priority": 100
+    }
+  ],
+  "thresholds": {
+    "icmp_packet_rate_per_sec": 100,
+    "syn_packet_rate_per_sec": 80,
+    "udp_packet_rate_per_sec": 120,
+    "unique_dst_ports_per_window": 20,
+    "detection_window_sec": 5
+  },
+  "response_policy": {
+    "icmp_flood": "rate_limit",
+    "tcp_syn_flood": "block_source",
+    "udp_flood": "block_source",
+    "port_scan": "block_source_temporarily",
+    "unauthorized_access": "drop_flow",
+    "intent_policy_violation": "restore_policy"
+  },
+  "assurance": {
+    "verify_after_action": true,
+    "max_detection_time_sec": 2,
+    "max_response_time_sec": 3,
+    "preserve_allowed_services": true
+  }
+}

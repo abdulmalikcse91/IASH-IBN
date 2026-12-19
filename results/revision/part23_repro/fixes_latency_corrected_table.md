@@ -1,0 +1,32 @@
+| group | arm | original: n, mean (ms) | corrected (≥ 0): n, mean ± SD [95 % CI] | runs without detection | excluded negative values |
+|---|---|---|---|---|---|
+| confirm_by_size = 8 | before | 33, 723.5 | 32, 746.8 ± 433.7 [590.4, 903.1] | 1 | intent_policy_violation rep 6: -21.4 |
+| confirm_by_size = 8 | after | 34, 914.6 | 34, 914.6 ± 323.1 [801.8, 1027.3] | 0 | — |
+| confirm_by_size = 50 | before | 22, 729.7 | 21, 813.9 ± 401.0 [631.4, 996.4] | 0 | port_scan rep 2: -1039.7 |
+| confirm_by_size = 50 | after | 22, 896.8 | 22, 896.8 ± 321.5 [754.2, 1039.4] | 0 | — |
+| confirm_by_size = 75 | before | 22, 727.4 | 22, 727.4 ± 434.2 [534.9, 919.9] | 0 | — |
+| confirm_by_size = 75 | after | 22, 905.8 | 22, 905.8 ± 373.8 [740.1, 1071.6] | 0 | — |
+| confirm_by_size = 100 | before | 22, 553.2 | 22, 553.2 ± 352.1 [397.0, 709.3] | 0 | — |
+| confirm_by_size = 100 | after | 22, 876.0 | 22, 876.0 ± 417.2 [691.1, 1061.0] | 0 | — |
+| confirm_by_attack = udp_flood | before | 40, 980.3 | 40, 980.3 ± 357.6 [866.0, 1094.7] | 0 | — |
+| confirm_by_attack = udp_flood | after | 40, 1041.6 | 40, 1041.6 ± 314.5 [941.1, 1142.2] | 0 | — |
+| confirm_by_attack = icmp_flood | before | 10, 629.2 | 10, 629.2 ± 446.7 [309.7, 948.8] | 0 | — |
+| confirm_by_attack = icmp_flood | after | 10, 1099.1 | 10, 1099.1 ± 151.7 [990.6, 1207.7] | 0 | — |
+| confirm_by_attack = syn_flood | before | 10, 637.0 | 10, 637.0 ± 431.0 [328.6, 945.3] | 0 | — |
+| confirm_by_attack = syn_flood | after | 10, 1204.3 | 10, 1204.3 ± 258.5 [1019.3, 1389.2] | 0 | — |
+| confirm_by_attack = port_scan | before | 10, 381.5 | 9, 539.4 ± 140.8 [431.2, 647.7] | 0 | port_scan rep 2: -1039.7 |
+| confirm_by_attack = port_scan | after | 10, 552.7 | 10, 552.7 ± 204.5 [406.3, 699.0] | 0 | — |
+| confirm_by_attack = unauthorized_access | before | 10, 550.1 | 10, 550.1 ± 329.7 [314.2, 785.9] | 0 | — |
+| confirm_by_attack = unauthorized_access | after | 10, 638.6 | 10, 638.6 ± 267.3 [447.3, 829.8] | 0 | — |
+| confirm_by_attack = intent_policy_violation | before | 9, 311.0 | 8, 352.6 ± 281.9 [116.9, 588.3] | 1 | intent_policy_violation rep 6: -21.4 |
+| confirm_by_attack = intent_policy_violation | after | 10, 655.1 | 10, 655.1 ± 259.6 [469.4, 840.7] | 0 | — |
+| confirm_by_attack = repetition | before | 10, 411.0 | 10, 411.0 ± 298.5 [197.5, 624.5] | 0 | — |
+| confirm_by_attack = repetition | after | 10, 686.3 | 10, 686.3 ± 309.5 [464.9, 907.7] | 0 | — |
+| peers = 2 controllers, wrong block injected | before | 10, -207.7 | 8, 0.5 ± 0.0 [0.5, 0.6] | 0 | udp_flood rep 3: -1110.1; udp_flood rep 7: -971.5 |
+| peers = 2 controllers, wrong block injected | after | 10, -123.7 | 9, 0.5 ± 0.1 [0.5, 0.6] | 0 | udp_flood rep 3: -1241.3 |
+| peers = 2 controllers, 200 new flows/s | before | 10, 773.8 | 10, 773.8 ± 292.3 [564.7, 982.9] | 0 | — |
+| peers = 2 controllers, 200 new flows/s | after | 10, 909.2 | 10, 909.2 ± 359.9 [651.7, 1166.6] | 0 | — |
+| peers = 4 controllers, wrong block injected | before | 10, -100.6 | 9, 0.6 ± 0.1 [0.5, 0.7] | 0 | udp_flood rep 8: -1011.3 |
+| peers = 4 controllers, wrong block injected | after | 10, -99.7 | 9, 0.6 ± 0.0 [0.5, 0.6] | 0 | udp_flood rep 1: -1001.8 |
+| peers = 4 controllers, 200 new flows/s | before | 10, 683.8 | 10, 683.8 ± 329.0 [448.5, 919.2] | 0 | — |
+| peers = 4 controllers, 200 new flows/s | after | 10, 696.7 | 10, 696.7 ± 325.6 [463.8, 929.6] | 0 | — |

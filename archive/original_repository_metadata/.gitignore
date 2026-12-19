@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environment
+venv/
+.env
+.venv/
+
+# Logs and generated results
+results/logs/*
+results/tables/*
+results/figures/*
+!results/logs/.gitkeep
+!results/tables/.gitkeep
+!results/figures/.gitkeep
+
+# Datasets
+datasets/raw/*
+datasets/processed/*
+datasets/public/*
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+!datasets/public/.gitkeep
+
+# Models
+models/*
+!models/.gitkeep
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Allow Phase 13 public dataset documentation/placeholders
+!datasets/public/README.md
+!datasets/public/CICDDoS2019/
+!datasets/public/CICDDoS2019/.gitkeep
+!datasets/public/CICIDS2017/
+!datasets/public/CICIDS2017/.gitkeep

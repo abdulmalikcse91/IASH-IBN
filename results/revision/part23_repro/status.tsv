@@ -1,0 +1,31 @@
+time	stage	run_id	event	detail
+2026-12-15T23:43:26+06:00	check	20261215T234326_check	start	output=/home/lamim/Research/IBN-SDN-Project-main/results/revision/part23_repro/check_peers.jsonl existing_lines=0 model=/home/lamim/Research/IBN-SDN-Project-main/results/revision/live_xgboost.joblib python=Python 3.14.4 ryu_python=Python 3.10.22
+2026-12-15T23:46:44+06:00	check	20261215T234326_check	end	exit=0 lines_added=8 error_lines_total=0
+2026-12-15T23:46:44+06:00	check	20261215T234326_check	earlier_results_unchanged	OK
+2026-12-15T23:57:10+06:00	check2	20261215T235710_check2	start	output=/home/lamim/Research/IBN-SDN-Project-main/results/revision/part23_repro/check2_peers.jsonl existing_lines=0 model=/home/lamim/Research/IBN-SDN-Project-main/results/revision/live_xgboost.joblib python=Python 3.14.4 ryu_python=Python 3.10.22 IASH_GT2=1 runlogs=/home/lamim/Research/IBN-SDN-Project-main/results/revision/part23_repro/logs/20261215T235710_check2_runlogs
+2026-12-16T00:00:30+06:00	check2	20261215T235710_check2	leftovers	bridges=0 links=0 hping3/iperf3/mininet_shells=0/0/0 all_bridges=[]
+2026-12-16T00:00:30+06:00	check2	20261215T235710_check2	end	exit=0 lines_added=8 error_lines_total=0
+2026-12-16T00:00:30+06:00	check2	20261215T235710_check2	instrumentation_check	PASS (run lines 8, error lines 0, per-run log folders 8, testbed log folders 4)
+2026-12-16T00:00:30+06:00	check2	20261215T235710_check2	earlier_results_unchanged	OK
+2026-12-16T00:11:30+06:00	peers	20261216T001130_peers	start	output=/home/lamim/Research/IBN-SDN-Project-main/results/revision/campaign_peers.jsonl existing_lines=0 model=/home/lamim/Research/IBN-SDN-Project-main/results/revision/live_xgboost.joblib python=Python 3.14.4 ryu_python=Python 3.10.22 IASH_GT2=1 runlogs=/home/lamim/Research/IBN-SDN-Project-main/results/revision/part23_repro/logs/20261216T001130_peers_runlogs
+2026-12-16T00:32:51+06:00	peers	20261216T001130_peers	leftovers	bridges=0 links=0 hping3/iperf3/mininet_shells=0/0/0 all_bridges=[]
+2026-12-16T00:32:51+06:00	peers	20261216T001130_peers	end	exit=0 lines_added=80 error_lines_total=0
+2026-12-16T00:32:51+06:00	peers	20261216T001130_peers	instrumentation_check	PASS (run lines 80, error lines 0, per-run log folders 80, testbed log folders 8)
+2026-12-16T00:32:51+06:00	peers	20261216T001130_peers	earlier_results_unchanged	OK
+2026-12-16T00:50:03+06:00	confirm	20261216T005003_confirm	start	output=/home/lamim/Research/IBN-SDN-Project-main/results/revision/campaign_confirm.jsonl existing_lines=0 model=/home/lamim/Research/IBN-SDN-Project-main/results/revision/live_xgboost.joblib python=Python 3.14.4 ryu_python=Python 3.10.22 IASH_GT2=1 runlogs=/home/lamim/Research/IBN-SDN-Project-main/results/revision/part23_repro/logs/20261216T005003_confirm_runlogs
+2026-12-16T01:35:33+06:00	confirm	20261216T005003_confirm	leftovers	bridges=0 links=0 hping3/iperf3/mininet_shells=0/0/0 all_bridges=[]
+2026-12-16T01:35:33+06:00	confirm	20261216T005003_confirm	end	exit=0 lines_added=200 error_lines_total=0
+2026-12-16T01:35:33+06:00	confirm	20261216T005003_confirm	instrumentation_check	PASS (run lines 200, error lines 0, per-run log folders 200, testbed log folders 16)
+2026-12-16T01:35:33+06:00	confirm	20261216T005003_confirm	earlier_results_unchanged	OK
+2026-12-16T02:11:48+06:00	mlonly8	20261216T021148_mlonly8	start	output=/home/lamim/Research/IBN-SDN-Project-main/results/revision/campaign_mlonly_8sw.jsonl existing_lines=0 model=/home/lamim/Research/IBN-SDN-Project-main/results/revision/live_xgboost.joblib python=Python 3.14.4 ryu_python=Python 3.10.22 IASH_GT2=1 runlogs=/home/lamim/Research/IBN-SDN-Project-main/results/revision/part23_repro/logs/20261216T021148_mlonly8_runlogs
+2026-12-16T02:24:46+06:00	mlonly8	20261216T021148_mlonly8	leftovers	bridges=0 links=0 hping3/iperf3/mininet_shells=0/0/0 all_bridges=[]
+2026-12-16T02:24:46+06:00	mlonly8	20261216T021148_mlonly8	end	exit=0 lines_added=70 error_lines_total=0
+2026-12-16T02:24:46+06:00	mlonly8	20261216T021148_mlonly8	instrumentation_check	PASS (run lines 70, error lines 0, per-run log folders 70, testbed log folders 7)
+2026-12-16T02:24:46+06:00	mlonly8	20261216T021148_mlonly8	mlonly_check	PASS (successful runs 70 of 70, error lines 0, pairs 35)
+2026-12-16T02:24:46+06:00	mlonly8	20261216T021148_mlonly8	earlier_results_unchanged	OK
+2026-12-16T02:24:47+06:00	mlonly100	20261216T022447_mlonly100	start	output=/home/lamim/Research/IBN-SDN-Project-main/results/revision/campaign_mlonly_100sw.jsonl existing_lines=0 model=/home/lamim/Research/IBN-SDN-Project-main/results/revision/live_xgboost.joblib python=Python 3.14.4 ryu_python=Python 3.10.22 IASH_GT2=1 runlogs=/home/lamim/Research/IBN-SDN-Project-main/results/revision/part23_repro/logs/20261216T022447_mlonly100_runlogs
+2026-12-16T02:34:07+06:00	mlonly100	20261216T022447_mlonly100	leftovers	bridges=0 links=0 hping3/iperf3/mininet_shells=0/0/0 all_bridges=[]
+2026-12-16T02:34:07+06:00	mlonly100	20261216T022447_mlonly100	end	exit=0 lines_added=28 error_lines_total=0
+2026-12-16T02:34:07+06:00	mlonly100	20261216T022447_mlonly100	instrumentation_check	PASS (run lines 28, error lines 0, per-run log folders 28, testbed log folders 3)
+2026-12-16T02:34:07+06:00	mlonly100	20261216T022447_mlonly100	mlonly_check	PASS (successful runs 28 of 28, error lines 0, pairs 14)
+2026-12-16T02:34:07+06:00	mlonly100	20261216T022447_mlonly100	earlier_results_unchanged	OK

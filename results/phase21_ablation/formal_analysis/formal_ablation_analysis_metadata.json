@@ -1,0 +1,113 @@
+{
+  "analysis_status": "PASS",
+  "binary_interval_method": "Wilson 95% confidence interval",
+  "confidence_interval_method": "Two-sided Student t 95% confidence interval for continuous means",
+  "cpu_normalization": "cpu_usage_percent_mean divided by logical CPU count",
+  "defense_modes": [
+    "no_defense",
+    "detection_only",
+    "rule_only",
+    "ml_only",
+    "hybrid_no_assurance",
+    "full_iash_ibn"
+  ],
+  "effect_size": "Cliff's delta",
+  "generated_at_utc": "2026-06-12T19:33:56.333691+00:00",
+  "hosts": 20,
+  "important_interpretation": [
+    "External outcome assessment is distinct from assurance execution.",
+    "Only full_iash_ibn performs and records formal assurance verification.",
+    "Recovery time is applicable only to full_iash_ibn.",
+    "Detection and mitigation timing metrics are compared only among applicable modes."
+  ],
+  "input_file": "results/phase21_ablation/ablation_runs_empirical.csv",
+  "input_sha256": "9775db9a1144789f777bda13da3d58cd8c062b0ebf0123ffbb5176d39b0149f6",
+  "line_endings": "Unix LF",
+  "logical_cpu_count": 4,
+  "omnibus_test": "Kruskal-Wallis rank test",
+  "output_files": {
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_component_outcomes.pdf": {
+      "sha256": "66a28cc011def3a0a668a80e838b17d645c8631f60284a5aad359f4e86307019",
+      "size_bytes": 19536
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_component_outcomes.png": {
+      "sha256": "6ee99f0c1e8fe94c4aa45d5bf0088c82cc6dcf667f3bd267b14b0ed2ad03d176",
+      "size_bytes": 204396
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_detection_latency.pdf": {
+      "sha256": "7acb77172d4ab80db8c8c8767ce4c213dfbf72925431bdc98668c97ffdaa8595",
+      "size_bytes": 14737
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_detection_latency.png": {
+      "sha256": "4e773ddf65ed6fdbf5e4ecc386197814b42168073f23a897e738e228b66b8d15",
+      "size_bytes": 137113
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_memory_usage.pdf": {
+      "sha256": "b73eedc18d961c9397e75d74b3681a8f29a001815f68800996f3f35d86594a15",
+      "size_bytes": 15086
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_memory_usage.png": {
+      "sha256": "dbcacd74e8ae349697116e8761eda31f15b0f7e282663b11d0025a823fe2f239",
+      "size_bytes": 148244
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_mitigation_response.pdf": {
+      "sha256": "9fa6b4a2791cc9f5a44b6e9813846e0f4769b68a071bcfc8a200a5b05f07a72b",
+      "size_bytes": 15136
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_mitigation_response.png": {
+      "sha256": "98103d2edddf5efa4293071070578a4811490713c3ed96974a2840bfd576b4ee",
+      "size_bytes": 138817
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_normalized_cpu.pdf": {
+      "sha256": "c2b39a7efb583e128e1ca13c53ac15bd70a2abc7847d0be0f2e32bf5124a8600",
+      "size_bytes": 16815
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_normalized_cpu.png": {
+      "sha256": "ab64ba37aeb205f183b66d6c22280b72c04d301c0ee11766e0fd4008dc9e0cd1",
+      "size_bytes": 165690
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_residual_risk.pdf": {
+      "sha256": "089ff4bfe0e972f695b8025eb7722797c93c9db657a26aa3a28ee6e8fbfc7ec4",
+      "size_bytes": 14905
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_residual_risk.png": {
+      "sha256": "8fc4789bb9eafae9cf0c3d7b9ef3d3d1fffd1bf8dfa4becee00ad6a86aacf70b",
+      "size_bytes": 144007
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_throughput.pdf": {
+      "sha256": "5128559b92a0383d8df71ce1ffbaf50be8ce77066fec7f4ed31b6403649a442d",
+      "size_bytes": 15479
+    },
+    "results/phase21_ablation/formal_analysis/figures/fig_ablation_throughput.png": {
+      "sha256": "5f66a88b64174eeef6920b2b63185d54e8e437ee5ef53bc3b3f1e14985ffec54",
+      "size_bytes": 134580
+    },
+    "results/phase21_ablation/formal_analysis/formal_ablation_binary_summary.csv": {
+      "sha256": "461196830197d8ef558964016e60e975aa1c03eb1113730eb0bdcd256b02947a",
+      "size_bytes": 5300
+    },
+    "results/phase21_ablation/formal_analysis/formal_ablation_kruskal_wallis.csv": {
+      "sha256": "126b0c4a42c5ccd4cd6f3ac7a487b79c9be42695e54808d2ca394638eb096ba0",
+      "size_bytes": 1958
+    },
+    "results/phase21_ablation/formal_analysis/formal_ablation_pairwise_mannwhitney_holm.csv": {
+      "sha256": "9e89f6f917718eca8ed21c304b8e36fb4a964ee529221544f14eac15175afc77",
+      "size_bytes": 14482
+    },
+    "results/phase21_ablation/formal_analysis/formal_ablation_paper_table.csv": {
+      "sha256": "ee6ad3b790663801a7578d7454ed3625fb745fd3408771c7cdc6dacb81b3183c",
+      "size_bytes": 1329
+    },
+    "results/phase21_ablation/formal_analysis/formal_ablation_summary_long.csv": {
+      "sha256": "308861eac67759984dbbf3facd4ecd866492bc74e7465cefb500388764ccfa93",
+      "size_bytes": 8771
+    }
+  },
+  "post_hoc_test": "Pairwise two-sided Mann-Whitney U with Holm correction",
+  "repetitions_per_mode": 5,
+  "run_count": 30,
+  "switches": 8,
+  "topology": "Medium-8SW-20H",
+  "unique_run_ids": 30,
+  "updated_at_utc": "2026-06-12T19:35:27.425028+00:00"
+}

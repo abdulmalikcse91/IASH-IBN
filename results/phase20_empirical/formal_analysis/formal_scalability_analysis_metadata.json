@@ -1,0 +1,33 @@
+{
+  "generated_at_utc": "2026-06-12T17:49:11.015944+00:00",
+  "analysis_status": "PASS",
+  "input_file": "results/phase20_empirical/scalability_runs_empirical.csv",
+  "input_rows": 25,
+  "topology_count": 5,
+  "repetitions_per_topology": 5,
+  "confidence_level": 0.95,
+  "confidence_interval_method": "Student t interval using df=4",
+  "t_critical": 2.7764451051977987,
+  "logical_cpu_count": 4,
+  "cpu_interpretation": {
+    "cpu_usage_percent_mean": "Raw process CPU percentage; values may exceed 100% on multicore systems.",
+    "cpu_usage_percent_normalized": "Raw process CPU percentage divided by logical CPU count."
+  },
+  "metrics": [
+    "detection_latency_ms",
+    "flow_rule_installation_time_ms",
+    "mitigation_response_time_ms",
+    "recovery_time_ms",
+    "throughput_mbps",
+    "packet_loss_percent",
+    "controller_packet_in_rate",
+    "cpu_usage_percent_mean",
+    "memory_usage_mb_mean",
+    "cpu_usage_percent_normalized"
+  ],
+  "sha256": {
+    "input_csv": "f2c57229ce3a6f7a1227813427825ead96218a3c4a272cb8777b939878b9b831",
+    "summary_csv": "b5aef5f3b3483d5368fb7d42961b3ccfeeb51ef12a963572eff026065727b055",
+    "ci_long_csv": "c6b698b507ec26f2b92fa16549e75bf280eead6baa41eeab6a23295111d9fffb"
+  }
+}

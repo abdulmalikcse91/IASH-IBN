@@ -1,0 +1,11 @@
+metric,metric_label,model_status,groups_compared,group_names,total_observations,kruskal_h,degrees_of_freedom,p_value,epsilon_squared,significant_at_0_05
+detection_latency_ms,Detection latency (ms),TESTED,5,detection_only|rule_only|ml_only|hybrid_no_assurance|full_iash_ibn,25,4.8295384615,4.0000000000,0.3052392709,0.0414769231,False
+flow_rule_installation_time_ms,Flow-rule installation time (ms),TESTED,4,rule_only|ml_only|hybrid_no_assurance|full_iash_ibn,20,11.6171428571,3.0000000000,0.0088166440,0.5385714286,True
+mitigation_response_time_ms,Mitigation response time (ms),TESTED,4,rule_only|ml_only|hybrid_no_assurance|full_iash_ibn,20,11.2628571429,3.0000000000,0.0103861984,0.5164285714,True
+recovery_time_ms,Recovery time (ms),SINGLE_GROUP_DESCRIPTIVE_ONLY,1,full_iash_ibn,5,,,,,False
+residual_risk,Residual risk,TESTED,6,no_defense|detection_only|rule_only|ml_only|hybrid_no_assurance|full_iash_ibn,30,29.0000000000,5.0000000000,0.0000231876,1.0000000000,True
+throughput_mbps,Throughput (Mbps),TESTED,6,no_defense|detection_only|rule_only|ml_only|hybrid_no_assurance|full_iash_ibn,30,11.0800000000,5.0000000000,0.0498166890,0.2533333333,True
+packet_loss_percent,Packet loss (%),INVARIANT_NO_TEST,6,no_defense|detection_only|rule_only|ml_only|hybrid_no_assurance|full_iash_ibn,30,0.0000000000,5.0000000000,1.0000000000,0.0000000000,False
+controller_packet_in_rate,Controller packet-in rate,TESTED,6,no_defense|detection_only|rule_only|ml_only|hybrid_no_assurance|full_iash_ibn,30,9.8309677419,5.0000000000,0.0801688502,0.2012903226,False
+cpu_usage_percent_normalized,Normalized controller CPU usage (%),TESTED,6,no_defense|detection_only|rule_only|ml_only|hybrid_no_assurance|full_iash_ibn,30,26.8472630174,5.0000000000,0.0000610847,0.9103026257,True
+memory_usage_mb_mean,Controller memory usage (MB),TESTED,6,no_defense|detection_only|rule_only|ml_only|hybrid_no_assurance|full_iash_ibn,30,24.9251348921,5.0000000000,0.0001440487,0.8302139538,True

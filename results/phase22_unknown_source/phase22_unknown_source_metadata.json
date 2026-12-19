@@ -1,0 +1,328 @@
+{
+  "completed_at_utc": "2026-06-13T09:45:12.007096+00:00",
+  "completed_runs": 5,
+  "confidence_interval_method": "Student's t two-sided 95% confidence interval with sample standard deviation; for the full experiment n=5 and degrees of freedom=4.",
+  "controller_log": "results/phase22_unknown_source/controller_logs/ryu_20260613T094318782499Z.log",
+  "environment": {
+    "command_paths": {
+      "git": "/usr/bin/git",
+      "iperf3": "/usr/bin/iperf3",
+      "mn": "/usr/bin/mn",
+      "ovs-ofctl": "/usr/bin/ovs-ofctl",
+      "ovs-vsctl": "/usr/bin/ovs-vsctl",
+      "ping": "/usr/bin/ping",
+      "python3": "/usr/bin/python3",
+      "ryu-manager": "/home/lumiy/.local/bin/ryu-manager"
+    },
+    "iperf3_version": "iperf 3.9 (cJSON 1.7.13)\nLinux DESKTOP-905785U 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64\nOptional features available: CPU affinity setting, IPv6 flow label, SCTP, TCP congestion algorithm setting, sendfile / zerocopy, socket pacing, authentication",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "mininet_version": "2.3.0",
+    "numpy_version": "2.2.6",
+    "open_vswitch_version": "ovs-vsctl (Open vSwitch) 2.17.9\nDB Schema 8.3.0",
+    "openflow_version": "OpenFlow13",
+    "operating_system": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "pandas_version": "2.3.3",
+    "psutil_version": "7.2.2",
+    "python_version": "3.10.12 (main, Mar  3 2026, 11:56:32) [GCC 11.4.0]",
+    "ryu_version": "ryu-manager 4.34",
+    "scikit_learn_version": "1.6.1",
+    "xgboost_version": "3.2.0"
+  },
+  "experiment": {
+    "attack_command": "/usr/bin/python3 scripts/run_phase22_unknown_source.py _udp_sender --target-ip 10.0.0.100 --target-port 5001 --rate-pps 500.0 --duration-sec 5.0 --payload-bytes 256 --label controlled_udp_flood",
+    "attack_duration_sec": 5.0,
+    "attack_rate_pps": 500.0,
+    "attack_type": "udp_flood",
+    "background_duration_sec": 10.0,
+    "background_rate_pps": 20.0,
+    "bandwidth_mbps": 100.0,
+    "ground_truth_usage": "Runner-only post-detection validation",
+    "link_delay": "2ms",
+    "measurement_window_duration_sec": 10.0,
+    "packet_loss_duration_sec": 7.0,
+    "repetitions": 5,
+    "scales": [
+      "medium-8sw-20h"
+    ],
+    "source_identity_sent_to_controller": false,
+    "source_selection": "Generic non-role host selected per repetition",
+    "target_host": "h3",
+    "target_ip": "10.0.0.100",
+    "throughput_duration_sec": 7.0,
+    "udp_destination_port": 5001
+  },
+  "failed_runs": 0,
+  "generated_at_utc": "2026-06-13T09:43:18.783179+00:00",
+  "mode": "single",
+  "model": {
+    "feature_count": 18,
+    "feature_schema": [
+      "switch_id",
+      "src_zone",
+      "dst_zone",
+      "src_port",
+      "dst_port",
+      "protocol",
+      "packet_count",
+      "byte_count",
+      "duration_sec",
+      "packet_rate",
+      "byte_rate",
+      "flow_count_per_src",
+      "unique_dst_ip_count",
+      "unique_dst_port_count",
+      "icmp_count",
+      "syn_count",
+      "udp_count",
+      "packet_in_rate"
+    ],
+    "path": "models/ml_revision/xgboost_pipeline.joblib",
+    "sha256": "8d2786e2b33af742ed5de845d6001d3edb20aabb0fb79e6c83e8b74fffeab425"
+  },
+  "output_files": {
+    "controller_events": "results/phase22_unknown_source/controller_events",
+    "run_level_csv": "results/phase22_unknown_source/unknown_source_runs_empirical.csv"
+  },
+  "repository": {
+    "git_commit": "780deb531b03881bfa93641ddae66c56a508519a",
+    "git_status_short": "D results/phase22_unknown_source/phase22_unknown_source_metadata.json\n D results/phase22_unknown_source/unknown_source_runs_empirical.csv",
+    "path": "/home/lumiy/ibn-sdn-security-model"
+  },
+  "run_ids": [
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R01",
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R02",
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R03",
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R04",
+    "PH22-20260613T094318782499Z-FULL-IASH-IBN-MEDIUM-8SW-20H-R05"
+  ],
+  "session_id": "20260613T094318782499Z",
+  "session_status": "PASSED",
+  "timing_definitions": {
+    "detection_latency_ms": "1000 * (detection_timestamp - attack_start_timestamp)",
+    "flow_rule_installation_time_ms": "1000 * (barrier_reply_timestamp - flow_mod_send_timestamp)",
+    "mitigation_response_time_ms": "1000 * (barrier_reply_timestamp - detection_timestamp)",
+    "recovery_time_ms": "1000 * (assurance_success_timestamp - attack_start_timestamp)"
+  },
+  "topology_definitions": [
+    {
+      "display_name": "Small",
+      "hosts": 6,
+      "links": 9,
+      "scale_key": "small",
+      "stable_host_roles": {
+        "attacker": {
+          "attached_switch": "s1",
+          "host_name": "h5",
+          "ip": "10.0.0.250/24",
+          "ip_address": "10.0.0.250",
+          "mac": "02:00:00:00:00:05"
+        },
+        "background_client": {
+          "attached_switch": "s2",
+          "host_name": "h4",
+          "ip": "10.0.0.20/24",
+          "ip_address": "10.0.0.20",
+          "mac": "02:00:00:00:00:04"
+        },
+        "legitimate_client_1": {
+          "attached_switch": "s2",
+          "host_name": "h1",
+          "ip": "10.0.0.11/24",
+          "ip_address": "10.0.0.11",
+          "mac": "02:00:00:00:00:01"
+        },
+        "legitimate_client_2": {
+          "attached_switch": "s3",
+          "host_name": "h2",
+          "ip": "10.0.0.12/24",
+          "ip_address": "10.0.0.12",
+          "mac": "02:00:00:00:00:02"
+        },
+        "protected_server": {
+          "attached_switch": "s4",
+          "host_name": "h3",
+          "ip": "10.0.0.100/24",
+          "ip_address": "10.0.0.100",
+          "mac": "02:00:00:00:00:03"
+        }
+      },
+      "switches": 4
+    },
+    {
+      "display_name": "Medium-6SW-12H",
+      "hosts": 12,
+      "links": 17,
+      "scale_key": "medium-6sw-12h",
+      "stable_host_roles": {
+        "attacker": {
+          "attached_switch": "s1",
+          "host_name": "h5",
+          "ip": "10.0.0.250/24",
+          "ip_address": "10.0.0.250",
+          "mac": "02:00:00:00:00:05"
+        },
+        "background_client": {
+          "attached_switch": "s3",
+          "host_name": "h4",
+          "ip": "10.0.0.20/24",
+          "ip_address": "10.0.0.20",
+          "mac": "02:00:00:00:00:04"
+        },
+        "legitimate_client_1": {
+          "attached_switch": "s2",
+          "host_name": "h1",
+          "ip": "10.0.0.11/24",
+          "ip_address": "10.0.0.11",
+          "mac": "02:00:00:00:00:01"
+        },
+        "legitimate_client_2": {
+          "attached_switch": "s5",
+          "host_name": "h2",
+          "ip": "10.0.0.12/24",
+          "ip_address": "10.0.0.12",
+          "mac": "02:00:00:00:00:02"
+        },
+        "protected_server": {
+          "attached_switch": "s6",
+          "host_name": "h3",
+          "ip": "10.0.0.100/24",
+          "ip_address": "10.0.0.100",
+          "mac": "02:00:00:00:00:03"
+        }
+      },
+      "switches": 6
+    },
+    {
+      "display_name": "Medium-8SW-20H",
+      "hosts": 20,
+      "links": 27,
+      "scale_key": "medium-8sw-20h",
+      "stable_host_roles": {
+        "attacker": {
+          "attached_switch": "s1",
+          "host_name": "h5",
+          "ip": "10.0.0.250/24",
+          "ip_address": "10.0.0.250",
+          "mac": "02:00:00:00:00:05"
+        },
+        "background_client": {
+          "attached_switch": "s4",
+          "host_name": "h4",
+          "ip": "10.0.0.20/24",
+          "ip_address": "10.0.0.20",
+          "mac": "02:00:00:00:00:04"
+        },
+        "legitimate_client_1": {
+          "attached_switch": "s2",
+          "host_name": "h1",
+          "ip": "10.0.0.11/24",
+          "ip_address": "10.0.0.11",
+          "mac": "02:00:00:00:00:01"
+        },
+        "legitimate_client_2": {
+          "attached_switch": "s7",
+          "host_name": "h2",
+          "ip": "10.0.0.12/24",
+          "ip_address": "10.0.0.12",
+          "mac": "02:00:00:00:00:02"
+        },
+        "protected_server": {
+          "attached_switch": "s8",
+          "host_name": "h3",
+          "ip": "10.0.0.100/24",
+          "ip_address": "10.0.0.100",
+          "mac": "02:00:00:00:00:03"
+        }
+      },
+      "switches": 8
+    },
+    {
+      "display_name": "Large",
+      "hosts": 30,
+      "links": 39,
+      "scale_key": "large",
+      "stable_host_roles": {
+        "attacker": {
+          "attached_switch": "s1",
+          "host_name": "h5",
+          "ip": "10.0.0.250/24",
+          "ip_address": "10.0.0.250",
+          "mac": "02:00:00:00:00:05"
+        },
+        "background_client": {
+          "attached_switch": "s5",
+          "host_name": "h4",
+          "ip": "10.0.0.20/24",
+          "ip_address": "10.0.0.20",
+          "mac": "02:00:00:00:00:04"
+        },
+        "legitimate_client_1": {
+          "attached_switch": "s2",
+          "host_name": "h1",
+          "ip": "10.0.0.11/24",
+          "ip_address": "10.0.0.11",
+          "mac": "02:00:00:00:00:01"
+        },
+        "legitimate_client_2": {
+          "attached_switch": "s9",
+          "host_name": "h2",
+          "ip": "10.0.0.12/24",
+          "ip_address": "10.0.0.12",
+          "mac": "02:00:00:00:00:02"
+        },
+        "protected_server": {
+          "attached_switch": "s10",
+          "host_name": "h3",
+          "ip": "10.0.0.100/24",
+          "ip_address": "10.0.0.100",
+          "mac": "02:00:00:00:00:03"
+        }
+      },
+      "switches": 10
+    },
+    {
+      "display_name": "Large-12SW-40H",
+      "hosts": 40,
+      "links": 51,
+      "scale_key": "large-12sw-40h",
+      "stable_host_roles": {
+        "attacker": {
+          "attached_switch": "s1",
+          "host_name": "h5",
+          "ip": "10.0.0.250/24",
+          "ip_address": "10.0.0.250",
+          "mac": "02:00:00:00:00:05"
+        },
+        "background_client": {
+          "attached_switch": "s6",
+          "host_name": "h4",
+          "ip": "10.0.0.20/24",
+          "ip_address": "10.0.0.20",
+          "mac": "02:00:00:00:00:04"
+        },
+        "legitimate_client_1": {
+          "attached_switch": "s2",
+          "host_name": "h1",
+          "ip": "10.0.0.11/24",
+          "ip_address": "10.0.0.11",
+          "mac": "02:00:00:00:00:01"
+        },
+        "legitimate_client_2": {
+          "attached_switch": "s11",
+          "host_name": "h2",
+          "ip": "10.0.0.12/24",
+          "ip_address": "10.0.0.12",
+          "mac": "02:00:00:00:00:02"
+        },
+        "protected_server": {
+          "attached_switch": "s12",
+          "host_name": "h3",
+          "ip": "10.0.0.100/24",
+          "ip_address": "10.0.0.100",
+          "mac": "02:00:00:00:00:03"
+        }
+      },
+      "switches": 12
+    }
+  ]
+}

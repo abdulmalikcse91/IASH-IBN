@@ -1,0 +1,76 @@
+(146364) accepted ('127.0.0.1', 47504)
+127.0.0.1 - - [16/Dec/2026 00:17:51] "POST /reset HTTP/1.1" 200 139 0.005738
+(146364) accepted ('127.0.0.1', 47516)
+127.0.0.1 - - [16/Dec/2026 00:17:52] "GET /status HTTP/1.1" 200 248 0.000188
+(146364) accepted ('127.0.0.1', 47520)
+127.0.0.1 - - [16/Dec/2026 00:17:52] "POST /reset HTTP/1.1" 200 139 0.006055
+(146364) accepted ('127.0.0.1', 55820)
+127.0.0.1 - - [16/Dec/2026 00:17:54] "GET /status HTTP/1.1" 200 250 0.000186
+(146364) accepted ('127.0.0.1', 55826)
+127.0.0.1 - - [16/Dec/2026 00:17:54] "GET /incidents HTTP/1.1" 200 128 0.000167
+(146364) accepted ('127.0.0.1', 55840)
+127.0.0.1 - - [16/Dec/2026 00:17:54] "POST /remote HTTP/1.1" 200 142 0.004539
+(146364) accepted ('127.0.0.1', 55850)
+127.0.0.1 - - [16/Dec/2026 00:17:54] "GET /incidents HTTP/1.1" 200 128 0.000172
+(146364) accepted ('127.0.0.1', 55862)
+127.0.0.1 - - [16/Dec/2026 00:17:54] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=drop_flow&proto=tcp&port=80 HTTP/1.1" 200 365 0.011195
+(146364) accepted ('127.0.0.1', 55876)
+127.0.0.1 - - [16/Dec/2026 00:17:56] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=drop_flow&proto=tcp&port=80 HTTP/1.1" 200 366 0.011889
+(146364) accepted ('127.0.0.1', 55886)
+127.0.0.1 - - [16/Dec/2026 00:17:56] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=drop_flow&proto=tcp&port=80 HTTP/1.1" 200 365 0.011887
+(146364) accepted ('127.0.0.1', 55890)
+127.0.0.1 - - [16/Dec/2026 00:17:57] "POST /remote HTTP/1.1" 200 142 0.005421
+(146364) accepted ('127.0.0.1', 55896)
+127.0.0.1 - - [16/Dec/2026 00:17:57] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=drop_flow&proto=tcp&port=80 HTTP/1.1" 200 365 0.012455
+(146364) accepted ('127.0.0.1', 55902)
+127.0.0.1 - - [16/Dec/2026 00:17:57] "GET /incidents HTTP/1.1" 200 128 0.000150
+(146364) accepted ('127.0.0.1', 55914)
+127.0.0.1 - - [16/Dec/2026 00:17:57] "POST /remote HTTP/1.1" 200 142 0.002710
+(146364) accepted ('127.0.0.1', 55928)
+127.0.0.1 - - [16/Dec/2026 00:17:57] "POST /remote HTTP/1.1" 200 142 0.001938
+(146364) accepted ('127.0.0.1', 55930)
+127.0.0.1 - - [16/Dec/2026 00:17:57] "GET /incidents HTTP/1.1" 200 128 0.000149
+(146364) accepted ('127.0.0.1', 55942)
+127.0.0.1 - - [16/Dec/2026 00:17:57] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=tcp&port=80 HTTP/1.1" 200 324 0.012953
+(146364) accepted ('127.0.0.1', 55944)
+127.0.0.1 - - [16/Dec/2026 00:17:59] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=tcp&port=80 HTTP/1.1" 200 325 0.013351
+(146364) accepted ('127.0.0.1', 55946)
+127.0.0.1 - - [16/Dec/2026 00:17:59] "GET /verify?id=2&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=icmp&port=None HTTP/1.1" 200 324 0.013189
+(146364) accepted ('127.0.0.1', 55958)
+127.0.0.1 - - [16/Dec/2026 00:18:01] "GET /verify?id=2&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=icmp&port=None HTTP/1.1" 200 325 0.013610
+(146364) accepted ('127.0.0.1', 55966)
+127.0.0.1 - - [16/Dec/2026 00:18:01] "GET /incidents HTTP/1.1" 200 128 0.000145
+(146364) accepted ('127.0.0.1', 55974)
+127.0.0.1 - - [16/Dec/2026 00:18:01] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=tcp&port=80 HTTP/1.1" 200 325 0.013702
+(146364) accepted ('127.0.0.1', 55976)
+127.0.0.1 - - [16/Dec/2026 00:18:03] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=tcp&port=80 HTTP/1.1" 200 325 0.013661
+(146364) accepted ('127.0.0.1', 55988)
+127.0.0.1 - - [16/Dec/2026 00:18:03] "GET /verify?id=2&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=icmp&port=None HTTP/1.1" 200 325 0.013728
+(146364) accepted ('127.0.0.1', 53268)
+127.0.0.1 - - [16/Dec/2026 00:18:05] "GET /verify?id=2&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=icmp&port=None HTTP/1.1" 200 325 0.012900
+(146364) accepted ('127.0.0.1', 53272)
+127.0.0.1 - - [16/Dec/2026 00:18:05] "GET /incidents HTTP/1.1" 200 128 0.000146
+(146364) accepted ('127.0.0.1', 53282)
+127.0.0.1 - - [16/Dec/2026 00:18:05] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=tcp&port=80 HTTP/1.1" 200 325 0.013797
+(146364) accepted ('127.0.0.1', 53296)
+127.0.0.1 - - [16/Dec/2026 00:18:07] "GET /verify?id=1&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=tcp&port=80 HTTP/1.1" 200 324 0.013366
+(146364) accepted ('127.0.0.1', 53306)
+127.0.0.1 - - [16/Dec/2026 00:18:07] "GET /verify?id=2&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=icmp&port=None HTTP/1.1" 200 325 0.013789
+(146364) accepted ('127.0.0.1', 53316)
+127.0.0.1 - - [16/Dec/2026 00:18:09] "GET /verify?id=2&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=icmp&port=None HTTP/1.1" 200 325 0.013897
+(146364) accepted ('127.0.0.1', 53328)
+127.0.0.1 - - [16/Dec/2026 00:18:09] "GET /incidents HTTP/1.1" 200 128 0.000145
+(146364) accepted ('127.0.0.1', 53334)
+127.0.0.1 - - [16/Dec/2026 00:18:09] "GET /verify?id=2&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=icmp&port=None HTTP/1.1" 200 325 0.013784
+(146364) accepted ('127.0.0.1', 53342)
+127.0.0.1 - - [16/Dec/2026 00:18:11] "GET /verify?id=2&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=icmp&port=None HTTP/1.1" 200 325 0.013592
+(146364) accepted ('127.0.0.1', 53352)
+127.0.0.1 - - [16/Dec/2026 00:18:11] "GET /incidents HTTP/1.1" 200 128 0.000144
+(146364) accepted ('127.0.0.1', 43778)
+127.0.0.1 - - [16/Dec/2026 00:18:14] "GET /incidents HTTP/1.1" 200 128 0.000175
+(146364) accepted ('127.0.0.1', 43782)
+127.0.0.1 - - [16/Dec/2026 00:18:14] "GET /status HTTP/1.1" 200 251 0.000154
+(146364) accepted ('127.0.0.1', 43798)
+127.0.0.1 - - [16/Dec/2026 00:18:14] "GET /verify?id=2&src=10.0.1.11&dst=10.0.9.100&act=rollback&proto=icmp&port=None HTTP/1.1" 200 325 0.013207
+(146364) accepted ('127.0.0.1', 43800)
+127.0.0.1 - - [16/Dec/2026 00:18:15] "GET /batches HTTP/1.1" 200 128 0.000189

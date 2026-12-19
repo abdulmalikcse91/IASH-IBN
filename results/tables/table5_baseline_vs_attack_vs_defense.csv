@@ -1,0 +1,5 @@
+scenario_id,scenario_name,total_runs,attack_runs,mean_detection_rate,mean_detection_count,mean_mitigation_count,mean_intent_restoration_rate,mean_normal_service_preservation_rate,mean_attack_impact_score,mean_residual_risk_score
+S1,Normal SDN,70,0,0.0,0.0,0.0,0.0,1.0,0.0,0.0
+S2,Attack without defense,70,70,0.0,0.0,0.0,0.0,1.0,1.0,1.0
+S3,Detection only,70,70,1.0,9.285714285714286,0.0,0.0,1.0,0.65,0.75
+S4,Full defense,70,70,1.0,9.285714285714286,9.285714285714286,1.0,1.0,0.1,0.05

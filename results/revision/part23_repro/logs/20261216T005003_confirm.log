@@ -1,0 +1,223 @@
+1 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1} recovered True 1759
+2 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2} recovered True 1887
+3 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3} recovered True 1624
+4 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4} recovered True 1293
+5 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5} recovered True 1479
+6 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 1} recovered True 711
+7 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 1} recovered True 1896
+8 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 1} recovered True 1167
+9 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 1} recovered True 1263
+10 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 1} recovered True 1365
+11 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 1} recovered True 3034
+12 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 2} recovered True 610
+13 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 2} recovered True 854
+14 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 2} recovered True 1230
+15 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 2} recovered True 1358
+16 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 2} recovered True 676
+17 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 2} recovered True 3490
+18 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1} recovered True 1753
+19 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2} recovered True 1905
+20 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3} recovered True 1621
+21 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4} recovered True 1287
+22 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5} recovered True 1519
+23 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 1} recovered True 1742
+24 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 1} recovered True 1866
+25 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 1} recovered True 1241
+26 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 1} recovered True 1293
+27 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 1} recovered True 1385
+28 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 1} recovered True 3070
+29 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 2} recovered True 1687
+30 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 2} recovered True 1908
+31 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 2} recovered True 1205
+32 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 2} recovered True 1348
+33 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 2} recovered True 1455
+34 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 2} recovered True 3324
+35 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1} recovered True 4874
+36 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2} recovered True 1423
+37 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3} recovered True 1515
+38 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4} recovered True 1741
+39 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5} recovered True 1932
+40 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 1} recovered True 4823
+41 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 1} recovered True 710
+42 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 1} recovered True 1029
+43 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 1} recovered True 1072
+44 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 1} recovered True 8316
+45 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 1} recovered True 6637
+46 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 2} recovered True 4894
+47 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 2} recovered True 1362
+48 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 2} recovered True 2436
+49 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 2} recovered True 1665
+50 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 2} recovered True 637
+51 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 2} recovered True 4149
+52 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1} recovered True 1755
+53 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2} recovered True 1926
+54 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3} recovered True 1631
+55 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4} recovered True 1317
+56 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5} recovered True 1576
+57 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 1} recovered True 1684
+58 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 1} recovered True 1929
+59 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 1} recovered True 1191
+60 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 1} recovered True 1269
+61 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 1} recovered True 1317
+62 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 1} recovered True 3183
+63 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 2} recovered True 1550
+64 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 2} recovered True 1736
+65 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 2} recovered True 1031
+66 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 2} recovered True 1086
+67 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 2} recovered True 1138
+68 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 2} recovered True 4148
+69 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1} recovered True 6147
+70 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2} recovered True 6473
+71 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3} recovered True 2563
+72 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4} recovered True 1885
+73 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5} recovered True 2018
+74 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 1} recovered True 3812
+75 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 1} recovered True 4951
+76 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 1} recovered True 1003
+77 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 1} recovered True 911
+78 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 1} recovered True 594
+79 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 1} recovered True 5632
+80 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 2} recovered True 5001
+81 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 2} recovered True 1062
+82 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 2} recovered True 1144
+83 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 2} recovered True 987
+84 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 2} recovered True 946
+85 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 2} recovered True 4021
+86 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1} recovered True 1188
+87 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2} recovered True 2167
+88 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3} recovered True 1857
+89 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4} recovered True 1344
+90 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5} recovered True 1598
+91 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 1} recovered True 1691
+92 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 1} recovered True 1916
+93 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 1} recovered True 1815
+94 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 1} recovered True 1562
+95 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 1} recovered True 1339
+96 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 1} recovered True 4132
+97 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 2} recovered True 2076
+98 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 2} recovered True 2058
+99 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 2} recovered True 2717
+100 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 2} recovered True 691
+101 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 2} recovered True 1372
+102 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 2} recovered True 4279
+103 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1} recovered True 2944
+104 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2} recovered True 2661
+105 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3} recovered True 1582
+106 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4} recovered True 2829
+107 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5} recovered True 1870
+108 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 1} recovered True 1005
+109 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 1} recovered True 746
+110 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 1} recovered True 4691
+111 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 1} recovered True 8685
+112 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 1} recovered True 1087
+113 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 1} recovered True 7280
+114 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 2} recovered True 5145
+115 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 2} recovered True 4482
+116 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 2} recovered True 1078
+117 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 2} recovered True 710
+118 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 2} recovered True 11200
+119 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 2} recovered True 3967
+120 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1} recovered True 2088
+121 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 2} recovered True 1610
+122 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 3} recovered True 1334
+123 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 4} recovered True 1904
+124 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 5} recovered True 1751
+125 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 1} recovered True 1553
+126 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 1} recovered True 1347
+127 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 1} recovered True 1069
+128 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 1} recovered True 1561
+129 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 1} recovered True 1131
+130 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 1} recovered True 3924
+131 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 2} recovered True 1542
+132 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 2} recovered True 1435
+133 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 2} recovered True 1296
+134 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 2} recovered True 977
+135 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 2} recovered True 637
+136 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 2} recovered True 3308
+137 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6} recovered True 1762
+138 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7} recovered True 1884
+139 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8} recovered True 2104
+140 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9} recovered True 1258
+141 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10} recovered True 1440
+142 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 6} recovered True 701
+143 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 6} recovered True 1884
+144 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 6} recovered True 1183
+145 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 6} recovered True 1268
+146 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 6} recovered True 1095
+147 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 6} recovered True 3366
+148 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 7} recovered True 1966
+149 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 7} recovered True 1107
+150 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 7} recovered True 1367
+151 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 7} recovered True 1453
+152 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 7} none False 0
+153 200 (8, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'repetition', 'mode': 'full', 'rep': 7} recovered True 3462
+154 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6} recovered True 1762
+155 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7} recovered True 1414
+156 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8} recovered True 2066
+157 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9} recovered True 1291
+158 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10} recovered True 1473
+159 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 6} recovered True 1694
+160 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 6} recovered True 1893
+161 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 6} recovered True 1173
+162 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 6} recovered True 1228
+163 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 6} recovered True 1330
+164 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 6} recovered True 3047
+165 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'icmp_flood', 'mode': 'full', 'rep': 7} recovered True 1632
+166 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'syn_flood', 'mode': 'full', 'rep': 7} recovered True 1888
+167 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'port_scan', 'mode': 'full', 'rep': 7} recovered True 1226
+168 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'unauthorized_access', 'mode': 'full', 'rep': 7} recovered True 1267
+169 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'intent_policy_violation', 'mode': 'full', 'rep': 7} recovered True 1347
+170 200 (8, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'repetition', 'mode': 'full', 'rep': 7} recovered True 3090
+171 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6} recovered True 1761
+172 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7} recovered True 1927
+173 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8} recovered True 2068
+174 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9} recovered True 1354
+175 200 (50, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10} recovered True 1564
+176 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6} recovered True 1737
+177 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7} recovered True 1926
+178 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8} recovered True 2077
+179 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9} recovered True 1344
+180 200 (50, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10} recovered True 1556
+181 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6} recovered True 2937
+182 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7} recovered True 2063
+183 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8} recovered True 4915
+184 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9} recovered True 1689
+185 200 (75, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10} recovered True 1698
+186 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6} recovered True 1504
+187 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7} recovered True 1631
+188 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8} recovered True 1683
+189 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9} recovered True 1848
+190 200 (75, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10} recovered True 1796
+191 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6} recovered True 1745
+192 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7} recovered True 1928
+193 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8} recovered True 1965
+194 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9} recovered True 3850
+195 200 (100, 1, {'IASH_ML_CONFIRM': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10} recovered True 1481
+196 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 6} recovered True 2041
+197 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 7} recovered True 1813
+198 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 8} recovered True 1524
+199 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 9} recovered True 2101
+200 200 (100, 1, {'IASH_ML_CONFIRM': '3'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 10} recovered True 1960
+	Command being timed: "python3 revision/campaign.py confirm /home/lamim/Research/IBN-SDN-Project-main/results/revision/campaign_confirm.jsonl /home/lamim/Research/IBN-SDN-Project-main/results/revision/live_xgboost.joblib"
+	User time (seconds): 288.22
+	System time (seconds): 145.64
+	Percent of CPU this job got: 15%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 45:30.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 381356
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 89
+	Minor (reclaiming a frame) page faults: 22652926
+	Voluntary context switches: 3027819
+	Involuntary context switches: 21501
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 18880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

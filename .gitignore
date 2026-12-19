@@ -1,0 +1,35 @@
+# Local environments, caches, credentials; preserve checked-in research evidence.
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+.vscode/
+.idea/
+# Large local raw datasets and newly generated samples (counts remain tracked)
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+datasets/public/**/*.csv
+!datasets/public/*_counts.csv
+datasets/public/**/*.csv.xz
+datasets/public/**/*.zip
+datasets/public/**/*.parquet
+# Unpublished materials / original private evidence, not part of the release
+paper_revision/
+*.tar.zst
+# Do NOT ignore results/figures, models, tables or recorded logs in this release.
+
+# Verified benchmark samples
+!datasets/public/public_sample_cicddos2019.csv.xz
+!datasets/public/public_sample_cicids2017.csv.xz

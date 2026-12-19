@@ -1,0 +1,64 @@
+{
+  "generated_at_utc": "2026-06-12T16:18:33.556803+00:00",
+  "validation_stage": "Steps 13-15 live WSL2 smoke validation",
+  "validation_status": "PASS",
+  "run_id": "PH20-20260612T161145626464Z-SMALL-R01",
+  "environment": {
+    "platform": "WSL2 Ubuntu",
+    "network_emulator": "Mininet",
+    "switch": "Open vSwitch",
+    "controller": "Ryu",
+    "openflow_version": "1.3"
+  },
+  "topology": {
+    "scale": "Small",
+    "switches": 4,
+    "hosts": 6,
+    "connected_switches": 4
+  },
+  "measured_results": {
+    "detection_latency_ms": 393.130549,
+    "flow_rule_installation_time_ms": 366.206263,
+    "mitigation_response_time_ms": 373.766285,
+    "recovery_time_ms": 3235.462708,
+    "throughput_mbps": 93.056395,
+    "packet_loss_percent": 0.0,
+    "controller_packet_in_rate": 9.22708,
+    "cpu_usage_percent_mean": 132.357143,
+    "memory_usage_mb_mean": 238.425781
+  },
+  "assurance": {
+    "checks": {
+      "all_expected_switches_connected": true,
+      "attacker_cannot_reach_target": true,
+      "intended_openflow_rule_present": true,
+      "legitimate_service_reachable": true,
+      "malicious_flow_blocked_or_removed": true
+    },
+    "checks_passed": 5,
+    "checks_total": 5,
+    "assurance_success": true,
+    "residual_risk": 0.0,
+    "attacker_packet_loss_percent": 100.0,
+    "attacker_drop_packets_before": 84,
+    "attacker_drop_packets_after": 399
+  },
+  "runtime_fixes_validated": [
+    "WebOb JSON responses use UTF-8 encoded bytes",
+    "Mininet cleanup does not terminate the active shared Ryu controller",
+    "Only the declared attacker-to-target flow can trigger mitigation",
+    "ML alerts for unrelated legitimate flows remain logged without enforcement"
+  ],
+  "artifact_sha256": {
+    "controller": "8fcd90891b0d62277be05d50803bfe459960e7673b84178f5e203554ca4b9426",
+    "runner": "4a2585fb8f18a33b96d2d29d37ba7cebe2e7d665933ee08869fd52a81d1933df",
+    "topology": "5bc8085d9fb4a46634456837ea201f127da8fca328f3dd0685066ccad5f10413",
+    "model": "8d2786e2b33af742ed5de845d6001d3edb20aabb0fb79e6c83e8b74fffeab425",
+    "assurance_result": "281746728e82467a8aa08672f3435a13081207152977b6a52fe8dcfd4a1021a6"
+  },
+  "source_evidence": {
+    "smoke_csv": "results/phase20_empirical/smoke_test_runs_empirical.csv",
+    "assurance_result": "results/phase20_empirical/assurance_logs/PH20-20260612T161145626464Z-SMALL-R01/assurance_result.json",
+    "run_artifacts": "results/phase20_empirical/run_artifacts/PH20-20260612T161145626464Z-SMALL-R01"
+  }
+}

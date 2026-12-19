@@ -1,0 +1,78 @@
+timestamp,intent_id,threat_type,action_taken,attacker_blocked,malicious_flow_removed,normal_service_preserved,intent_restored,assurance_status,recovery_time_sec
+2026-05-21T12:53:19Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3.6e-05
+2026-05-21T12:53:19Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:19Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:19Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:19Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:19Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,5.7e-05
+2026-05-21T12:53:19Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,2.7e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,6.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3.9e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3.6e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,ICMP flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3.2e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3.2e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3.2e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3.7e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3.5e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,SYN flood,block_source,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3.5e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3.6e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,7.7e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3.3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3.5e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,UDP flood,block_source,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3.6e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3.3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Port scan,block_source;restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,3.2e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,3.6e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,2.9e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,3.2e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,4.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,3.3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,3.2e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Unauthorized access,restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,3.7e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,3.3e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,3.6e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,3.6e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,3.2e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,4e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,3.2e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,3.5e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Intent-policy violation,restore_policy,True,True,True,True,RESTORED,5e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,0.000219
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,2.8e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,2.6e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,3.2e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,2.7e-05
+2026-05-21T12:53:45Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,2.9e-05
+2026-05-21T12:53:46Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,3.1e-05
+2026-05-21T12:53:46Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,2.6e-05
+2026-05-21T12:53:46Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,2.6e-05
+2026-05-21T12:53:46Z,PHASE18_INTENT_PROTECT_SERVER,Repetition,restore_policy,True,True,True,True,RESTORED,2.8e-05

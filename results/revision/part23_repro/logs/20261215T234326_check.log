@@ -1,0 +1,31 @@
+1 8 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'fault': 'false_positive_block'} escalated False 0
+2 8 (50, 2, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'storm': 200, 'tmax': 40} recovered True 1841
+3 8 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'fault': 'false_positive_block'} recovered True 3767
+4 8 (50, 2, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'storm': 200, 'tmax': 40} recovered True 1426
+5 8 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'fault': 'false_positive_block'} escalated False 0
+6 8 (50, 4, {'IASH_SHARE_ROLLBACK': '0'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'storm': 200, 'tmax': 40} recovered True 1798
+7 8 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'fault': 'false_positive_block'} recovered True 7176
+8 8 (50, 4, {'IASH_SHARE_ROLLBACK': '1'}) {'attack': 'udp_flood', 'mode': 'full', 'rep': 1, 'storm': 200, 'tmax': 40} recovered True 2099
+	Command being timed: "python3 revision/campaign.py peers /home/lamim/Research/IBN-SDN-Project-main/results/revision/part23_repro/check_peers.jsonl /home/lamim/Research/IBN-SDN-Project-main/results/revision/live_xgboost.joblib"
+	User time (seconds): 42.89
+	System time (seconds): 22.59
+	Percent of CPU this job got: 32%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:18.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 391680
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 60
+	Minor (reclaiming a frame) page faults: 2977627
+	Voluntary context switches: 162041
+	Involuntary context switches: 5208
+	Swaps: 0
+	File system inputs: 8624
+	File system outputs: 152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

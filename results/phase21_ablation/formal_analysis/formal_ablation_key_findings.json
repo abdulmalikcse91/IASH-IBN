@@ -1,0 +1,120 @@
+{
+  "analysis_status": "PASS",
+  "campaign": {
+    "hosts": 20,
+    "modes": 6,
+    "repetitions_per_mode": 5,
+    "runs": 30,
+    "switches": 8,
+    "topology": "Medium-8SW-20H"
+  },
+  "generated_at_utc": "2026-06-12T19:35:27.435649+00:00",
+  "interpretation_constraints": [
+    "A measured residual risk of zero in a non-assurance mode is an externally observed outcome, not formally verified recovery.",
+    "The marginal throughput omnibus result must not be attributed to a specific pair because no pairwise comparison survived Holm correction.",
+    "The experiment evaluates one controlled UDP-flood intent-violation scenario.",
+    "Each mode contains five repetitions, so statistical conclusions should remain conservative."
+  ],
+  "mode_results": {
+    "detection_only": {
+      "packet_loss_percent_mean": 0.0,
+      "residual_risk_mean": 0.6,
+      "runs": 5,
+      "throughput_mbps_mean": 91.7886478,
+      "verified_recovery_rate_percent": 0.0
+    },
+    "full_iash_ibn": {
+      "packet_loss_percent_mean": 0.0,
+      "residual_risk_mean": 0.0,
+      "runs": 5,
+      "throughput_mbps_mean": 92.3995594,
+      "verified_recovery_rate_percent": 100.0
+    },
+    "hybrid_no_assurance": {
+      "packet_loss_percent_mean": 0.0,
+      "residual_risk_mean": 0.0,
+      "runs": 5,
+      "throughput_mbps_mean": 92.61050459999998,
+      "verified_recovery_rate_percent": 0.0
+    },
+    "ml_only": {
+      "packet_loss_percent_mean": 0.0,
+      "residual_risk_mean": 0.0,
+      "runs": 5,
+      "throughput_mbps_mean": 90.8959932,
+      "verified_recovery_rate_percent": 0.0
+    },
+    "no_defense": {
+      "packet_loss_percent_mean": 0.0,
+      "residual_risk_mean": 0.6,
+      "runs": 5,
+      "throughput_mbps_mean": 92.15690339999999,
+      "verified_recovery_rate_percent": 0.0
+    },
+    "rule_only": {
+      "packet_loss_percent_mean": 0.0,
+      "residual_risk_mean": 0.0,
+      "runs": 5,
+      "throughput_mbps_mean": 92.56532419999999,
+      "verified_recovery_rate_percent": 0.0
+    }
+  },
+  "principal_findings": [
+    "No defense and detection only retained a mean residual risk of 0.60.",
+    "All mitigation-enabled modes blocked the tested attack and produced a measured residual risk of 0.00.",
+    "Only full IASH-IBN executed assurance and recorded verified recovery.",
+    "Detection latency did not differ significantly among detection-enabled modes.",
+    "Rule-only mitigation was significantly faster than ML-only, hybrid without assurance, and full IASH-IBN.",
+    "Packet loss was invariant at 0 percent."
+  ],
+  "significant_pairwise_comparisons": [
+    {
+      "cliffs_delta": -1.0,
+      "effect_magnitude": "large",
+      "holm_adjusted_p_value": 0.0476190476,
+      "metric": "flow_rule_installation_time_ms",
+      "mode_1": "rule_only",
+      "mode_2": "ml_only"
+    },
+    {
+      "cliffs_delta": -1.0,
+      "effect_magnitude": "large",
+      "holm_adjusted_p_value": 0.0476190476,
+      "metric": "flow_rule_installation_time_ms",
+      "mode_1": "rule_only",
+      "mode_2": "hybrid_no_assurance"
+    },
+    {
+      "cliffs_delta": -1.0,
+      "effect_magnitude": "large",
+      "holm_adjusted_p_value": 0.0476190476,
+      "metric": "flow_rule_installation_time_ms",
+      "mode_1": "rule_only",
+      "mode_2": "full_iash_ibn"
+    },
+    {
+      "cliffs_delta": -1.0,
+      "effect_magnitude": "large",
+      "holm_adjusted_p_value": 0.0476190476,
+      "metric": "mitigation_response_time_ms",
+      "mode_1": "rule_only",
+      "mode_2": "ml_only"
+    },
+    {
+      "cliffs_delta": -1.0,
+      "effect_magnitude": "large",
+      "holm_adjusted_p_value": 0.0476190476,
+      "metric": "mitigation_response_time_ms",
+      "mode_1": "rule_only",
+      "mode_2": "hybrid_no_assurance"
+    },
+    {
+      "cliffs_delta": -1.0,
+      "effect_magnitude": "large",
+      "holm_adjusted_p_value": 0.0476190476,
+      "metric": "mitigation_response_time_ms",
+      "mode_1": "rule_only",
+      "mode_2": "full_iash_ibn"
+    }
+  ]
+}

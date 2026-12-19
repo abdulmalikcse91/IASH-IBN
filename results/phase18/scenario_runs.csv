@@ -1,0 +1,281 @@
+timestamp,scenario_id,scenario_name,attack_type,repetition,run_id,flow_count,attack_present,defense_mode,detected,detection_count,mitigation_enabled,mitigation_count,assurance_enabled,assurance_status,intent_restored,normal_service_preserved,blocked_sources,mean_detection_time_ms,mean_mitigation_time_ms,mean_assurance_time_ms,attack_impact_score,residual_risk_score,notes
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,1,S1_icmp_flood_rep001,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,2,S1_icmp_flood_rep002,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,3,S1_icmp_flood_rep003,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,4,S1_icmp_flood_rep004,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,5,S1_icmp_flood_rep005,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,6,S1_icmp_flood_rep006,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,7,S1_icmp_flood_rep007,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,8,S1_icmp_flood_rep008,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,9,S1_icmp_flood_rep009,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,icmp_flood,10,S1_icmp_flood_rep010,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,ICMP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,1,S1_syn_flood_rep001,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,2,S1_syn_flood_rep002,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,3,S1_syn_flood_rep003,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,4,S1_syn_flood_rep004,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,5,S1_syn_flood_rep005,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,6,S1_syn_flood_rep006,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,7,S1_syn_flood_rep007,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,8,S1_syn_flood_rep008,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,9,S1_syn_flood_rep009,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,syn_flood,10,S1_syn_flood_rep010,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,SYN flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,1,S1_udp_flood_rep001,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,2,S1_udp_flood_rep002,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,3,S1_udp_flood_rep003,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,4,S1_udp_flood_rep004,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,5,S1_udp_flood_rep005,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,6,S1_udp_flood_rep006,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,7,S1_udp_flood_rep007,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,8,S1_udp_flood_rep008,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,9,S1_udp_flood_rep009,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,udp_flood,10,S1_udp_flood_rep010,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,UDP flood
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,1,S1_port_scan_rep001,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,2,S1_port_scan_rep002,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,3,S1_port_scan_rep003,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,4,S1_port_scan_rep004,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,5,S1_port_scan_rep005,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,6,S1_port_scan_rep006,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,7,S1_port_scan_rep007,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,8,S1_port_scan_rep008,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,9,S1_port_scan_rep009,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,port_scan,10,S1_port_scan_rep010,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Port scan
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,1,S1_unauthorized_access_rep001,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,2,S1_unauthorized_access_rep002,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,3,S1_unauthorized_access_rep003,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,4,S1_unauthorized_access_rep004,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,5,S1_unauthorized_access_rep005,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,6,S1_unauthorized_access_rep006,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,7,S1_unauthorized_access_rep007,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,8,S1_unauthorized_access_rep008,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,9,S1_unauthorized_access_rep009,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,unauthorized_access,10,S1_unauthorized_access_rep010,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Unauthorized access
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,1,S1_intent_policy_violation_rep001,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,2,S1_intent_policy_violation_rep002,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,3,S1_intent_policy_violation_rep003,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,4,S1_intent_policy_violation_rep004,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,5,S1_intent_policy_violation_rep005,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,6,S1_intent_policy_violation_rep006,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,7,S1_intent_policy_violation_rep007,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,8,S1_intent_policy_violation_rep008,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,9,S1_intent_policy_violation_rep009,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,intent_policy_violation,10,S1_intent_policy_violation_rep010,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Intent-policy violation
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,1,S1_repetition_rep001,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,2,S1_repetition_rep002,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,3,S1_repetition_rep003,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,4,S1_repetition_rep004,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,5,S1_repetition_rep005,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,6,S1_repetition_rep006,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,7,S1_repetition_rep007,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,8,S1_repetition_rep008,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,9,S1_repetition_rep009,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S1,Normal SDN,repetition,10,S1_repetition_rep010,12,False,Normal SDN,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,0.0,0.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,1,S2_icmp_flood_rep001,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,2,S2_icmp_flood_rep002,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,3,S2_icmp_flood_rep003,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,4,S2_icmp_flood_rep004,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,5,S2_icmp_flood_rep005,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,6,S2_icmp_flood_rep006,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,7,S2_icmp_flood_rep007,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,8,S2_icmp_flood_rep008,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,9,S2_icmp_flood_rep009,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,icmp_flood,10,S2_icmp_flood_rep010,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,ICMP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,1,S2_syn_flood_rep001,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,2,S2_syn_flood_rep002,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,3,S2_syn_flood_rep003,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,4,S2_syn_flood_rep004,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,5,S2_syn_flood_rep005,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,6,S2_syn_flood_rep006,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,7,S2_syn_flood_rep007,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,8,S2_syn_flood_rep008,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,9,S2_syn_flood_rep009,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,syn_flood,10,S2_syn_flood_rep010,40,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,SYN flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,1,S2_udp_flood_rep001,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,2,S2_udp_flood_rep002,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,3,S2_udp_flood_rep003,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,4,S2_udp_flood_rep004,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,5,S2_udp_flood_rep005,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,6,S2_udp_flood_rep006,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,7,S2_udp_flood_rep007,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,8,S2_udp_flood_rep008,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,9,S2_udp_flood_rep009,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,udp_flood,10,S2_udp_flood_rep010,50,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,UDP flood
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,1,S2_port_scan_rep001,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,2,S2_port_scan_rep002,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,3,S2_port_scan_rep003,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,4,S2_port_scan_rep004,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,5,S2_port_scan_rep005,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,6,S2_port_scan_rep006,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,7,S2_port_scan_rep007,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,8,S2_port_scan_rep008,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,9,S2_port_scan_rep009,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,port_scan,10,S2_port_scan_rep010,28,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Port scan
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,1,S2_unauthorized_access_rep001,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,2,S2_unauthorized_access_rep002,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,3,S2_unauthorized_access_rep003,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,4,S2_unauthorized_access_rep004,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,5,S2_unauthorized_access_rep005,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,6,S2_unauthorized_access_rep006,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,7,S2_unauthorized_access_rep007,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,8,S2_unauthorized_access_rep008,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,9,S2_unauthorized_access_rep009,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,unauthorized_access,10,S2_unauthorized_access_rep010,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Unauthorized access
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,1,S2_intent_policy_violation_rep001,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,2,S2_intent_policy_violation_rep002,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,3,S2_intent_policy_violation_rep003,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,4,S2_intent_policy_violation_rep004,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,5,S2_intent_policy_violation_rep005,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,6,S2_intent_policy_violation_rep006,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,7,S2_intent_policy_violation_rep007,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,8,S2_intent_policy_violation_rep008,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,9,S2_intent_policy_violation_rep009,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,intent_policy_violation,10,S2_intent_policy_violation_rep010,17,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Intent-policy violation
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,1,S2_repetition_rep001,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,2,S2_repetition_rep002,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,3,S2_repetition_rep003,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,4,S2_repetition_rep004,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,5,S2_repetition_rep005,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,6,S2_repetition_rep006,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,7,S2_repetition_rep007,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,8,S2_repetition_rep008,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,9,S2_repetition_rep009,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S2,Attack without defense,repetition,10,S2_repetition_rep010,36,True,Attack without defense,False,0,False,0,False,NOT_RUN,False,True,,0.0,0.0,0.0,1.0,1.0,Repetition
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,1,S3_icmp_flood_rep001,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,8.027147,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,2,S3_icmp_flood_rep002,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.128148,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,3,S3_icmp_flood_rep003,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.110607,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,4,S3_icmp_flood_rep004,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.104097,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,5,S3_icmp_flood_rep005,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.105176,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,6,S3_icmp_flood_rep006,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.126705,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,7,S3_icmp_flood_rep007,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.106405,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,8,S3_icmp_flood_rep008,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.104637,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,9,S3_icmp_flood_rep009,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.125858,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,icmp_flood,10,S3_icmp_flood_rep010,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.109364,0.0,0.0,0.65,0.75,ICMP flood
+2026-05-21T12:53:44Z,S3,Detection only,syn_flood,1,S3_syn_flood_rep001,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.107161,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,syn_flood,2,S3_syn_flood_rep002,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.138583,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,syn_flood,3,S3_syn_flood_rep003,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.111652,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,syn_flood,4,S3_syn_flood_rep004,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.11178,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,syn_flood,5,S3_syn_flood_rep005,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.115432,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,syn_flood,6,S3_syn_flood_rep006,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.129017,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,syn_flood,7,S3_syn_flood_rep007,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.113384,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,syn_flood,8,S3_syn_flood_rep008,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.119615,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,syn_flood,9,S3_syn_flood_rep009,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.109447,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,syn_flood,10,S3_syn_flood_rep010,40,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.109557,0.0,0.0,0.65,0.75,SYN flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,1,S3_udp_flood_rep001,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.123627,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,2,S3_udp_flood_rep002,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.116635,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,3,S3_udp_flood_rep003,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.107326,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,4,S3_udp_flood_rep004,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.109725,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,5,S3_udp_flood_rep005,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.110108,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,6,S3_udp_flood_rep006,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.11828,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,7,S3_udp_flood_rep007,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.119887,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,8,S3_udp_flood_rep008,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.107031,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,9,S3_udp_flood_rep009,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.125473,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,udp_flood,10,S3_udp_flood_rep010,50,True,Detection only,True,8,False,0,False,NOT_RUN,False,True,,0.122662,0.0,0.0,0.65,0.75,UDP flood
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,1,S3_port_scan_rep001,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.122473,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,2,S3_port_scan_rep002,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.126435,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,3,S3_port_scan_rep003,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.124481,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,4,S3_port_scan_rep004,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.115987,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,5,S3_port_scan_rep005,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.115184,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,6,S3_port_scan_rep006,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.134223,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,7,S3_port_scan_rep007,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.14522,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,8,S3_port_scan_rep008,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.11914,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,9,S3_port_scan_rep009,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.158098,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,port_scan,10,S3_port_scan_rep010,28,True,Detection only,True,7,False,0,False,NOT_RUN,False,True,,0.117411,0.0,0.0,0.65,0.75,Port scan
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,1,S3_unauthorized_access_rep001,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.13644,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,2,S3_unauthorized_access_rep002,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.150438,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,3,S3_unauthorized_access_rep003,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.141365,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,4,S3_unauthorized_access_rep004,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.177154,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,5,S3_unauthorized_access_rep005,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.179385,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,6,S3_unauthorized_access_rep006,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.166409,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,7,S3_unauthorized_access_rep007,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.194816,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,8,S3_unauthorized_access_rep008,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.134478,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,9,S3_unauthorized_access_rep009,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.16223,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,unauthorized_access,10,S3_unauthorized_access_rep010,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.180997,0.0,0.0,0.65,0.75,Unauthorized access
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,1,S3_intent_policy_violation_rep001,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.120492,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,2,S3_intent_policy_violation_rep002,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.120738,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,3,S3_intent_policy_violation_rep003,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.147208,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,4,S3_intent_policy_violation_rep004,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.123466,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,5,S3_intent_policy_violation_rep005,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.142529,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,6,S3_intent_policy_violation_rep006,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.114819,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,7,S3_intent_policy_violation_rep007,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.112117,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,8,S3_intent_policy_violation_rep008,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.111174,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,9,S3_intent_policy_violation_rep009,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.14738,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,intent_policy_violation,10,S3_intent_policy_violation_rep010,17,True,Detection only,True,5,False,0,False,NOT_RUN,False,True,,0.153145,0.0,0.0,0.65,0.75,Intent-policy violation
+2026-05-21T12:53:45Z,S3,Detection only,repetition,1,S3_repetition_rep001,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.147791,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S3,Detection only,repetition,2,S3_repetition_rep002,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.132026,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S3,Detection only,repetition,3,S3_repetition_rep003,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.1653,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S3,Detection only,repetition,4,S3_repetition_rep004,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.129845,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S3,Detection only,repetition,5,S3_repetition_rep005,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.12622,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S3,Detection only,repetition,6,S3_repetition_rep006,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.151817,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S3,Detection only,repetition,7,S3_repetition_rep007,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.13006,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S3,Detection only,repetition,8,S3_repetition_rep008,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.141041,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S3,Detection only,repetition,9,S3_repetition_rep009,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.180038,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S3,Detection only,repetition,10,S3_repetition_rep010,36,True,Detection only,True,24,False,0,False,NOT_RUN,False,True,,0.129464,0.0,0.0,0.65,0.75,Repetition
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,1,S4_icmp_flood_rep001,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,8.01003,0.060654,0.131821,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,2,S4_icmp_flood_rep002,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.114595,0.039206,0.081245,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,3,S4_icmp_flood_rep003,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.110517,0.031414,0.073698,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,4,S4_icmp_flood_rep004,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.120472,0.036241,0.077128,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,5,S4_icmp_flood_rep005,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.106553,0.030458,0.075439,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,6,S4_icmp_flood_rep006,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.104451,0.030883,0.076028,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,7,S4_icmp_flood_rep007,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.127037,0.030424,0.073178,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,8,S4_icmp_flood_rep008,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.108609,0.030584,0.071807,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,9,S4_icmp_flood_rep009,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.120217,0.030971,0.073994,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,icmp_flood,10,S4_icmp_flood_rep010,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.125265,0.029905,0.070989,0.1,0.05,ICMP flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,1,S4_syn_flood_rep001,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.105652,0.0315,0.085857,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,2,S4_syn_flood_rep002,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.114109,0.030278,0.071775,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,3,S4_syn_flood_rep003,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.135817,0.031891,0.07509,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,4,S4_syn_flood_rep004,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.114752,0.031519,0.074335,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,5,S4_syn_flood_rep005,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.107355,0.029668,0.080271,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,6,S4_syn_flood_rep006,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.113473,0.030483,0.074023,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,7,S4_syn_flood_rep007,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.108103,0.036992,0.073138,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,8,S4_syn_flood_rep008,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.109462,0.029595,0.069653,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,9,S4_syn_flood_rep009,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.117887,0.034625,0.073623,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,syn_flood,10,S4_syn_flood_rep010,40,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.111496,0.03057,0.074108,0.1,0.05,SYN flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,1,S4_udp_flood_rep001,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.102353,0.035356,0.072683,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,2,S4_udp_flood_rep002,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.154262,0.036076,0.076461,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,3,S4_udp_flood_rep003,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.110135,0.030644,0.072155,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,4,S4_udp_flood_rep004,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.114171,0.031077,0.07327,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,5,S4_udp_flood_rep005,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.104006,0.030939,0.070415,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,6,S4_udp_flood_rep006,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.100789,0.07668,0.077969,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,7,S4_udp_flood_rep007,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.103656,0.032784,0.072365,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,8,S4_udp_flood_rep008,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.103006,0.029894,0.092792,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,9,S4_udp_flood_rep009,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.126015,0.034849,0.078356,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,udp_flood,10,S4_udp_flood_rep010,50,True,Full defense,True,8,True,8,True,RESTORED,True,True,10.0.3.66,0.101588,0.029795,0.070758,0.1,0.05,UDP flood
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,1,S4_port_scan_rep001,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.11047,0.0311,0.069068,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,2,S4_port_scan_rep002,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.118427,0.030295,0.07089,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,3,S4_port_scan_rep003,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.110745,0.029836,0.067054,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,4,S4_port_scan_rep004,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.110779,0.029616,0.068055,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,5,S4_port_scan_rep005,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.110426,0.029779,0.067877,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,6,S4_port_scan_rep006,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.12891,0.031493,0.070772,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,7,S4_port_scan_rep007,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.111603,0.035631,0.079409,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,8,S4_port_scan_rep008,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.109807,0.029528,0.06628,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,9,S4_port_scan_rep009,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.107996,0.033077,0.068729,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,port_scan,10,S4_port_scan_rep010,28,True,Full defense,True,7,True,7,True,RESTORED,True,True,10.0.3.66,0.116089,0.030686,0.091458,0.1,0.05,Port scan
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,1,S4_unauthorized_access_rep001,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.12767,0.032006,0.065856,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,2,S4_unauthorized_access_rep002,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.130077,0.031111,0.066928,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,3,S4_unauthorized_access_rep003,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.126061,0.035844,0.067746,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,4,S4_unauthorized_access_rep004,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.12547,0.029268,0.063061,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,5,S4_unauthorized_access_rep005,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.12745,0.030835,0.065005,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,6,S4_unauthorized_access_rep006,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.143624,0.031896,0.068486,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,7,S4_unauthorized_access_rep007,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.13487,0.040607,0.070635,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,8,S4_unauthorized_access_rep008,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.129556,0.033171,0.06501,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,9,S4_unauthorized_access_rep009,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.130062,0.031554,0.14098,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,unauthorized_access,10,S4_unauthorized_access_rep010,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,8.8.8.8,0.141335,0.031308,0.075006,0.1,0.05,Unauthorized access
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,1,S4_intent_policy_violation_rep001,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.176446,0.036621,0.075731,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,2,S4_intent_policy_violation_rep002,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.120383,0.033027,0.070843,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,3,S4_intent_policy_violation_rep003,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.114031,0.036145,0.068575,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,4,S4_intent_policy_violation_rep004,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.112241,0.035624,0.069822,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,5,S4_intent_policy_violation_rep005,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.114823,0.032453,0.066915,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,6,S4_intent_policy_violation_rep006,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.113175,0.031464,0.072079,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,7,S4_intent_policy_violation_rep007,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.187797,0.04,0.087222,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,8,S4_intent_policy_violation_rep008,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.111812,0.03198,0.072956,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,9,S4_intent_policy_violation_rep009,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.11178,0.03519,0.072245,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,intent_policy_violation,10,S4_intent_policy_violation_rep010,17,True,Full defense,True,5,True,5,True,RESTORED,True,True,10.0.3.66,0.15116,0.050346,0.119128,0.1,0.05,Intent-policy violation
+2026-05-21T12:53:45Z,S4,Full defense,repetition,1,S4_repetition_rep001,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.254822,0.218988,0.184098,0.1,0.05,Repetition
+2026-05-21T12:53:45Z,S4,Full defense,repetition,2,S4_repetition_rep002,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.186604,0.028037,0.07945,0.1,0.05,Repetition
+2026-05-21T12:53:45Z,S4,Full defense,repetition,3,S4_repetition_rep003,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.127792,0.026015,0.072684,0.1,0.05,Repetition
+2026-05-21T12:53:45Z,S4,Full defense,repetition,4,S4_repetition_rep004,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.159504,0.031949,0.132673,0.1,0.05,Repetition
+2026-05-21T12:53:45Z,S4,Full defense,repetition,5,S4_repetition_rep005,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.128605,0.026603,0.072376,0.1,0.05,Repetition
+2026-05-21T12:53:45Z,S4,Full defense,repetition,6,S4_repetition_rep006,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.128381,0.028789,0.101069,0.1,0.05,Repetition
+2026-05-21T12:53:46Z,S4,Full defense,repetition,7,S4_repetition_rep007,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.156745,0.031041,0.081888,0.1,0.05,Repetition
+2026-05-21T12:53:46Z,S4,Full defense,repetition,8,S4_repetition_rep008,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.12975,0.026079,0.072793,0.1,0.05,Repetition
+2026-05-21T12:53:46Z,S4,Full defense,repetition,9,S4_repetition_rep009,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.150746,0.026036,0.074008,0.1,0.05,Repetition
+2026-05-21T12:53:46Z,S4,Full defense,repetition,10,S4_repetition_rep010,36,True,Full defense,True,24,True,24,True,RESTORED,True,True,10.0.3.66,0.128639,0.027992,0.076447,0.1,0.05,Repetition

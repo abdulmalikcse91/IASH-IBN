@@ -1,0 +1,2 @@
+dataset,model,samples,features,accuracy,precision,recall,f1_score,false_positive_rate,false_negative_rate,inference_time_ms
+CICIDS2017,Random Forest,400000,78,0.99805,0.9955806849938259,0.9942883105082105,0.994934078067156,0.0010527456535537906,0.005711689491789447,0.004828257037502226

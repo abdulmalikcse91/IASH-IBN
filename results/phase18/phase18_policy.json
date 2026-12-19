@@ -1,0 +1,33 @@
+{
+  "intent_id": "PHASE18_INTENT_PROTECT_SERVER",
+  "description": "Phase 18 policy for reproducible experiment scenarios.",
+  "policies": [
+    {
+      "policy_id": "PH18_ALLOW_USERS_TO_WEB",
+      "rule_type": "allow",
+      "src_subnet": "10.0.1.0/24",
+      "dst_subnet": "10.0.2.0/24",
+      "protocol": "TCP",
+      "dst_port": 80,
+      "action": "ALLOW"
+    },
+    {
+      "policy_id": "PH18_RESTRICT_GUEST_SSH_TO_SERVER",
+      "rule_type": "restrict",
+      "src_subnet": "10.0.3.0/24",
+      "dst_subnet": "10.0.2.0/24",
+      "protocol": "TCP",
+      "dst_port": 22,
+      "action": "DROP"
+    },
+    {
+      "policy_id": "PH18_RESTRICT_EXTERNAL_CONTROLLER_ACCESS",
+      "rule_type": "restrict",
+      "src_subnet": "0.0.0.0/0",
+      "dst_subnet": "10.0.0.100/32",
+      "protocol": "TCP",
+      "dst_port": 6633,
+      "action": "DROP"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+ "rows": 80000,
+ "benign": 40000,
+ "attack": 40000,
+ "labels": {
+  "BENIGN": 40000,
+  "Syn": 5161,
+  "NetBIOS": 3440,
+  "MSSQL": 3440,
+  "LDAP": 3440,
+  "UDP": 3440,
+  "DrDoS_SSDP": 1720,
+  "DrDoS_NTP": 1720,
+  "UDP-lag": 1720,
+  "DrDoS_UDP": 1720,
+  "Portmap": 1720,
+  "TFTP": 1720,
+  "DrDoS_LDAP": 1720,
+  "DrDoS_SNMP": 1720,
+  "UDPLag": 1720,
+  "DrDoS_MSSQL": 1720,
+  "DrDoS_NetBIOS": 1720,
+  "DrDoS_DNS": 1720,
+  "WebDDoS": 439
+ },
+ "rows_per_day": {
+  "03-11": 40606,
+  "01-12": 39394
+ },
+ "labels_per_day": {
+  "01-12": {
+   "BENIGN": 20035,
+   "DrDoS_NTP": 1720,
+   "DrDoS_UDP": 1720,
+   "DrDoS_SNMP": 1720,
+   "DrDoS_SSDP": 1720,
+   "UDP-lag": 1720,
+   "DrDoS_LDAP": 1720,
+   "TFTP": 1720,
+   "DrDoS_MSSQL": 1720,
+   "Syn": 1720,
+   "DrDoS_NetBIOS": 1720,
+   "DrDoS_DNS": 1720,
+   "WebDDoS": 439
+  },
+  "03-11": {
+   "BENIGN": 19965,
+   "Syn": 3441,
+   "NetBIOS": 3440,
+   "LDAP": 3440,
+   "MSSQL": 3440,
+   "UDP": 3440,
+   "Portmap": 1720,
+   "UDPLag": 1720
+  }
+ },
+ "columns_in_file": 86,
+ "feature_columns_numeric": 82,
+ "all_nan_dropped": [],
+ "n_submitted": 82,
+ "n_clean": 81,
+ "n_strict": 78,
+ "index_present": true,
+ "rows_unique_clean": 79119,
+ "duplicates_removed": 881,
+ "duplicates_removed_by_class": {
+  "benign": 879,
+  "attack": 2
+ },
+ "benign_unique": 39121,
+ "constant_columns_dropped_after_dedup": [
+  "Bwd PSH Flags",
+  "Fwd URG Flags",
+  "Bwd URG Flags",
+  "FIN Flag Count",
+  "PSH Flag Count",
+  "ECE Flag Count",
+  "Fwd Avg Bytes/Bulk",
+  "Fwd Avg Packets/Bulk",
+  "Fwd Avg Bulk Rate",
+  "Bwd Avg Bytes/Bulk",
+  "Bwd Avg Packets/Bulk",
+  "Bwd Avg Bulk Rate"
+ ],
+ "n_features_cv": 69,
+ "strict_duplicates_left_in_unique_rows": 30129,
+ "clean_vectors_with_both_labels": 0,
+ "addr_groups": 3692,
+ "rows_with_addr_group": 80000,
+ "addr_groups_with_both_classes": 0,
+ "largest_addr_group_rows": 19995,
+ "rows_in_groups_of_size_ge_5": 75146,
+ "counts_file_matches_rows": true,
+ "counts_file_mismatches": [],
+ "rows_in_dataset_total": 70427637,
+ "rows_in_dataset_by_label": {
+  "BENIGN": 113828,
+  "DrDoS_DNS": 5071011,
+  "DrDoS_LDAP": 2179930,
+  "DrDoS_MSSQL": 4522492,
+  "DrDoS_NTP": 1202642,
+  "DrDoS_NetBIOS": 4093279,
+  "DrDoS_SNMP": 5159870,
+  "DrDoS_SSDP": 2610611,
+  "DrDoS_UDP": 3134645,
+  "LDAP": 1915122,
+  "MSSQL": 5787453,
+  "NetBIOS": 3657497,
+  "Portmap": 186960,
+  "Syn": 6473789,
+  "TFTP": 20082580,
+  "UDP": 3867155,
+  "UDP-lag": 366461,
+  "UDPLag": 1873,
+  "WebDDoS": 439
+ },
+ "index_range_by_class": {
+  "0": [
+   0.0,
+   9281.0,
+   802795.0
+  ],
+  "1": [
+   2.0,
+   66536.0,
+   805149.0
+  ]
+ }
+}

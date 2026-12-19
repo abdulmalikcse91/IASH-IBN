@@ -1,0 +1,163 @@
+{
+ "suite": {
+  "undefined zone": {
+   "expected": "rejected",
+   "got": "rejected",
+   "ok": true,
+   "info": "rule 'n1': undefined zone 'lab' (ambiguous intent)"
+  },
+  "missing protocol": {
+   "expected": "rejected",
+   "got": "rejected",
+   "ok": true,
+   "info": "allowed_traffic: rule lacks 'protocol' (ambiguous intent)"
+  },
+  "ports without transport protocol": {
+   "expected": "rejected",
+   "got": "rejected",
+   "ok": true,
+   "info": "rule 'n1': ports need tcp or udp (ambiguous intent)"
+  },
+  "duplicate rule name": {
+   "expected": "rejected",
+   "got": "rejected",
+   "ok": true,
+   "info": "duplicate rule name 'guest_web'"
+  },
+  "cyclic dependency": {
+   "expected": "rejected",
+   "got": "rejected",
+   "ok": true,
+   "info": "cyclic dependency: a -> b -> a"
+  },
+  "unknown dependency": {
+   "expected": "rejected",
+   "got": "rejected",
+   "ok": true,
+   "info": "rule 'n1': unknown dependency 'zz'"
+  },
+  "contradiction (same scope, allow and deny)": {
+   "expected": "rejected",
+   "got": "rejected",
+   "ok": true,
+   "info": "unresolvable conflict: contradiction between 'guest_mgmt_block' and 'n1'"
+  },
+  "shadowing (broad deny over specific allow)": {
+   "expected": "rejected",
+   "got": "rejected",
+   "ok": true,
+   "info": "unresolvable conflict: shadowing between 'n1' and 'guest_web'; shadowing between 'n1' and 'guest_dns'; shadowi"
+  },
+  "exception (specific deny inside broad allow)": {
+   "expected": "accepted",
+   "got": "accepted",
+   "ok": true,
+   "info": [
+    "exception"
+   ]
+  },
+  "redundancy (allow covered by allow)": {
+   "expected": "accepted",
+   "got": "accepted",
+   "ok": true,
+   "info": [
+    "redundancy",
+    "redundancy"
+   ]
+  },
+  "new disjoint allow": {
+   "expected": "accepted",
+   "got": "accepted",
+   "ok": true,
+   "info": []
+  }
+ },
+ "poisoning": {
+  "allow_mgmt_port": {
+   "n": 193,
+   "conflict": 193,
+   "invariants": 193,
+   "signature": 193
+  },
+  "broad_allow": {
+   "n": 204,
+   "conflict": 0,
+   "invariants": 204,
+   "signature": 204
+  },
+  "broaden_zone": {
+   "n": 194,
+   "conflict": 0,
+   "invariants": 194,
+   "signature": 194
+  },
+  "allow_new_port": {
+   "n": 209,
+   "conflict": 0,
+   "invariants": 209,
+   "signature": 209
+  },
+  "remove_deny": {
+   "n": 200,
+   "conflict": 0,
+   "invariants": 200,
+   "signature": 200
+  }
+ },
+ "scaling": [
+  {
+   "rules": 10,
+   "zones": 4,
+   "parse": 10.112308400039183,
+   "compile": 0.1343088000339776,
+   "conflicts": 0.11370499996701255,
+   "total": 10.360322200040173,
+   "total_sd": 2.8613641650144945
+  },
+  {
+   "rules": 50,
+   "zones": 5,
+   "parse": 42.04929699999411,
+   "compile": 0.39930300004016317,
+   "conflicts": 0.6297941999491741,
+   "total": 43.07839419998345,
+   "total_sd": 9.88853840830427
+  },
+  {
+   "rules": 100,
+   "zones": 10,
+   "parse": 45.624051200002214,
+   "compile": 0.7188808000137215,
+   "conflicts": 0.9851841999989119,
+   "total": 47.32811620001485,
+   "total_sd": 6.840098135835275
+  },
+  {
+   "rules": 500,
+   "zones": 50,
+   "parse": 290.7658730000094,
+   "compile": 4.486743000052229,
+   "conflicts": 7.4710159999995085,
+   "total": 302.7236320000611,
+   "total_sd": 95.41922574321444
+  },
+  {
+   "rules": 1000,
+   "zones": 100,
+   "parse": 580.3553726000246,
+   "compile": 11.136068599944338,
+   "conflicts": 23.93889320001108,
+   "total": 615.43033439998,
+   "total_sd": 114.48772626665789
+  },
+  {
+   "rules": 2000,
+   "zones": 200,
+   "parse": 1160.125106600026,
+   "compile": 27.007521399991674,
+   "conflicts": 63.9421351999772,
+   "total": 1251.0747631999948,
+   "total_sd": 286.20331729508365
+  }
+ ]
+}

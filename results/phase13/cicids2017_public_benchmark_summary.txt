@@ -1,0 +1,10 @@
+CICIDS2017 Public Dataset Benchmark Summary
+=============================================
+
+Data directory: /mnt/c/Users/lumiy/Downloads/MachineLearningCSV/MachineLearningCVE
+Samples used: 400000
+Features used: 78
+Binary mapping: BENIGN=0, attack=1
+
+   dataset         model  samples  features  accuracy  precision   recall  f1_score  false_positive_rate  false_negative_rate  inference_time_ms
+CICIDS2017 Random Forest   400000        78   0.99805   0.995581 0.994288  0.994934             0.001053             0.005712           0.004828

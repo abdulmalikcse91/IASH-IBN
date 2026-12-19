@@ -1,0 +1,126 @@
+{
+  "assurance_successful_runs": 25,
+  "completed_runs": 25,
+  "failed_runs": 0,
+  "files": {
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_control_plane_latency.pdf": {
+      "sha256": "be5f4b4853164484bb058e0120b5f19c00806b5baf76e5f742d20235e87ad3c1",
+      "size_bytes": 17036
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_control_plane_latency.png": {
+      "sha256": "275344158fcf535d8a0a4ef3137dce879cf9d6db928a28ffee90e7b47f2849bd",
+      "size_bytes": 148869
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_memory_usage.pdf": {
+      "sha256": "80968a5f29824896bc6cf7d0b98332eb35a1b43fbd6ba3ea9d07484fa1c20d5a",
+      "size_bytes": 15032
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_memory_usage.png": {
+      "sha256": "a362953573f183d32292c6ca1db7e32a5f23c972a263fdd85a03369c8b7983b8",
+      "size_bytes": 121868
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_normalized_cpu.pdf": {
+      "sha256": "2550f8e8329c935a0bae3a13c81773ca770b7c42b99b054498c63cc53cd3e286",
+      "size_bytes": 15368
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_normalized_cpu.png": {
+      "sha256": "71d088e768131ad2c2f58badf7db67958b0b6ddf1d7bd13e44994424764afd84",
+      "size_bytes": 112299
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_packet_in_rate.pdf": {
+      "sha256": "0f87060bbdbd43446377f5719cfb851661760e16f5dcf2a9512402246e8f0e49",
+      "size_bytes": 13517
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_packet_in_rate.png": {
+      "sha256": "fe0d098d9dd33774585154fa1d0acd13d43c7ec563a1a2e5838d858f67e1e2be",
+      "size_bytes": 108761
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_recovery_time.pdf": {
+      "sha256": "0a6d016a7294c897f8870b28ef257cbd09f472c166bf0d7c278e8bce4109c2bb",
+      "size_bytes": 13302
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_recovery_time.png": {
+      "sha256": "c22358ce9d0edfb7c3b92448fb8005cdb5562e3897a32eaa0a013209073fe510",
+      "size_bytes": 108193
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_throughput.pdf": {
+      "sha256": "04b6e379631e81e982bfa48c2f065846eeec89730ad944b8695f6a04e088429a",
+      "size_bytes": 13497
+    },
+    "results/phase20_empirical/formal_analysis/figures/fig_empirical_throughput.png": {
+      "sha256": "79a644f1f9effcd4b86c06aa63b41ad2544134791a2cd6dbe7e889ea8b6760c8",
+      "size_bytes": 124837
+    },
+    "results/phase20_empirical/formal_analysis/formal_paper_scalability_table.csv": {
+      "sha256": "c807ddf656702e2059874f409528f94a2f9672c790b96562047790a0aad8e273",
+      "size_bytes": 715
+    },
+    "results/phase20_empirical/formal_analysis/formal_paper_wls_table.csv": {
+      "sha256": "d927ce6492d16cb8efcf82c88a338e5ddaf9d27b59d2d2de5cca42c110faba21",
+      "size_bytes": 781
+    },
+    "results/phase20_empirical/formal_analysis/formal_scalability_analysis_metadata.json": {
+      "sha256": "a1818b4e8332306a0b62012a4e9776dd812fd325b43eddea5a373e9400891db1",
+      "size_bytes": 1227
+    },
+    "results/phase20_empirical/formal_analysis/formal_scalability_ci_long.csv": {
+      "sha256": "c6b698b507ec26f2b92fa16549e75bf280eead6baa41eeab6a23295111d9fffb",
+      "size_bytes": 5175
+    },
+    "results/phase20_empirical/formal_analysis/formal_scalability_summary.csv": {
+      "sha256": "b5aef5f3b3483d5368fb7d42961b3ccfeeb51ef12a963572eff026065727b055",
+      "size_bytes": 3514
+    },
+    "results/phase20_empirical/formal_analysis/formal_wls_metadata.json": {
+      "sha256": "22b22a16bbbcd642bddd19d91447e87d3ee510b41ac19bb4cd1b31a2430861a0",
+      "size_bytes": 1210
+    },
+    "results/phase20_empirical/formal_analysis/formal_wls_residuals.csv": {
+      "sha256": "755cdcd73c2a3bdf93479e4c5859ac6883517df2e429d7536ae09b8020df491c",
+      "size_bytes": 9522
+    },
+    "results/phase20_empirical/formal_analysis/formal_wls_results.csv": {
+      "sha256": "44fbe9caeead54947fd19fb922de19744ba947648680afd94861190bbd7adcb2",
+      "size_bytes": 5106
+    },
+    "results/phase20_empirical/formal_analysis/formal_wls_studentized_residual_audit.csv": {
+      "sha256": "4f58cfbc1bb2a633d0ca4dba9d91e48f2b1831cc84f6f4a5df7c16541aebd2f5",
+      "size_bytes": 893
+    },
+    "results/phase20_empirical/formal_analysis/formal_wls_studentized_residuals.csv": {
+      "sha256": "d5c14717115c55eb3956b2c2d405a4eca5faf2d0d4aa912d0795353f9ea9b9f0",
+      "size_bytes": 6589
+    },
+    "results/phase20_empirical/scalability_runs_empirical.csv": {
+      "sha256": "2dc4d2a9ff4a2d3056e1a95e407296c93d6f11505b9fbac9d42b6bddf8ccf716",
+      "size_bytes": 21536
+    }
+  },
+  "formal_campaign_status": "PASS",
+  "formal_findings": {
+    "assurance_success_rate_percent": 100.0,
+    "maximum_mean_recovery_time_ms": 3770.04714,
+    "minimum_mean_throughput_mbps": 90.057959,
+    "packet_loss_percent": 0.0
+  },
+  "generated_at_utc": "2026-06-12T18:34:49.465155+00:00",
+  "line_ending_normalization": {
+    "results/phase20_empirical/scalability_runs_empirical.csv": "LF"
+  },
+  "residual_diagnostics": {
+    "audit_file": "results/phase20_empirical/formal_analysis/formal_wls_studentized_residual_audit.csv",
+    "detail_file": "results/phase20_empirical/formal_analysis/formal_wls_studentized_residuals.csv",
+    "method": "Leverage-adjusted studentized residuals and Cook's distance",
+    "obsolete_audit_removed": true
+  },
+  "run_count": 25,
+  "topology_counts": {
+    "Large": 5,
+    "Large-12SW-40H": 5,
+    "Medium-6SW-12H": 5,
+    "Medium-8SW-20H": 5,
+    "Small": 5
+  },
+  "unique_run_ids": 25,
+  "updated_at_utc": "2026-06-12T18:38:01.055376+00:00"
+}

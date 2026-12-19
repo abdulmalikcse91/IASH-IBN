@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-05-21T12:53:46Z",
+  "attack_types": [
+    "icmp_flood",
+    "syn_flood",
+    "udp_flood",
+    "port_scan",
+    "unauthorized_access",
+    "intent_policy_violation",
+    "repetition"
+  ],
+  "attack_count": 7,
+  "scenario_count": 4,
+  "total_runs": 280,
+  "run_log": "results/phase18/scenario_runs.csv",
+  "summary_log": "results/phase18/phase18_summary.csv",
+  "policy_file": "results/phase18/phase18_policy.json"
+}
